@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/meiji-jingu";
 const OG_IMAGE = "/meiji-jingu/meiji-1.jpg";
 
 export const metadata: Metadata = {
-  title: "明治神宮・桜神宮・乃木神社等｜東京神社6選 御朱印✅實訪",
+  title: "明治神宮・桜神宮・乃木神社等｜東京神社7選 御朱印✅實訪",
   description:
-    "原宿的明治神宮（台灣檜木大鳥居）、桜神宮的月替御朱印、乃木神社、松陰神社，加上澀谷站徒步5分的金王八幡宮與結緣的澀谷氷川神社，都免費參拜。",
+    "原宿的明治神宮（台灣檜木大鳥居）、桜神宮的月替御朱印、乃木神社、松陰神社，加上澀谷的金王八幡宮、澀谷氷川神社與源賴朝繫馬的駒繋神社，都免費參拜。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "明治神宮・桜神宮・乃木神社・松陰神社・金王八幡宮・澀谷氷川神社｜東京神社6選 御朱印",
-    description: "原宿的森林神社明治神宮、世田谷桜新町的桜神宮、赤坂的乃木神社、供奉吉田松陰的松陰神社，加上「澀谷」地名由來的金王八幡宮與澀谷最古的結緣神社澀谷氷川神社。免費參拜，御朱印與交通一次整理。",
+    title: "明治神宮・桜神宮・乃木神社・松陰神社・金王八幡宮・澀谷氷川神社・駒繋神社｜東京神社7選 御朱印",
+    description: "原宿的森林神社明治神宮、世田谷桜新町的桜神宮、赤坂的乃木神社、供奉吉田松陰的松陰神社，加上「澀谷」地名由來的金王八幡宮與澀谷最古的結緣神社澀谷氷川神社，以及源賴朝在松樹下繫馬祈願的駒繋神社。免費參拜，御朱印與交通一次整理。",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "明治神宮・桜神宮・乃木神社等｜東京神社6選",
-    description: "原宿的森林神社＋桜新町的月替御朱印＋乃木坂的紅鳥居＋松陰神社＋澀谷的金王八幡宮・澀谷氷川神社⛩️",
+    title: "明治神宮・桜神宮・乃木神社等｜東京神社7選",
+    description: "原宿的森林神社＋桜新町的月替御朱印＋乃木坂的紅鳥居＋松陰神社＋澀谷的金王八幡宮・澀谷氷川神社＋世田谷下馬的駒繋神社⛩️",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "明治神宮・桜神宮・乃木神社・松陰神社・金王八幡宮・澀谷氷川神社｜東京神社6選 御朱印・台灣檜木大鳥居【實際造訪】",
-  description: "關東神社特集。明治神宮（免費參拜、每月開閉門時間、御朱印、酒樽牆、台灣檜木大鳥居）、世田谷桜新町的桜神宮（月替御朱印、櫻花形おみくじ結び所、火渡り神事）、赤坂的乃木神社（乃木坂站旁、赤坂王子稲荷的紅鳥居、馬的御朱印、旧乃木邸）、世田谷若林的松陰神社（吉田松陰的墓所、松下村塾模築、合格祈願御守），以及澀谷的金王八幡宮（「澀谷」地名由來、春日局奉納的社殿、金王桜）與澀谷氷川神社（澀谷最古、結緣、愛心繪馬、金王相撲的相撲場跡）。",
+  headline: "明治神宮・桜神宮・乃木神社・松陰神社・金王八幡宮・澀谷氷川神社・駒繋神社｜東京神社7選 御朱印・台灣檜木大鳥居【實際造訪】",
+  description: "關東神社特集。明治神宮（免費參拜、每月開閉門時間、御朱印、酒樽牆、台灣檜木大鳥居）、世田谷桜新町的桜神宮（月替御朱印、櫻花形おみくじ結び所、火渡り神事）、赤坂的乃木神社（乃木坂站旁、赤坂王子稲荷的紅鳥居、馬的御朱印、旧乃木邸）、世田谷若林的松陰神社（吉田松陰的墓所、松下村塾模築、合格祈願御守），以及澀谷的金王八幡宮（「澀谷」地名由來、春日局奉納的社殿、金王桜）與澀谷氷川神社（澀谷最古、結緣、愛心繪馬、金王相撲的相撲場跡），再加上世田谷下馬的駒繋神社（源義家・源賴朝的戰勝祈願傳說、紅色神橋、午年的馬御守）。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-10-16T00:00:00+09:00",
-  dateModified: "2026-11-24T00:00:00+09:00",
+  dateModified: "2026-12-02T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -64,7 +64,7 @@ const breadcrumbJsonLd = {
   "@type": "BreadcrumbList",
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "首頁", item: "https://www.japantrippicks.com" },
-    { "@type": "ListItem", position: 2, name: "東京神社6選｜明治神宮・桜神宮・乃木神社・松陰神社・金王八幡宮・澀谷氷川神社", item: PAGE_URL },
+    { "@type": "ListItem", position: 2, name: "東京神社7選｜明治神宮・桜神宮・乃木神社・松陰神社・金王八幡宮・澀谷氷川神社・駒繋神社", item: PAGE_URL },
   ],
 };
 
@@ -116,6 +116,15 @@ const hikawaPhotos = [
   { src: "/meiji-jingu/hikawa-4.jpg", alt: "澀谷氷川神社的手水舎，綠色銅瓦屋頂，周圍是大樹與轉紅的樹葉" },
   { src: "/meiji-jingu/hikawa-5.jpg", alt: "澀谷氷川神社11月的御朱印，寫著奉拜 澀谷氷川神社、霜月，畫著楓葉、銀杏與貓頭鷹，旁邊是粉紅色的參拜說明紙" },
   { src: "/meiji-jingu/hikawa-6.jpg", alt: "地上用金黃色銀杏落葉堆成的愛心" },
+];
+
+const komatsunagiPhotos = [
+  { src: "/meiji-jingu/komatsunagi-1.jpg", alt: "駒繋神社的社殿，綠色銅瓦屋頂與朱紅色柱子，旁邊是轉黃的銀杏與大樹" },
+  { src: "/meiji-jingu/komatsunagi-2.jpg", alt: "駒繋神社入口的大鳥居與紅色欄杆的神橋，上面垂著金黃色的銀杏，旁邊立著祭典的旗幟" },
+  { src: "/meiji-jingu/komatsunagi-3.jpg", alt: "駒繋神社境內的石鳥居，掛著注連繩，周圍是整片金黃的銀杏" },
+  { src: "/meiji-jingu/komatsunagi-4.jpg", alt: "駒繋神社境內的稲荷社，紅色的小鳥居與小社殿，旁邊是石垣與大樹" },
+  { src: "/meiji-jingu/komatsunagi-5.jpg", alt: "駒繋神社的參道，兩側是大樹與石垣，地上鋪滿銀杏落葉，盡頭是鳥居" },
+  { src: "/meiji-jingu/komatsunagi-6.jpg", alt: "駒繋神社的御朱印，紅字寫著駒繋神社與子の神，蓋著馬具圖案的印與柿子圖案，旁邊是駒繋神社參拜のしおり，後面是社殿" },
 ];
 
 // 公式サイトの開閉門時間（毎月変わる）
@@ -202,8 +211,20 @@ const faqItems = [
     a: "JR恵比寿站西口或澀谷站新南口徒步約15分；也可以從澀谷站搭都營巴士往「日赤医療センター」方向，在「國學院大學前」下車徒步1分。地址：東京都澀谷區東2-5-6，電話03-3407-7534。",
   },
   {
+    q: "駒繋神社是什麼？怎麼唸？",
+    a: "東京世田谷區下馬的「駒繋神社（こまつなぎじんじゃ／Komatsunagi Jinja）」，供奉大國主命，以前被叫做「子の神」。傳說天喜4年（1056）源義家在這裡祈求武運；文治5年（1189）源賴朝出征奧州途中，想起義家的故事，下馬把愛馬（駒）繫在境內的松樹上祈求戰勝，所以被叫做「駒繋（繫馬）神社」，明治以後成為正式名稱。附近的地名「下馬」也和賴朝的傳說有關。",
+  },
+  {
+    q: "駒繋神社怎麼去？幾點開？",
+    a: "澀谷站搭東急巴士（渋32〜34），在「駒繋神社」下車徒步3分；或東急東橫線「祐天寺」站西口徒步15分、田園都市線「三軒茶屋」站徒步20分。社殿6:00開、17:00關，17點以後請不要進入境內。社務所受理9:30〜16:30（12:00〜13:00午休）。地址：東京都世田谷區下馬4-27-26，電話03-3414-8369。",
+  },
+  {
+    q: "駒繋神社的御朱印多少錢？",
+    a: "官方網站公告的12月御朱印是500日圓，受理時間9:30〜16:30（12:00〜13:00除外）。有祈願儀式或社務所沒人的時候可能無法受理，官方建議先打電話確認。另外也參加東急線的「花御朱印巡り」（2026年4月25日〜2027年3月31日，800日圓）。",
+  },
+  {
     q: "明治神宮和桜神宮可以排在同一天嗎？",
-    a: "可以。原宿站到澀谷站搭JR山手線1站，澀谷轉東急田園都市線到桜新町約10分。上午先去明治神宮（早上人少），下午再到桜神宮，回程往郊外再坐2站就是二子玉川，可以接著吃晚餐。松陰神社則是在田園都市線三軒茶屋站轉世田谷線，可以跟桜神宮排在一起。乃木神社是從明治神宮前站搭千代田線2站就到乃木坂站，也很好串。金王八幡宮和澀谷氷川神社都在澀谷站東側，兩間走路約15分，可以一起排。",
+    a: "可以。原宿站到澀谷站搭JR山手線1站，澀谷轉東急田園都市線到桜新町約10分。上午先去明治神宮（早上人少），下午再到桜神宮，回程往郊外再坐2站就是二子玉川，可以接著吃晚餐。松陰神社則是在田園都市線三軒茶屋站轉世田谷線，可以跟桜神宮排在一起。乃木神社是從明治神宮前站搭千代田線2站就到乃木坂站，也很好串。金王八幡宮和澀谷氷川神社都在澀谷站東側，兩間走路約15分，可以一起排。駒繋神社在三軒茶屋和祐天寺之間，可以跟松陰神社（世田谷線）排在同一天。",
   },
 ];
 
@@ -218,7 +239,7 @@ export default function MeijiJinguPage() {
         <div className="max-w-2xl xl:max-w-[920px] mx-auto px-4 h-14 flex items-center gap-3">
           <Link href="/" className="text-stone-500 hover:text-stone-800 text-sm">← 返回</Link>
           <span className="text-stone-300">|</span>
-          <span className="text-sm font-semibold text-stone-700 truncate">東京神社6選｜明治神宮・桜神宮・乃木神社・松陰神社・金王八幡宮・澀谷氷川神社</span>
+          <span className="text-sm font-semibold text-stone-700 truncate">東京神社7選｜明治神宮・桜神宮・乃木神社・松陰神社・金王八幡宮・澀谷氷川神社・駒繋神社</span>
         </div>
       </header>
 
@@ -227,15 +248,15 @@ export default function MeijiJinguPage() {
         {/* Badge */}
         <div className="mb-4 flex items-center gap-2 flex-wrap">
           <span className="bg-green-100 text-green-700 border border-green-300 text-xs font-semibold px-3 py-1 rounded-full">⛩️ 神社（景點・好去處）</span>
-          <span className="bg-blue-50 text-blue-600 border border-blue-200 text-xs font-semibold px-3 py-1 rounded-full">📍 東京・原宿／世田谷／赤坂／澀谷</span>
+          <span className="bg-blue-50 text-blue-600 border border-blue-200 text-xs font-semibold px-3 py-1 rounded-full">📍 東京・原宿／世田谷／赤坂／澀谷／下馬</span>
           <span className="bg-green-50 text-green-600 border border-green-200 text-xs font-semibold px-3 py-1 rounded-full">✅ 實際造訪</span>
         </div>
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          東京神社6選｜明治神宮・桜神宮・乃木神社・松陰神社・金王八幡宮・澀谷氷川神社<br />台灣檜木大鳥居・月替御朱印・紅鳥居・吉田松陰・結緣⛩️
+          東京神社7選｜明治神宮・桜神宮・乃木神社・松陰神社・金王八幡宮・澀谷氷川神社・駒繋神社<br />台灣檜木大鳥居・月替御朱印・紅鳥居・吉田松陰・結緣・源賴朝繫馬⛩️
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-11-24</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-02</p>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -258,13 +279,16 @@ export default function MeijiJinguPage() {
           <p className="text-sm text-stone-600 leading-relaxed mt-2">
             第5、6間在<strong>澀谷站東側</strong>：被說是「澀谷」地名由來的<strong>金王八幡宮（こんのうはちまんぐう）</strong>🍂，和澀谷最古的結緣神社<strong>澀谷氷川神社（しぶやひかわじんじゃ）</strong>💗 兩間走路約15分，離開人潮一下子就安靜下來，11月還有<strong>整片金黃的銀杏</strong>。
           </p>
+          <p className="text-sm text-stone-600 leading-relaxed mt-2">
+            第7間是世田谷下馬的<strong>駒繋神社（こまつなぎじんじゃ）</strong>🐎 傳說<strong>源賴朝</strong>出征時在這裡下馬、把愛馬<strong>繫在松樹上</strong>祈求戰勝，神社的名字和附近的地名「下馬」都和這個故事有關。2026年是馬年，這裡有<strong>源賴朝騎馬的勝守</strong>等馬的御守；12月初來的時候，紅色神橋旁的銀杏還是整片金黃。
+          </p>
         </section>
 
         <PrepBannerCompact />
 
         {/* 比較 */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
-          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">6間神社怎麼選？</h2>
+          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">7間神社怎麼選？</h2>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-stone-600">
               <thead>
@@ -291,22 +315,23 @@ export default function MeijiJinguPage() {
                 <tr className="text-left text-stone-500 border-b border-stone-100">
                   <th className="py-2 pr-3"></th>
                   <th className="py-2 pr-3">金王八幡宮</th>
-                  <th className="py-2">澀谷氷川神社</th>
+                  <th className="py-2 pr-3">澀谷氷川神社</th>
+                  <th className="py-2">駒繋神社</th>
                 </tr>
               </thead>
               <tbody>
-                <tr className="border-b border-stone-50"><td className="py-2 pr-3 font-bold whitespace-nowrap">車站</td><td className="py-2 pr-3">澀谷站C1出口徒步5分</td><td className="py-2">恵比寿站西口・澀谷站新南口徒步約15分</td></tr>
-                <tr className="border-b border-stone-50"><td className="py-2 pr-3 font-bold whitespace-nowrap">氣氛</td><td className="py-2 pr-3">澀谷鬧區後面的朱紅色社殿與大銀杏</td><td className="py-2">約4,000坪的樹林，參道很長很安靜</td></tr>
-                <tr className="border-b border-stone-50"><td className="py-2 pr-3 font-bold whitespace-nowrap">御朱印</td><td className="py-2 pr-3">墨書「金王八幡宮」＋參拜の栞</td><td className="py-2">每月換圖案，11月是楓葉＋銀杏＋貓頭鷹</td></tr>
-                <tr className="border-b border-stone-50"><td className="py-2 pr-3 font-bold whitespace-nowrap">看點</td><td className="py-2 pr-3">「澀谷」地名由來・春日局奉納的社殿・金王桜</td><td className="py-2">愛心繪馬・每月15日縁結び祈願祭・相撲場跡</td></tr>
-                <tr><td className="py-2 pr-3 font-bold whitespace-nowrap">停留</td><td className="py-2 pr-3">約20〜30分</td><td className="py-2">約30分</td></tr>
+                <tr className="border-b border-stone-50"><td className="py-2 pr-3 font-bold whitespace-nowrap">車站</td><td className="py-2 pr-3">澀谷站C1出口徒步5分</td><td className="py-2 pr-3">恵比寿站西口・澀谷站新南口徒步約15分</td><td className="py-2">澀谷站搭巴士「駒繋神社」下車3分／祐天寺站徒步15分</td></tr>
+                <tr className="border-b border-stone-50"><td className="py-2 pr-3 font-bold whitespace-nowrap">氣氛</td><td className="py-2 pr-3">澀谷鬧區後面的朱紅色社殿與大銀杏</td><td className="py-2 pr-3">約4,000坪的樹林，參道很長很安靜</td><td className="py-2">住宅區裡的大樹與紅色神橋，很在地</td></tr>
+                <tr className="border-b border-stone-50"><td className="py-2 pr-3 font-bold whitespace-nowrap">御朱印</td><td className="py-2 pr-3">墨書「金王八幡宮」＋參拜の栞</td><td className="py-2 pr-3">每月換圖案，11月是楓葉＋銀杏＋貓頭鷹</td><td className="py-2">紅字「駒繋神社・子の神」＋柿子圖案（12月）</td></tr>
+                <tr className="border-b border-stone-50"><td className="py-2 pr-3 font-bold whitespace-nowrap">看點</td><td className="py-2 pr-3">「澀谷」地名由來・春日局奉納的社殿・金王桜</td><td className="py-2 pr-3">愛心繪馬・每月15日縁結び祈願祭・相撲場跡</td><td className="py-2">源賴朝繫馬傳說・赤い橋（神橋）・馬年御守</td></tr>
+                <tr><td className="py-2 pr-3 font-bold whitespace-nowrap">停留</td><td className="py-2 pr-3">約20〜30分</td><td className="py-2 pr-3">約30分</td><td className="py-2">約20〜30分</td></tr>
               </tbody>
             </table>
           </div>
         </section>
 
         {/* Spot */}
-        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">東京神社推薦（好去處推介）・6選</h2>
+        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">東京神社推薦（好去處推介）・7選</h2>
 
         <section className="bg-white rounded-3xl border border-stone-100 shadow-sm overflow-hidden mb-8 card-split">
           {/* 1列に並べると小さくなるので、3枚＋残りの2段に分ける */}
@@ -866,6 +891,91 @@ export default function MeijiJinguPage() {
           </div>
         </section>
 
+        {/* 駒繋神社 */}
+        <section className="bg-white rounded-3xl border border-stone-100 shadow-sm overflow-hidden mb-8 card-split">
+          <div className="flex flex-col gap-[2px]">
+            {[komatsunagiPhotos.slice(0, 3), komatsunagiPhotos.slice(3)].map((row, r) => (
+              <div key={r} className="photo-strip">
+                {row.map((photo) => (
+                  <div key={photo.src} className="relative bg-stone-100" style={photoStyle(photo.src)}>
+                    <Image src={photo.src} alt={photo.alt} fill sizes={row.length === 2 ? "50vw" : "33vw"} className="object-cover" />
+                  </div>
+                ))}
+              </div>
+            ))}
+          </div>
+
+          <div className="p-5">
+            <div className="flex items-center gap-3 mb-3">
+              <div className="w-8 h-8 rounded-full bg-green-500 text-white flex items-center justify-center text-sm font-black shrink-0">7</div>
+              <div>
+                <h3 className="text-base font-black text-stone-800">駒繋神社</h3>
+                <span className="text-xs text-stone-400">こまつなぎじんじゃ／Komatsunagi Jinja・世田谷下馬</span>
+              </div>
+            </div>
+
+            <p className="text-sm text-stone-600 leading-relaxed mb-3">
+              供奉<strong>大國主命</strong>，以前被叫做「<strong>子の神</strong>」，保佑結緣、生意興隆、家庭平安⛩️ 創建年代不明，傳說天喜4年（1056）<strong>源義家</strong>出征前在這裡祈求武運；文治5年（1189）<strong>源賴朝</strong>出征奧州途中想起這段故事，<strong>下馬把愛馬（駒）繫在境內的松樹上</strong>祈求戰勝——「駒繋（繫馬）神社」的名字就是這樣來的，明治以後成為正式名稱。
+            </p>
+            <p className="text-sm text-stone-600 leading-relaxed mb-3">
+              附近的地名「<strong>下馬</strong>」也和賴朝有關：傳說他的馬在附近的沢（小溪）失足摔死，這一帶就被叫做「下馬引沢村」（下馬牽著走過沢的村子），大正時代改成現在的「下馬」。入口的<strong>紅色神橋</strong>是昭和26年架的，原本是跨過蛇崩川進入境內的橋，河川變成暗渠後還保留原樣，在地人叫它「<strong>赤い橋</strong>」。
+            </p>
+
+            <div className="bg-green-50 border border-green-100 rounded-xl px-4 py-3 mb-3">
+              <p className="text-xs font-bold text-green-700 mb-1">✨ 這次實際看到的（實訪・12月）</p>
+              <ul className="text-sm text-stone-600 leading-relaxed space-y-1.5">
+                <li>🌉 <strong>大鳥居與紅色神橋</strong>：入口的鳥居上垂著整片金黃的銀杏，紅色欄杆的神橋配上黃葉很好拍</li>
+                <li>🏯 <strong>社殿</strong>：綠色銅瓦屋頂配朱紅色柱子，旁邊的大銀杏轉黃，地上鋪滿落葉</li>
+                <li>⛩️ <strong>石鳥居與參道</strong>：境內還有一座石鳥居，大樹和石垣夾著的參道鋪滿銀杏葉，很安靜</li>
+                <li>🦊 <strong>稲荷社</strong>：境內一角有紅色小鳥居的稲荷社</li>
+                <li>📿 <strong>御朱印</strong>：紅字寫著「駒繋神社」「子の神」，蓋著馬具圖案的印和<strong>柿子</strong>圖案，還附一張「源氏ゆかりの子の神 駒繋神社參拜のしおり」</li>
+              </ul>
+            </div>
+
+            <div className="flex flex-wrap gap-2 mb-4">
+              {["🆓 免費參拜", "🐎 源賴朝繫馬傳說", "🌉 赤い橋（神橋）", "🏇 馬年勝守", "📿 御朱印"].map((t) => (
+                <span key={t} className="text-xs bg-green-50 text-green-700 border border-green-200 px-3 py-1 rounded-full">{t}</span>
+              ))}
+            </div>
+
+            <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
+              <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
+              <p className="text-xs text-stone-600 ib ib-pin">東京都世田谷區下馬4-27-26</p>
+              <p className="text-xs text-stone-600 ib ib-train">澀谷站搭東急巴士（渋32〜34）「駒繋神社」下車 徒步3分／東急東橫線「祐天寺」站西口 徒步15分／田園都市線「三軒茶屋」站 徒步20分</p>
+              <p className="text-xs text-stone-600 ib ib-clock">社殿 6:00〜17:00／社務所 9:30〜16:30（12:00〜13:00午休）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">參拜免費（12月御朱印500日圓，東急線花御朱印800日圓）</p>
+              <p className="text-xs text-stone-600">🏇 午年的馬授與品：うまの開運飛躍守・源賴朝騎馬的勝守・數量限定的金馬／白馬おみくじ</p>
+              <p className="text-xs text-stone-600">⏱️ 建議預留約20〜30分（參拜＋拍照＋御朱印）</p>
+              <p className="text-xs text-stone-600">📅 例祭 9月第3個週日</p>
+              <p className="text-xs text-stone-600">☎️ 03-3414-8369</p>
+            </div>
+
+            <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
+              <span className="text-sm shrink-0">💡</span>
+              <p className="text-xs text-stone-600">社務所<strong>12:00〜13:00午休</strong>，也可能因為祈願儀式沒人在，想拿御朱印的話官方建議先打電話確認。境內<strong>禁止帶寵物</strong>、禁止玩Pokémon GO等遊戲，也不能只是穿過境內抄近路。本殿左側的「<strong>子守りの狛犬</strong>」據說摸頭可以保佑求子・安產・家庭圓滿。</p>
+            </div>
+
+            <div className="flex flex-wrap gap-x-4 gap-y-2">
+              <a
+                href="https://www.komatunagi.jp/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2"
+              >
+                🔗 官方網站
+              </a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=駒繋神社+世田谷区下馬4-27-26"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2"
+              >
+                🗺️ Google 地圖
+              </a>
+            </div>
+          </div>
+        </section>
+
         {/* 旅遊小建議 */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">東京神社參拜小建議</h2>
@@ -879,6 +989,7 @@ export default function MeijiJinguPage() {
             <li>✅ 從明治神宮前站搭<strong>千代田線2站</strong>就是乃木坂，傍晚到乃木神社看<strong>紅鳥居打燈</strong>🐴（17點關門）</li>
             <li>✅ 想去松陰神社的話，在三軒茶屋轉<strong>世田谷線</strong>（路面電車）；<strong>週末去</strong>才看得到松下村塾裡面📚</li>
             <li>✅ 在澀谷逛街的空檔，<strong>金王八幡宮→澀谷氷川神社</strong>走路約15分；想要粉紅色縁結び御守就排在<strong>每月15日</strong>💗</li>
+            <li>✅ 馬年想求<strong>勝守</strong>的話，去世田谷下馬的<strong>駒繋神社</strong>，從澀谷搭巴士就到；社務所<strong>12〜13點午休</strong>🐎</li>
           </ul>
         </section>
 
@@ -890,6 +1001,7 @@ export default function MeijiJinguPage() {
             還有乃木坂站旁、馬年裡到處都是馬的乃木神社🐴<br />
             和搭路面電車去、吉田松陰長眠的松陰神社📚<br />
             最後是澀谷鬧區後面，金王八幡宮的大銀杏和澀谷氷川神社的愛心繪馬💗<br />
+            再加一間源賴朝繫過馬的駒繋神社，紅色神橋旁的銀杏到12月還是金黃的🐎<br />
             東京的神社，大的小的各有味道。
           </p>
           <div className="flex items-start gap-3 bg-yellow-50 border border-yellow-200 rounded-2xl p-4">
