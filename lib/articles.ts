@@ -32,6 +32,19 @@ export type Article = {
 
 export const ARTICLES: Article[] = [
   {
+    slug: "ikejiri-gourmet",
+    category: "ramen",
+    name: "日日烏龍麵 池尻大橋｜國產小麥粗麵×無添加飛魚高湯🍜",
+    shortLabel: "池尻大橋美食",
+    desc: "池尻大橋站東口徒步2分。招牌雞肉天婦羅烏龍麵¥900、烏龍麵¥690起，可刷卡・支付寶・微信支付",
+    tag: "東京",
+    emoji: "🍜",
+    image: "/ikejiri-gourmet/nichinichi-1.jpg",
+    areas: ["東京"],
+    published: "2026-12-02",
+    updated: "2026-12-02",
+  },
+  {
     slug: "sangenjaya-gourmet",
     category: "ramen",
     name: "萬豚記 三軒茶屋｜營業到凌晨4點的中華料理🥟",
