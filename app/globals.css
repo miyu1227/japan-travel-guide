@@ -118,13 +118,20 @@ body:has(.biz-root) {
   background-size: 56px 97px;
 }
 
-/* 本文はPCで920pxまで広がるので、帯は余白が確実に残る1440px以上でだけ出す */
+/* Widen the article and keep the illustrated margins clear of the text. */
+@media (min-width: 900px) {
+  .wagara > article.max-w-2xl,
+  .wagara > header > .max-w-2xl {
+    max-width: min(1040px, calc(100% - 64px));
+  }
+}
+
 @media (min-width: 1440px) {
   .wagara {
     background-image: url("/motifs-left.svg"), url("/motifs-right.svg"), url("/wagara.svg");
     background-repeat: repeat-y, repeat-y, repeat;
-    background-position: left 24px top 40px, right 24px top 40px, left top;
-    background-size: 200px 1100px, 200px 1100px, 56px 97px;
+    background-position: left 16px top 40px, right 16px top 40px, left top;
+    background-size: 160px auto, 160px auto, 56px 97px;
   }
 }
 
