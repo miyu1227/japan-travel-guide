@@ -187,17 +187,23 @@ export default function TokyoTowerPage() {
         <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">東京地標景點推薦（推介）</h2>
 
         <section className="bg-white rounded-3xl border border-stone-100 shadow-sm overflow-hidden mb-8 card-split">
-          <div className="photo-strip">
-            {photos.map((src, i) => (
-              <div key={i} className="relative bg-stone-100" style={photoStyle(src)}>
-                <Image
-                  src={src}
-                  alt="東京鐵塔 - 東京必去地標"
-                  fill
-                  sizes="33vw"
-                  className="object-cover"
-                  {...(i === 0 ? { priority: true } : {})}
-                />
+          <div className="flex flex-col gap-[2px]">
+            {/* 7枚を1行に並べると1枚ずつが小さすぎるので、3枚＋4枚の2行に分ける。
+                2行目の4枚は、スマホでは2×2にして小さくしすぎない */}
+            {[photos.slice(0, 3), photos.slice(3)].map((row, r) => (
+              <div key={r} className="photo-strip" style={row.length === 4 ? { gridTemplateColumns: "repeat(2, minmax(0, 1fr))" } : undefined}>
+                {row.map((src, i) => (
+                  <div key={src} className="relative bg-stone-100" style={photoStyle(src)}>
+                    <Image
+                      src={src}
+                      alt="東京鐵塔 - 東京必去地標"
+                      fill
+                      sizes={row.length === 4 ? "(min-width: 640px) 25vw, 50vw" : "33vw"}
+                      className="object-cover"
+                      {...(r === 0 && i === 0 ? { priority: true } : {})}
+                    />
+                  </div>
+                ))}
               </div>
             ))}
           </div>
