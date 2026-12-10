@@ -32,6 +32,19 @@ export type Article = {
 
 export const ARTICLES: Article[] = [
   {
+    slug: "kyoto-ramen",
+    category: "ramen",
+    name: "三田製麵所 京都四條烏丸｜小盛到大盛同價的京都沾麵🍜",
+    shortLabel: "京都沾麵",
+    desc: "四條站1分・沾麵¥960起、200g〜500g同價・早上9點開。附菜單價格、麵量、刷卡與點餐方式",
+    tag: "京都",
+    emoji: "🍜",
+    image: "/kyoto-ramen/mita-1.jpg",
+    areas: ["京都"],
+    published: "2026-12-10",
+    updated: "2026-12-10",
+  },
+  {
     slug: "ikejiri-gourmet",
     category: "ramen",
     name: "日日烏龍麵 池尻大橋｜國產小麥粗麵×無添加飛魚高湯🍜",

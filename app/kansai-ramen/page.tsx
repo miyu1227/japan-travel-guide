@@ -211,6 +211,9 @@ export default function KansaiRamenArticle() {
             <p className="text-xs text-stone-600">
               🗼 找東京的拉麵嗎？請看 <Link href="/ramen" className="text-blue-600 underline underline-offset-2 font-semibold">東京必吃拉麵推薦6選｜排隊名店・柚子鹽・家系</Link>
             </p>
+            <p className="text-xs text-stone-600 mt-1">
+              🏯 在京都想吃沾麵？請看 <Link href="/kyoto-ramen" className="text-blue-600 underline underline-offset-2 font-semibold">三田製麵所 京都四條烏丸｜小盛到大盛同價的京都沾麵</Link>
+            </p>
           </div>
         </section>
 
