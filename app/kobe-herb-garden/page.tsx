@@ -79,7 +79,7 @@ const herbPhotos = [
 ];
 
 const relatedLinks = [
-  { href: "/kobe-cafe", label: "☕ 神戶咖啡推薦｜フロインドリーブ＆異人館咖啡2選", desc: "教堂改建咖啡廳・北野異人館洋館咖啡" },
+  { href: "/kobe-cafe", label: "☕ 神戶咖啡廳5選｜教堂咖啡・巧克力老店・百年水果店", desc: "教堂改建咖啡廳・北野異人館洋館咖啡" },
   { href: "/rokko-arima", label: "🏔️ 六甲山健行推薦｜神戶登山＆有馬溫泉一日遊", desc: "登山＋纜車＋溫泉完美行程" },
   { href: "/shukugawa", label: "☕ 夙川咖啡廳推薦2選｜法式可麗餅＆精品咖啡", desc: "關西必去咖啡廳" },
 ];

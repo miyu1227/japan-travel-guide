@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/kobe-cafe";
 const OG_IMAGE = "/kobe-cafe/caffarel-3.jpg";
 
 export const metadata: Metadata = {
-  title: "神戶咖啡廳推薦4選｜三宮・北野的教堂咖啡與巧克力老店【實際造訪】",
+  title: "神戶咖啡廳5選｜教堂咖啡・巧克力老店・百年水果店✅實訪",
   description:
-    "教堂改建的「フロインドリーブ」、北野異人館的「パンとエスプレッソと」、熊熊主題吃到飽「くまポチ邸」、巧克力老店「Caffarel」。附交通、營業時間與散步路線。",
+    "三宮・元町走路可到的5間：教堂改建的フロインドリーブ、北野異人館咖啡、熊熊麵包吃到飽、Caffarel巧克力、1912年創業水果店紅萬的水果三明治與聖代。附交通與公休日。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "神戶咖啡廳推薦4選｜三宮・北野的教堂咖啡與巧克力老店",
-    description: "教堂咖啡廳・北野異人館咖啡・熊熊麵包吃到飽・義大利巧克力老店。神戶必去4間人氣咖啡廳。",
+    title: "神戶咖啡廳5選｜教堂咖啡・巧克力老店・百年水果店",
+    description: "教堂咖啡廳・北野異人館咖啡・熊熊麵包吃到飽・義大利巧克力老店・百年水果店紅萬的水果聖代。神戶5間人氣咖啡廳。",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "神戶咖啡廳推薦4選｜三宮・北野的教堂咖啡與巧克力老店",
-    description: "教堂咖啡廳・異人館咖啡・熊熊麵包吃到飽・義大利巧克力老店☕",
+    title: "神戶咖啡廳5選｜教堂咖啡・巧克力老店・百年水果店",
+    description: "教堂咖啡廳・異人館咖啡・熊熊麵包吃到飽・義大利巧克力老店・百年水果店紅萬🍓",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "神戶咖啡廳推薦4選｜三宮・北野的教堂咖啡與巧克力老店【實際造訪】",
-  description: "神戶必去咖啡廳：教堂改建的フロインドリーブ生田店、北野異人館的パンとエスプレッソと異人館、熊熊主題麵包吃到飽的ケーニヒスクローネ くまポチ邸，以及義大利巧克力老店Caffarel 神戶北野本店。",
+  headline: "神戶咖啡廳5選｜教堂咖啡・巧克力老店・百年水果店✅實訪",
+  description: "神戶必去咖啡廳：教堂改建的フロインドリーブ生田店、北野異人館的パンとエスプレッソと異人館、熊熊主題麵包吃到飽的ケーニヒスクローネ くまポチ邸、義大利巧克力老店Caffarel 神戶北野本店，以及1912年創業的水果店紅萬（Beniman）神戶元町店。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-10T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -72,6 +72,7 @@ const freundliebPhotos = ["/kobe-cafe/freundlieb-1.jpg", "/kobe-cafe/freundlieb-
 const panePhotos = ["/kobe-cafe/pane-1.jpg", "/kobe-cafe/pane-2.jpg", "/kobe-cafe/pane-3.jpg"];
 const kumapochiPhotos = ["/kobe-cafe/kumapochi-1.jpg", "/kobe-cafe/kumapochi-2.jpg"];
 const caffarelPhotos = ["/kobe-cafe/caffarel-1.jpg", "/kobe-cafe/caffarel-2.jpg", "/kobe-cafe/caffarel-3.jpg"];
+const benimanPhotos = ["/kobe-cafe/beniman-1.jpg", "/kobe-cafe/beniman-2.jpg", "/kobe-cafe/beniman-3.jpg"];
 
 const relatedLinks = [
   { href: "/shukugawa", label: "☕ 夙川おすすめカフェ2選｜兵庫・神戸", desc: "ガレットランチ＆本格コーヒー" },
@@ -80,10 +81,11 @@ const relatedLinks = [
 ];
 
 const faqItems = [
-  { q: "神戶咖啡廳推薦哪幾間？", a: "實際走訪推薦4間：生田神社旁教堂改建的德式麵包老店フロインドリーブ、北野異人館的パンとエスプレッソと異人館、麵包吃到飽的くまポチ邸、以及巧克力老店Caffarel神戶北野本店。全部在三宮站走路15分內，可以串成一天。" },
+  { q: "神戶咖啡廳推薦哪幾間？", a: "實際走訪推薦5間：生田神社旁教堂改建的德式麵包老店フロインドリーブ、北野異人館的パンとエスプレッソと異人館、麵包吃到飽的くまポチ邸、巧克力老店Caffarel神戶北野本店，以及元町的百年水果店紅萬（Beniman）。前4間在三宮・北野一帶，紅萬在元町站南邊，可以串成一天。" },
+  { q: "紅萬（Beniman／ベニマン）是什麼店？", a: "1912年（大正元年）創業的送禮用高級水果專賣店，1983年在神戶開了第一間水果甜點店（Fruit Parlour）。店內可以吃到水果三明治、季節限定水果聖代、鬆餅，也能買水果與無添加的自家製果醬。" },
   { q: "需要排隊嗎？", a: "フロインドリーブ的熱門時段常要排隊，くまポチ邸平日開店前就有人排。四間都建議平日上午造訪。" },
   { q: "四間怎麼串成一天？", a: "三宮→生田神社→フロインドリーブ→托爾街的Caffarel→北野異人館街，這條路線走起來剛剛好。" },
-  { q: "公休日是哪天？", a: "フロインドリーブ生田店週三休、Caffarel 神戶北野本店週二休（L.O. 17:00）。出發前以官網為準。" },
+  { q: "公休日是哪天？", a: "フロインドリーブ生田店週三休、Caffarel 神戶北野本店週二休（L.O. 17:00）、紅萬 神戶元町店週一・週四休（遇國定假日照常營業）。出發前以官網為準。" },
   { q: "預算大概多少？", a: "每人約¥1,200〜¥2,500。くまポチ邸的主餐約¥2,310起，含麵包吃到飽與迷你甜點。" },
   { q: "可以順便買什麼伴手禮（手信）？", a: "フロインドリーブ生田店的樓下就是烘焙坊，可以買到德式餅乾（曲奇）當伴手禮。Caffarel 神戶北野本店的貓咪造型巧克力做得很可愛，送人幾乎不會失手；杜林名產「Bicerin」則是巧克力、濃縮咖啡與牛奶分三層的熱飲，適合在店裡喝。" },
 ];
@@ -124,9 +126,9 @@ export default function KobeCafePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          神戶咖啡廳推薦4選｜三宮・北野的<br />教堂咖啡、熊熊麵包吃到飽＆巧克力老店☕
+          神戶咖啡廳5選｜三宮・北野・元町的<br />教堂咖啡、巧克力老店＆百年水果店☕
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-10</p>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -135,10 +137,10 @@ export default function KobeCafePage() {
             神戶從明治時代就深受西洋文化影響，是日本最早接觸咖啡與西式點心的地區之一☕ 整座城市充滿異國風情，街角隨處都能遇見有故事的咖啡廳。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
-            這次推薦（推介）的是四間實際造訪過、最有特色的<strong>神戶咖啡廳</strong>——由教堂改建的歷史名店<strong>「フロインドリーブ 生田店」</strong>、位於北野異人館街、洋館氛圍滿點的<strong>「パンとエスプレッソと異人館」</strong>、超人氣熊熊主題、麵包吃到飽的<strong>「ケーニヒスクローネ くまポチ邸」</strong>，以及來自義大利杜林的巧克力老店<strong>「Caffarel 神戶北野本店」</strong>。
+            這次推薦（推介）的是五間實際造訪過、最有特色的<strong>神戶咖啡廳</strong>——由教堂改建的歷史名店<strong>「フロインドリーブ 生田店」</strong>、位於北野異人館街、洋館氛圍滿點的<strong>「パンとエスプレッソと異人館」</strong>、超人氣熊熊主題、麵包吃到飽的<strong>「ケーニヒスクローネ くまポチ邸」</strong>、來自義大利杜林的巧克力老店<strong>「Caffarel 神戶北野本店」</strong>，以及1912年創業、神戶第一間水果甜點店<strong>「紅萬（Beniman）神戶元町店」</strong>。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            這篇寫給<strong>安排神戶半日〜一日散步、想挑一間坐下來休息</strong>的台灣・香港旅人。<strong>你會知道</strong>：四間各自的特色與價格帶、公休日與容易排隊的時段、從三宮・元町怎麼走，還有怎麼把它們串成一條散步路線。
+            這篇寫給<strong>安排神戶半日〜一日散步、想挑一間坐下來休息</strong>的台灣・香港旅人。<strong>你會知道</strong>：五間各自的特色與價格帶、公休日與容易排隊的時段、從三宮・元町怎麼走，還有怎麼把它們串成一條散步路線。
           </p>
         </section>
 
@@ -174,11 +176,18 @@ export default function KobeCafePage() {
                 <p className="text-xs text-stone-500 leading-relaxed">杜林老牌巧克力品牌的日本唯一咖啡空間，貓咪巧克力超好買</p>
               </div>
             </div>
+            <div className="flex gap-3">
+              <span className="text-pink-400 font-black text-sm shrink-0">▸</span>
+              <div>
+                <p className="text-sm font-bold text-stone-700">紅萬 神戶元町店 → 百年水果店的水果三明治・聖代</p>
+                <p className="text-xs text-stone-500 leading-relaxed">1912年創業的送禮水果專賣店，神戶第一間水果甜點店，安靜好坐</p>
+              </div>
+            </div>
           </div>
         </section>
 
         {/* H2 */}
-        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">神戶咖啡推薦・4選</h2>
+        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">神戶咖啡推薦・5選</h2>
 
         {/* Spot 1: フロインドリーブ */}
         <section className="bg-white rounded-3xl border border-stone-100 shadow-sm overflow-hidden mb-6 card-split">
@@ -449,16 +458,95 @@ export default function KobeCafePage() {
           </div>
         </section>
 
+
+        {/* Spot 5: 紅萬 神戸元町店 */}
+        <section className="bg-white rounded-3xl border border-stone-100 shadow-sm overflow-hidden mb-8 card-split">
+          <div className="photo-strip">
+            {benimanPhotos.map((src, i) => (
+              <div key={i} className="relative bg-stone-100" style={photoStyle(src)}>
+                <Image
+                  src={src}
+                  alt={["紅萬 神戶元町店的水果三明治、季節水果聖代與鬆餅水果盤", "紅萬的鬆餅與哈密瓜水果盤", "紅萬 神戶元町店的紅色遮陽棚外觀"][i]}
+                  fill
+                  sizes="33vw"
+                  className="object-cover"
+                />
+              </div>
+            ))}
+          </div>
+
+          <div className="p-5">
+            <div className="flex items-center gap-3 mb-3">
+              <div className="w-8 h-8 rounded-full bg-pink-500 text-white flex items-center justify-center text-sm font-black shrink-0">5</div>
+              <div>
+                <h3 className="text-base font-black text-stone-800">紅萬 神戶元町店</h3>
+                <span className="text-xs text-stone-400">Fruit Salon Beniman（ベニマン）</span>
+              </div>
+            </div>
+
+            <p className="text-sm text-stone-600 leading-relaxed mb-3">
+              <strong>1912年（大正元年）創業</strong>的送禮用高級水果專賣店，1983年在這裡開了<strong>神戶第一間水果甜點店（Fruit Parlour）</strong>🍓 店名的「紅」指紅通通的水果、「萬」是種類多的意思。紅色遮陽棚掛著「Fruit Salon Beniman」的旗子，就在石造大樓的一樓，店內是白色桌巾、安靜好坐的老派水果沙龍。
+            </p>
+
+            <div className="bg-pink-50 border border-pink-100 rounded-xl px-4 py-3 mb-3">
+              <p className="text-xs font-bold text-pink-600 mb-1">✨ 推薦給旅客的理由</p>
+              <p className="text-sm text-stone-600 leading-relaxed">
+                水果店自己挑的水果，直接做成甜點——這是紅萬最大的魅力✨ 這次點了夾滿柳橙、奇異果的<strong>水果三明治（水果三文治）</strong>、插滿洋梨與蘋果的<strong>季節水果聖代（芭菲）</strong>，還有附<strong>哈密瓜、香草冰淇淋（雪糕）</strong>的鬆餅盤，配一壺紅茶剛剛好🫖 聖代的水果跟著季節換，冬天是草莓、秋天是柿子或洋梨，每次去都不一樣。店裡也能買水果和<strong>無添加自家製果醬</strong>，當伴手禮（手信）很體面。
+              </p>
+            </div>
+
+            <div className="flex flex-wrap gap-2 mb-4">
+              {["🍓 百年水果店", "🥪 水果三明治", "🍐 季節水果聖代", "🧇 鬆餅水果盤", "🫙 自家製果醬"].map((t) => (
+                <span key={t} className="text-xs bg-pink-50 text-pink-700 border border-pink-200 px-3 py-1 rounded-full">{t}</span>
+              ))}
+            </div>
+
+            <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
+              <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
+              <p className="text-xs text-stone-600 ib ib-pin">兵庫縣神戶市中央區榮町通4丁目3-5 每日新聞神戶大樓1F</p>
+              <MapButton name="紅萬 神戸元町店" address="兵庫県神戸市中央区栄町通4丁目3-5 毎日新聞神戸ビル1F" />
+              <p className="text-xs text-stone-600 ib ib-train">地下鐵海岸線「港元町（みなと元町）」站 徒步1分／JR・阪神「元町」站西口 徒步約5分</p>
+              <p className="text-xs text-stone-600 ib ib-clock">11:00〜18:00（L.O. 17:30）／週一・週四公休（遇國定假日照常營業）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">價格依季節水果變動，以店內菜單為準</p>
+            </div>
+
+            <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
+              <span className="text-sm shrink-0">💡</span>
+              <p className="text-xs text-stone-600">季節聖代每一款的供應期都很短，想吃的口味先看官方Instagram；<strong>午餐菜單只有平日</strong>。官網沒寫付款方式，建議備好現金</p>
+            </div>
+
+            <div className="flex flex-wrap gap-4">
+              <a
+                href="https://www.beniman.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2"
+              >
+                🔗 官方網站
+              </a>
+              <a
+                href="https://www.instagram.com/beniman.kobe/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2"
+              >
+                📷 官方Instagram
+              </a>
+            </div>
+          </div>
+        </section>
+
         {/* 旅遊小建議 */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">神戶咖啡散步小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 四間都是人氣店，建議<strong>平日上午</strong>造訪比較不用排隊</li>
+            <li>✅ 前四間都是人氣店，建議<strong>平日上午</strong>造訪比較不用排隊</li>
+            <li>✅ 紅萬在元町站南邊，逛完元町商店街・南京町（中華街）走過去剛好，適合當下午茶🍓</li>
             <li>✅ 三宮→生田神社→フロインドリーブ→托爾街的Caffarel→北野異人館街，路線剛剛好可以串成散步行程</li>
             <li>✅ くまポチ邸的麵包吃到飽建議空腹前往，開店前就會排隊要有心理準備🥐</li>
             <li>✅ 神戶是個小巧的城市，幾乎所有景點都能用走的串起來👟</li>
             <li>✅ フロインドリーブ的德式餅乾很適合當伴手禮帶回家🍪</li>
-            <li>✅ Caffarel<strong>週二公休</strong>、フロインドリーブ<strong>週三公休</strong>，安排行程時要注意</li>
+            <li>✅ Caffarel<strong>週二公休</strong>、フロインドリーブ<strong>週三公休</strong>、紅萬<strong>週一・週四公休</strong>，安排行程時要注意</li>
             <li>✅ 出發前查詢營業時間與公休日，避免白跑一趟</li>
           </ul>
         </section>
@@ -466,7 +554,7 @@ export default function KobeCafePage() {
         {/* ぽやぴよ */}
         <div className="bg-white rounded-3xl border border-yellow-200 shadow-sm p-6 mb-10">
           <p className="text-sm text-stone-600 leading-relaxed mb-4">
-            夢幻教堂咖啡廳、洋館裡的麵包店、療癒的熊熊麵包吃到飽，再加上義大利巧克力老店的甜點盤——四間風格完全不同，但都讓人難忘✨<br />
+            夢幻教堂咖啡廳、洋館裡的麵包店、療癒的熊熊麵包吃到飽、義大利巧克力老店的甜點盤，再加上百年水果店的水果聖代——五間風格完全不同，但都讓人難忘✨<br />
             來神戶旅遊，請務必挑一兩間排進咖啡散步行程！
           </p>
           <div className="flex items-start gap-3 bg-yellow-50 border border-yellow-200 rounded-2xl p-4">

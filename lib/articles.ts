@@ -580,15 +580,15 @@ export const ARTICLES: Article[] = [
   {
     slug: "kobe-cafe",
     category: "cafe",
-    name: "神戶咖啡廳推薦4選｜三宮・北野的教堂咖啡與巧克力老店☕",
+    name: "神戶咖啡廳5選｜教堂咖啡・巧克力老店・百年水果店☕",
     shortLabel: "神戶咖啡",
-    desc: "教堂改建咖啡廳・北野異人館洋館咖啡・熊熊麵包吃到飽・Caffarel義大利巧克力，神戶必去4間人氣店",
+    desc: "教堂改建咖啡廳・北野異人館洋館咖啡・熊熊麵包吃到飽・Caffarel義大利巧克力・百年水果店紅萬的水果聖代，神戶5間人氣店",
     tag: "兵庫",
     emoji: "☕",
     image: "/kobe-cafe/caffarel-3.jpg",
     areas: ["兵庫"],
     published: "2026-07-01",
-    updated: "2026-09-07",
+    updated: "2026-12-10",
   },
   {
     slug: "shukugawa",
