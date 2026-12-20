@@ -16,7 +16,7 @@ const OG_IMAGE = "/akasaka-chungsol/chungsol-1.jpg";
 export const metadata: Metadata = {
   title: "青松・Nurunji 赤坂｜24小時韓國料理＆深夜烤肉✅實吃",
   description:
-    "赤坂站徒步2〜3分的韓國料理2間：24小時營業、小菜免費續的青松（百名店2026），和同棟1樓、平日開到清晨5點的Nurunji（烤五花肉¥1,265起・可用PayPay）。",
+    "赤坂站徒步2〜3分的韓國料理2間：24小時營業、小菜免費續的青松（百名店2026），和同棟1樓、平日開到清晨5點的Nurunji（週末午餐¥705起・可用PayPay）。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -96,12 +96,12 @@ const nPhotos = [
   { src: `${P}/nurunzi-5.jpg`, alt: "晚上的Nurunji 赤坂店門口，發光的片假名招牌，入口牆上貼滿簽名" },
 ];
 
-// ホットペッパー料理ページ（税込・2020/12更新）
+// 晚餐の主な料理（ホットペッパーの単品価格は2020年のままで実際と違ったので、値段は載せない）
 const nMenuGroups = [
-  { title: "🥓 烤肉（2人份起點）", items: "豬五花生三層肉サムギョプサル ¥1,265（招牌）／豬カンナ三層肉 ¥1,320／辣味豬カンナ三層肉 ¥1,375／牛カンナ三層肉 ¥1,485／牛蔥鹽牛舌 ¥1,265／牛橫膈膜ハラミ ¥1,265／牛小腸 ¥1,045（皆為一人份）" },
-  { title: "🍲 鍋・湯", items: "部隊鍋プデチゲ ¥3,850／馬鈴薯排骨湯カムジャタン ¥3,850／海鮮鍋 ¥4,400／自家製人蔘雞湯 ¥2,750／泡菜鍋・大醬鍋・嫩豆腐鍋 各¥1,320" },
-  { title: "🥞 煎餅・一品・海鮮", items: "海鮮蔥煎餅 ¥1,650／起司煎餅 ¥1,650／煎餅拼盤 ¥3,850／菜包肉ポッサム ¥3,850（要預約）／辣炒豬肉魷魚オサムブルコギ ¥3,850／活章魚 ¥2,420" },
-  { title: "🍚 飯・麵", items: "石鍋拌飯 ¥1,210／鍋巴（附醃魷魚）¥1,100／冷麵 ¥990／拌冷麵 ¥1,100" },
+  { title: "🥓 烤肉（2人份起點）", items: "豬五花生三層肉サムギョプサル（招牌）／豬カンナ三層肉（含辣味）／牛カンナ三層肉／牛蔥鹽牛舌／牛橫膈膜ハラミ／牛小腸" },
+  { title: "🍲 鍋・湯", items: "部隊鍋プデチゲ／馬鈴薯排骨湯カムジャタン／海鮮鍋／自家製人蔘雞湯／泡菜鍋・大醬鍋・嫩豆腐鍋" },
+  { title: "🥞 煎餅・一品・海鮮", items: "海鮮蔥煎餅／起司煎餅／煎餅拼盤／菜包肉ポッサム（要預約）／辣炒豬肉魷魚オサムブルコギ／醬油醃蟹／活章魚" },
+  { title: "🍚 飯・麵", items: "石鍋拌飯／鍋巴（附醃魷魚）／冷麵／拌冷麵" },
 ];
 
 const nLunchItems = "辛拉麵 ¥705・拌飯 ¥810・石鍋拌飯 ¥910・嫩豆腐鍋 ¥810・人蔘雞湯 ¥1,010・起司辣炒雞 ¥1,010・燉排骨カルビチム ¥1,225";
@@ -141,7 +141,7 @@ const faqItems = [
   },
   {
     q: "Nurunji的價錢多少？可以用PayPay嗎？",
-    a: "預算晚餐約¥2,001〜3,000、套餐¥4,500起。烤五花肉一人份¥1,265（2人份起點），鍋類¥3,850左右（2020年的菜單價格，以店內為準）。可刷卡（VISA・Master・AMEX・Diners・JCB），QR碼支付只能用PayPay，不能用交通IC卡等電子錢包。",
+    a: "ホットペッパー寫的預算是晚餐約¥2,001〜3,000、套餐¥4,500起。週末午餐¥705〜1,225（附白飯和6道小菜）。晚上的烤五花肉2人份起點，網路上的單點價格是舊資料、和實際不一樣，請以店內菜單為準。可刷卡（VISA・Master・AMEX・Diners・JCB），QR碼支付只能用PayPay，不能用交通IC卡等電子錢包。",
   },
 ];
 
@@ -208,8 +208,8 @@ export default function AkasakaChungsolPage() {
               </thead>
               <tbody>
                 <tr className="border-t border-stone-100"><td className="p-2 font-bold">營業時間</td><td className="p-2">本館24小時・全年無休</td><td className="p-2">平日17:00〜清晨5:00／週末11:30〜23:00</td></tr>
-                <tr className="border-t border-stone-100"><td className="p-2 font-bold">午餐</td><td className="p-2">每天・¥1,100起</td><td className="p-2">只有週末</td></tr>
-                <tr className="border-t border-stone-100"><td className="p-2 font-bold">烤五花肉</td><td className="p-2">¥1,650／人</td><td className="p-2">¥1,265／人</td></tr>
+                <tr className="border-t border-stone-100"><td className="p-2 font-bold">午餐</td><td className="p-2">每天</td><td className="p-2">只有週末 11:30〜15:00</td></tr>
+                <tr className="border-t border-stone-100"><td className="p-2 font-bold">午餐價格</td><td className="p-2">拌飯¥1,100・定食¥1,210〜1,430</td><td className="p-2">辛拉麵¥705・拌飯¥810〜燉排骨¥1,225</td></tr>
                 <tr className="border-t border-stone-100"><td className="p-2 font-bold">付款</td><td className="p-2">信用卡（不能QR碼）</td><td className="p-2">信用卡・PayPay</td></tr>
                 <tr className="border-t border-stone-100"><td className="p-2 font-bold">適合</td><td className="p-2">清晨・一個人吃湯和定食</td><td className="p-2">深夜和朋友吃烤肉、喝酒</td></tr>
               </tbody>
@@ -358,13 +358,13 @@ export default function AkasakaChungsolPage() {
             </div>
 
             <div className="flex flex-wrap gap-2 mb-4">
-              {["🌙 平日開到清晨5點", "🥓 烤五花肉¥1,265起", "🦀 醬油醃蟹", "📱 可用PayPay", "💳 可刷卡", "🚃 赤坂站徒步2分"].map((t) => (
+              {["🌙 平日開到清晨5點", "🍱 週末午餐¥705起", "🦀 醬油醃蟹", "📱 可用PayPay", "💳 可刷卡", "🚃 赤坂站徒步2分"].map((t) => (
                 <span key={t} className="text-xs bg-red-50 text-red-700 border border-red-200 px-3 py-1 rounded-full">{t}</span>
               ))}
             </div>
 
             <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 mb-3">
-              <p className="text-xs font-bold text-amber-700 mb-2">📋 菜單與價錢（含稅・ホットペッパー）</p>
+              <p className="text-xs font-bold text-amber-700 mb-2">📋 晚餐的主要菜單（價格以店內為準）</p>
               <ul className="text-xs text-stone-600 space-y-1.5">
                 {nMenuGroups.map((g) => (
                   <li key={g.title}>
@@ -381,7 +381,7 @@ export default function AkasakaChungsolPage() {
                 部隊鍋＋三層肉等7道 <strong>¥6,600</strong>／8道 <strong>¥7,700</strong>（含稅，週一〜五・假日前一天）。喝到飽有真露、Chamisul、馬格利等韓國酒
               </p>
               <p className="text-[11px] text-stone-500 leading-relaxed mt-2 pt-2 border-t border-amber-200">
-                ※ 單點與午餐價格為ホットペッパー2020年更新的資料（午餐未標示是否含稅），套餐為2025年12月的資料，請以店內菜單為準。
+                ※ 午餐價格為ホットペッパー的資料（未標示是否含稅），套餐為2025年12月的資料。晚上的單點價格網路上是舊資料、和實際不一樣，所以這裡不列，請看店內菜單。
               </p>
             </div>
 

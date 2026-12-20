@@ -88,7 +88,7 @@ export const ARTICLES: Article[] = [
     category: "ramen",
     name: "青松・Nurunji 赤坂｜24小時韓國料理＆深夜烤肉🇰🇷",
     shortLabel: "赤坂韓國料理2間",
-    desc: "同一棟的2間：24小時・小菜免費續的百名店青松，和平日開到清晨5點、烤五花肉¥1,265起的Nurunji",
+    desc: "同一棟的2間：24小時・小菜免費續的百名店青松，和平日開到清晨5點、週末午餐¥705起的Nurunji",
     tag: "東京",
     emoji: "🇰🇷",
     image: "/akasaka-chungsol/chungsol-1.jpg",
