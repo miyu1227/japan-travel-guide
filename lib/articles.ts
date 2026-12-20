@@ -437,15 +437,15 @@ export const ARTICLES: Article[] = [
   {
     slug: "yoyogi-park-cafe",
     category: "cafe",
-    name: "代代木公園咖啡廳2選｜VERVE COFFEE＆nephew☕",
+    name: "代代木公園咖啡廳3選｜VERVE COFFEE＆nephew＆Beasty Coffee☕",
     shortLabel: "代代木公園咖啡",
-    desc: "代代木公園站徒步2〜3分。狗狗可進店的VERVE，和手作蛋糕擺滿吧台的nephew（只收電子支付）",
+    desc: "代代木公園站徒步2〜5分。狗狗可進店的VERVE、手作蛋糕擺滿吧台的nephew、店內有烘豆機的Beasty Coffee",
     tag: "東京",
     emoji: "☕",
     image: "/yoyogi-park-cafe/nephew-1.jpg",
     areas: ["東京"],
     published: "2026-10-16",
-    updated: "2026-10-16",
+    updated: "2026-12-20",
   },
   {
     slug: "roppongi-cafe",

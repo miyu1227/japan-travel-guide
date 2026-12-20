@@ -136,7 +136,7 @@ const gateTimes = [
 ];
 
 const relatedLinks = [
-  { href: "/yoyogi-park-cafe", label: "☕ 代代木公園咖啡廳2選｜VERVE COFFEE＆nephew", desc: "明治神宮隔壁就是代代木公園，參拜完喝一杯" },
+  { href: "/yoyogi-park-cafe", label: "☕ 代代木公園咖啡廳3選｜VERVE COFFEE＆nephew＆Beasty", desc: "明治神宮隔壁就是代代木公園，參拜完喝一杯" },
   { href: "/futakotamagawa", label: "🍽️ 二子玉川美食5選｜芝麻街主題店・中華・甜點", desc: "桜新町搭田園都市線往郊外2站就到二子玉川（松陰神社也在同一條線上）" },
   { href: "/enoshima-kamakura", label: "🌊 江之島・鎌倉一日遊｜江島神社・吻仔魚丼", desc: "東京神社再加一站：海邊的江島神社" },
 ];

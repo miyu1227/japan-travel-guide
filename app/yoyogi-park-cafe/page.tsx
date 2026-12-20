@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/yoyogi-park-cafe";
 const OG_IMAGE = "/yoyogi-park-cafe/nephew-1.jpg";
 
 export const metadata: Metadata = {
-  title: "VERVE COFFEE＆nephew｜代代木公園咖啡廳2選✅實訪",
+  title: "VERVE＆nephew＆Beasty Coffee｜代代木公園咖啡廳3選✅實訪",
   description:
-    "代代木公園站徒步2〜3分的2間。VERVE COFFEE 7:00開門、狗狗可進店；nephew 8:00開門、秋季布丁芭菲與手作蛋糕¥600，只收電子支付。",
+    "代代木公園站徒步2〜5分的3間。VERVE 7:00開門、狗狗可進店；nephew手作蛋糕¥600；amadana的Beasty Coffee店內有烘豆機。後2間只收電子支付。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "代代木公園咖啡廳2選｜VERVE COFFEE＆nephew",
-    description: "代代木公園站徒步2〜3分。狗狗可進店的加州咖啡VERVE，和蛋糕擺滿吧台的nephew。",
+    title: "代代木公園咖啡廳3選｜VERVE COFFEE＆nephew＆Beasty Coffee",
+    description: "代代木公園站徒步2〜5分。狗狗可進店的加州咖啡VERVE、蛋糕擺滿吧台的nephew，和amadana開的Beasty Coffee。",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "VERVE COFFEE＆nephew｜代代木公園咖啡廳2選",
-    description: "代代木公園站徒步2〜3分・早上就開的2間咖啡廳☕",
+    title: "VERVE＆nephew＆Beasty Coffee｜代代木公園咖啡廳3選",
+    description: "代代木公園站徒步2〜5分・早上就開的3間咖啡廳☕",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "代代木公園咖啡廳2選｜VERVE COFFEE ROASTERS＆nephew【實際造訪】",
-  description: "代代木公園站旁的VERVE COFFEE ROASTERS YOYOGI PARK與nephew。交通、營業時間、付款方式、寵物、甜點價格與座位。",
+  headline: "代代木公園咖啡廳3選｜VERVE COFFEE ROASTERS＆nephew＆Beasty Coffee【實際造訪】",
+  description: "代代木公園站旁的VERVE COFFEE ROASTERS YOYOGI PARK、nephew與Beasty Coffee cafe laboratory。交通、營業時間、付款方式、寵物、甜點價格與座位。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-10-16T00:00:00+09:00",
-  dateModified: "2026-10-16T00:00:00+09:00",
+  dateModified: "2026-12-20T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -81,6 +81,12 @@ const nephewPhotos = [
   { src: "/yoyogi-park-cafe/nephew-3.jpg", alt: "nephew 的熱拿鐵（深藍色杯子）、冰拿鐵和一片栗子蛋糕，放在白色磁磚桌上" },
   { src: "/yoyogi-park-cafe/nephew-4.jpg", alt: "nephew 吧台上的整顆蛋糕、布朗尼和馬芬，背景是藍色磁磚牆" },
   { src: "/yoyogi-park-cafe/nephew-5.jpg", alt: "nephew 的藍色店門與看板 - Cafe & Bistro bar，Morning 8am-11am、Cafe 11am-5pm、Bistro & Bar 7pm-0am" },
+];
+
+const beastyPhotos = [
+  { src: "/yoyogi-park-cafe/beasty-1.jpg", alt: "Beasty Coffee 的拿鐵（拉花）和可可蛋塔，深色馬克杯與綠色花邊小盤，放在木頭吧台上" },
+  { src: "/yoyogi-park-cafe/beasty-2.jpg", alt: "Beasty Coffee cafe laboratory 店內 - 清水模牆、吊燈、長木桌上的手沖壺和咖啡豆罐，玻璃隔間裡是烘豆機" },
+  { src: "/yoyogi-park-cafe/beasty-3.jpg", alt: "Beasty Coffee 富ヶ谷店門口 - 松果聖誕花圈、OPEN牌，櫥窗層架上擺著咖啡豆和自家帽子周邊" },
 ];
 
 const relatedLinks = [
@@ -124,11 +130,23 @@ const faqItems = [
   },
   {
     q: "VERVE 和 nephew 要選哪一間？",
-    a: "帶狗、想喝手沖或一保堂抹茶、需要插座 → VERVE COFFEE（7點就開）。想吃蛋糕、芭菲等甜點，或晚上想喝一杯 → nephew。兩間走路只差幾分鐘，排在同一天也可以。",
+    a: "帶狗、想喝手沖或一保堂抹茶、需要插座 → VERVE COFFEE（7點就開）。想吃蛋糕、芭菲等甜點，或晚上想喝一杯 → nephew。想在安靜的清水模空間喝一杯、看看店內的烘豆機 → Beasty Coffee。3間都在代代木公園站附近，排在同一天也可以。",
   },
   {
     q: "不喝咖啡也可以去嗎？",
     a: "可以。VERVE 有京都老字號「一保堂茶舗」的抹茶拿鐵、煎茶和玄米茶，牛奶可以免費換成低脂牛奶、豆漿或杏仁奶。nephew 造訪當天的季節飲料有焙茶拿鐵（Hojicha Latte）、焦糖栗子拿鐵、紫地瓜拿鐵。",
+  },
+  {
+    q: "Beasty Coffee 是什麼？",
+    a: "設計家電品牌「amadana」做的咖啡品牌，日文寫作「ビースティーコーヒー」。富ヶ谷的「Beasty Coffee [cafe laboratory]」是它的旗艦店（官網寫 FLAGSHIP CAFE / TOKYO - OKUSHIBU），用自家原創配方豆沖煮，店內有濃縮咖啡機和測試用的烘豆機，也開烘豆和手沖的體驗課。",
+  },
+  {
+    q: "Beasty Coffee 怎麼去？幾點開？",
+    a: "地址：東京都澀谷區富ヶ谷1-19-3。千代田線「代々木公園」駅2號出口徒步約5分；小田急線「代々木八幡」駅徒步約5分；JR原宿站徒步約15分。官網和Instagram寫的營業時間是9:00〜18:00（最後點餐17:30）。",
+  },
+  {
+    q: "Beasty Coffee 可以付現金嗎？",
+    a: "不行。官網寫的是「完全キャッシュレス決済」（完全無現金），請帶信用卡或手機支付。",
   },
 ];
 
@@ -158,9 +176,9 @@ export default function YoyogiParkCafePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          代代木公園咖啡廳2選<br />VERVE COFFEE ＆ nephew・早上就開的公園旁咖啡☕
+          代代木公園咖啡廳3選<br />VERVE COFFEE・nephew・Beasty Coffee，早上就開的公園旁咖啡☕
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-10-16</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-20</p>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -169,7 +187,7 @@ export default function YoyogiParkCafePage() {
             代代木公園是東京市中心最大的公園之一，<strong>免費入園</strong>、草皮很大，週末很多人來散步、遛狗🐕 可是公園周邊能好好坐下來的咖啡廳意外地不多。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            這次推薦（推介）兩間，都在千代田線<strong>「代々木公園」站走路2〜3分鐘</strong>的地方：狗狗店內也能進、早上7點開門的加州精品咖啡<strong>「VERVE COFFEE ROASTERS」</strong>，和吧台上擺滿手作蛋糕、晚上變成餐酒館的<strong>「nephew」</strong>。
+            這次推薦（推介）三間，都在千代田線<strong>「代々木公園」站走路2〜5分鐘</strong>的地方：狗狗店內也能進、早上7點開門的加州精品咖啡<strong>「VERVE COFFEE ROASTERS」</strong>，吧台上擺滿手作蛋糕、晚上變成餐酒館的<strong>「nephew」</strong>，還有設計家電品牌 amadana 開的清水模咖啡廳<strong>「Beasty Coffee」</strong>。
           </p>
         </section>
 
@@ -177,29 +195,30 @@ export default function YoyogiParkCafePage() {
 
         {/* 比較 */}
         <section className="bg-white rounded-2xl border border-stone-100 shadow-sm p-5 mb-8">
-          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">2間怎麼選？一眼比較</h2>
+          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">3間怎麼選？一眼比較</h2>
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-stone-600">
               <thead>
                 <tr className="border-b border-stone-200 text-stone-500">
                   <th className="text-left py-2 pr-2 font-bold"></th>
                   <th className="text-left py-2 pr-2 font-bold">VERVE COFFEE</th>
-                  <th className="text-left py-2 font-bold">nephew</th>
+                  <th className="text-left py-2 pr-2 font-bold">nephew</th>
+                  <th className="text-left py-2 font-bold">Beasty Coffee</th>
                 </tr>
               </thead>
               <tbody>
-                <tr className="border-b border-stone-100"><td className="py-2 pr-2 font-bold">開門</td><td className="py-2 pr-2">7:00〜21:00</td><td className="py-2">8:00〜17:00／19:00〜24:00</td></tr>
-                <tr className="border-b border-stone-100"><td className="py-2 pr-2 font-bold">強項</td><td className="py-2 pr-2">手沖咖啡・一保堂抹茶</td><td className="py-2">手作蛋糕・季節芭菲</td></tr>
-                <tr className="border-b border-stone-100"><td className="py-2 pr-2 font-bold">付款</td><td className="py-2 pr-2">現金・刷卡・PayPay</td><td className="py-2"><strong>只收電子支付</strong></td></tr>
-                <tr className="border-b border-stone-100"><td className="py-2 pr-2 font-bold">狗狗</td><td className="py-2 pr-2">店內・露台OK</td><td className="py-2">現場確認</td></tr>
-                <tr><td className="py-2 pr-2 font-bold">站前</td><td className="py-2 pr-2">3號出口 徒步3分</td><td className="py-2">徒步約2分</td></tr>
+                <tr className="border-b border-stone-100"><td className="py-2 pr-2 font-bold">開門</td><td className="py-2 pr-2">7:00〜21:00</td><td className="py-2 pr-2">8:00〜17:00／19:00〜24:00</td><td className="py-2">9:00〜18:00</td></tr>
+                <tr className="border-b border-stone-100"><td className="py-2 pr-2 font-bold">強項</td><td className="py-2 pr-2">手沖咖啡・一保堂抹茶</td><td className="py-2 pr-2">手作蛋糕・季節芭菲</td><td className="py-2">原創配方豆・店內烘豆機</td></tr>
+                <tr className="border-b border-stone-100"><td className="py-2 pr-2 font-bold">付款</td><td className="py-2 pr-2">現金・刷卡・PayPay</td><td className="py-2 pr-2"><strong>只收電子支付</strong></td><td className="py-2"><strong>只收電子支付</strong></td></tr>
+                <tr className="border-b border-stone-100"><td className="py-2 pr-2 font-bold">狗狗</td><td className="py-2 pr-2">店內・露台OK</td><td className="py-2 pr-2">現場確認</td><td className="py-2">現場確認</td></tr>
+                <tr><td className="py-2 pr-2 font-bold">站前</td><td className="py-2 pr-2">3號出口 徒步3分</td><td className="py-2 pr-2">徒步約2分</td><td className="py-2">2號出口 徒步5分</td></tr>
               </tbody>
             </table>
           </div>
         </section>
 
         {/* Spot */}
-        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">代代木公園咖啡廳推薦（咖啡店推介）・2選</h2>
+        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">代代木公園咖啡廳推薦（咖啡店推介）・3選</h2>
 
         <section className="bg-white rounded-3xl border border-stone-100 shadow-sm overflow-hidden mb-8 card-split">
           <div className="photo-strip">
@@ -390,6 +409,104 @@ export default function YoyogiParkCafePage() {
           </div>
         </section>
 
+        {/* Beasty Coffee */}
+        <section className="bg-white rounded-3xl border border-stone-100 shadow-sm overflow-hidden mb-8 card-split">
+          <div className="photo-strip">
+            {beastyPhotos.map((photo) => (
+              <div key={photo.src} className="relative bg-stone-100" style={photoStyle(photo.src)}>
+                <Image src={photo.src} alt={photo.alt} fill sizes="33vw" className="object-cover" />
+              </div>
+            ))}
+          </div>
+
+          <div className="p-5">
+            <div className="flex items-center gap-3 mb-3">
+              <div className="w-8 h-8 rounded-full bg-pink-500 text-white flex items-center justify-center text-sm font-black shrink-0">3</div>
+              <div>
+                <h3 className="text-base font-black text-stone-800">Beasty Coffee [cafe laboratory]</h3>
+                <span className="text-xs text-stone-400">ビースティーコーヒー 富ヶ谷・奥渋</span>
+              </div>
+            </div>
+
+            <p className="text-sm text-stone-600 leading-relaxed mb-3">
+              設計家電品牌<strong>「amadana」</strong>做的咖啡品牌 <strong>Beasty Coffee</strong> 的旗艦店，在澀谷「奧澀谷（奥渋）」的富ヶ谷🏙️ 店名後面的 <strong>cafe laboratory</strong>（咖啡實驗室）不是裝飾：店內有<strong>濃縮咖啡機和測試用的烘豆機</strong>，也開烘豆、手沖的體驗課。
+            </p>
+            <p className="text-sm text-stone-600 leading-relaxed mb-3">
+              走進去是<strong>清水模牆</strong>配挑高天花板，幾顆<strong>裸燈泡吊燈</strong>垂下來，中間一張長長的木頭大桌，桌上放著手沖壺和一排咖啡豆罐。最裡面的<strong>玻璃隔間裡就是烘豆機</strong>，整間店安靜又有點像工作室。門口的層架上擺著咖啡豆和自家的帽子周邊🧢
+            </p>
+
+            <div className="bg-pink-50 border border-pink-100 rounded-xl px-4 py-3 mb-3">
+              <p className="text-xs font-bold text-pink-600 mb-1">✨ 實際點的（實訪）</p>
+              <p className="text-sm text-stone-600 leading-relaxed">
+                點了<strong>拿鐵</strong>和一個<strong>蛋塔</strong>。拿鐵裝在深色的大馬克杯裡，上面是漂亮的葉子拉花☕ 蛋塔是中間深褐色的<strong>可可口味</strong>，酥皮烤得金黃，放在綠色花邊的小盤子上。我們坐在靠牆的木頭吧台座，很適合一個人慢慢喝。
+              </p>
+            </div>
+
+            <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 mb-3">
+              <p className="text-xs font-bold text-amber-700 mb-2">☕ 菜單參考（日本旅遊網站2024年採訪時的價格）</p>
+              <ul className="text-xs text-stone-600 space-y-1.5">
+                <li>・<strong>手沖咖啡</strong>（深焙／標準／果香 3種）<span className="ml-1">¥600</span></li>
+                <li>・<strong>原創檸檬水</strong>（オリジナル レモネード）<span className="ml-1">¥650</span></li>
+                <li>・<strong>可可蛋塔</strong>（カカオエッグタルト）<span className="ml-1">¥450</span></li>
+                <li>・<strong>起司吐司</strong>（チーズトースト）<span className="ml-1">¥600</span></li>
+              </ul>
+              <p className="text-[11px] text-stone-500 leading-relaxed mt-2 pt-2 border-t border-amber-200">
+                ※ 價格可能已經調整，現場以店內菜單為準。夏天官網還出過「白熊」水果刨冰、「黑熊」咖啡刨冰（各¥1,500）等季節限定。
+              </p>
+            </div>
+
+            <div className="flex flex-wrap gap-2 mb-4">
+              {["🔥 店內有烘豆機", "🏢 amadana的咖啡品牌", "🧱 清水模安靜空間", "🎓 烘豆・手沖體驗課", "📱 只收電子支付"].map((t) => (
+                <span key={t} className="text-xs bg-pink-50 text-pink-700 border border-pink-200 px-3 py-1 rounded-full">{t}</span>
+              ))}
+            </div>
+
+            <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
+              <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
+              <p className="text-xs text-stone-600 ib ib-pin">東京都澀谷區富ヶ谷1-19-3</p>
+              <p className="text-xs text-stone-600 ib ib-train">千代田線「代々木公園」駅2號出口 徒步約5分／小田急線「代々木八幡」駅 徒步約5分／JR「原宿」駅 徒步約15分</p>
+              <p className="text-xs text-stone-600 ib ib-clock">9:00〜18:00（最後點餐17:30・官網標示）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">手沖咖啡¥600、可可蛋塔¥450（2024年採訪時）</p>
+              <p className="text-xs text-stone-600">💳 <strong>完全無現金：只收電子支付，不收現金</strong></p>
+              <p className="text-xs text-stone-600">🎓 烘豆體驗¥5,000（1.5小時）・手沖課¥3,000起，預約制、每場2人（2024年資料）</p>
+              <p className="text-xs text-stone-600">⏱️ 建議預留約30分〜1小時</p>
+              <p className="text-xs text-stone-600">📞 03-6804-8101</p>
+            </div>
+
+            <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
+              <span className="text-sm shrink-0">💡</span>
+              <p className="text-xs text-stone-600">門口看板上有<strong>黑白的動物圖案</strong>，找店時認這個就好。營業到<strong>18:00</strong>，比另外兩間早收，記得17:30最後點餐前到。喜歡的豆子可以在店內買，也能在官網的線上商店買，當伴手禮（手信）很方便🎁</p>
+            </div>
+
+            <div className="flex flex-wrap gap-x-4 gap-y-2">
+              <a
+                href="https://beastycoffee.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2"
+              >
+                🔗 官方網站
+              </a>
+              <a
+                href="https://www.instagram.com/beastycoffee/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2"
+              >
+                📷 官方 Instagram
+              </a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Beasty+Coffee+富ヶ谷1-19-3"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2"
+              >
+                🗺️ Google 地圖
+              </a>
+            </div>
+          </div>
+        </section>
+
         {/* 旅遊小建議 */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">代代木公園散步小建議</h2>
@@ -399,16 +516,16 @@ export default function YoyogiParkCafePage() {
             <li>✅ 搭千代田線坐到「<strong>代々木公園</strong>」駅最近；小田急線的「代々木八幡」駅也走得到</li>
             <li>✅ 帶狗旅行的人很少找得到<strong>店內也能進</strong>的咖啡廳，這裡是少數之一🐕</li>
             <li>✅ 想用電腦的話記得坐 VERVE 的<strong>店內</strong>，插座只有店內有，而且<strong>沒有Wi-Fi</strong></li>
-            <li>✅ 去 nephew 前確認手機支付或信用卡能用——<strong>不收現金</strong>📱</li>
-            <li>✅ 早上 VERVE 喝咖啡→公園散步→中午到 nephew 吃蛋糕，兩間走路只差幾分鐘🍰</li>
+            <li>✅ nephew 和 Beasty Coffee 都<strong>不收現金</strong>，出門前確認手機支付或信用卡能用📱</li>
+            <li>✅ 早上 VERVE 喝咖啡→公園散步→中午到 nephew 吃蛋糕→下午到 Beasty Coffee 再喝一杯，3間都在站附近🍰</li>
           </ul>
         </section>
 
         {/* ぽやぴよ */}
         <div className="bg-white rounded-3xl border border-yellow-200 shadow-sm p-6 mb-10">
           <p className="text-sm text-stone-600 leading-relaxed mb-4">
-            早上在 VERVE 喝一杯大陶杯咖啡，散步完到 nephew 挑一塊蛋糕✨<br />
-            代代木公園的一天，用這兩間店串起來剛剛好。
+            早上在 VERVE 喝一杯大陶杯咖啡，散步完到 nephew 挑一塊蛋糕，下午再去 Beasty Coffee 的清水模空間坐一下✨<br />
+            代代木公園的一天，用這三間店串起來剛剛好。
           </p>
           <div className="flex items-start gap-3 bg-yellow-50 border border-yellow-200 rounded-2xl p-4">
             <div className="text-3xl shrink-0">🐥</div>
