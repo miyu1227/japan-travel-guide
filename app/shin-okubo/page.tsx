@@ -129,7 +129,7 @@ const shops = [
 ];
 
 const relatedLinks = [
-  { href: "/ramen", label: "🍜 東京必吃拉麵推薦6選｜排隊名店・柚子鹽・家系", desc: "三軒茶屋無招牌名店・台場豚骨・六本木柚子鹽" },
+  { href: "/ramen", label: "🍜 東京必吃拉麵推薦7選｜排隊名店・柚子鹽・家系", desc: "三軒茶屋無招牌名店・台場豚骨・六本木柚子鹽" },
   { href: "/shibuya-yakiniku", label: "🥩 澀谷燒肉推薦｜肉 ホルモン千葉", desc: "同樣是山手線沿線，想再吃一頓肉的話" },
   { href: "/spot", label: "🌿 東京野餐推薦｜新宿御苑＆代代木公園", desc: "從新大久保搭一站就到，散步收尾剛好" },
 ];

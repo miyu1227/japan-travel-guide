@@ -294,15 +294,15 @@ export const ARTICLES: Article[] = [
   {
     slug: "ramen",
     category: "ramen",
-    name: "東京必吃拉麵推薦6選｜排隊名店・柚子鹽・家系🍜",
+    name: "東京必吃拉麵推薦7選｜排隊名店・柚子鹽・家系🍜",
     shortLabel: "東京拉麵推薦",
-    desc: "三軒茶屋無招牌名店めん和正・和利道・俺流鹽味・台場神仙・AFURI柚子鹽・町田商店",
+    desc: "三軒茶屋無招牌名店めん和正・和利道・俺流鹽味・台場神仙・AFURI柚子鹽・町田商店・新宿油拌麵日本油黨",
     tag: "東京",
     emoji: "🍜",
     image: "/ramen/washo-1.jpg",
     areas: ["東京"],
     published: "2026-07-01",
-    updated: "2026-09-07",
+    updated: "2026-12-22",
   },
   {
     slug: "kansai-ramen",

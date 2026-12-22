@@ -12,9 +12,9 @@ const PAGE_URL = "https://www.japantrippicks.com/ramen";
 const OG_IMAGE = "/ramen/washo-1.jpg";
 
 export const metadata: Metadata = {
-  title: "東京必吃拉麵推薦6選｜排隊名店・柚子鹽・家系【實際吃過】",
+  title: "東京必吃拉麵推薦7選｜排隊名店・柚子鹽・家系【實際吃過】",
   description:
-    "實際吃過的6間東京拉麵：三軒茶屋「めん和正」、目黑和利道、中目黑俺流鹽味、台場神仙、六本木AFURI柚子鹽、家系町田商店。附地址・交通・價格・推薦菜單。",
+    "實際吃過的7間東京拉麵：三軒茶屋めん和正、六本木AFURI柚子鹽、新宿油拌麵日本油黨¥800起、目黑和利道、中目黑俺流鹽味、台場神仙、家系町田商店。附地址・價格・點餐方法。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "東京必吃拉麵推薦6選｜排隊名店・柚子鹽・家系",
-    description: "三軒茶屋無招牌名店・目黑排隊店・中目黑鹽味・台場豚骨・六本木柚子鹽・家系拉麵。實際吃過的東京拉麵6選！",
+    title: "東京必吃拉麵推薦7選｜排隊名店・柚子鹽・家系",
+    description: "三軒茶屋無招牌名店・目黑排隊店・中目黑鹽味・台場豚骨・六本木柚子鹽・家系拉麵。實際吃過的東京拉麵7選！",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "東京必吃拉麵推薦6選｜排隊名店・柚子鹽・家系",
-    description: "三軒茶屋無招牌名店・目黑排隊店・台場豚骨・六本木柚子鹽。實際吃過的東京拉麵6選🍜",
+    title: "東京必吃拉麵推薦7選｜排隊名店・柚子鹽・家系",
+    description: "三軒茶屋無招牌名店・目黑排隊店・台場豚骨・六本木柚子鹽。實際吃過的東京拉麵7選🍜",
     images: [OG_IMAGE],
   },
 };
@@ -47,14 +47,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "東京必吃拉麵推薦6選｜排隊名店・柚子鹽・家系【實際吃過】",
-  description: "整理6間實際吃過的東京拉麵推薦，包含三軒茶屋めん和正、目黑和利道、中目黑俺流鹽味、台場神仙、六本木AFURI柚子鹽、家系町田商店。",
+  headline: "東京必吃拉麵推薦7選｜排隊名店・柚子鹽・家系【實際吃過】",
+  description: "整理7間實際吃過的東京拉麵推薦，包含三軒茶屋めん和正、目黑和利道、中目黑俺流鹽味、台場神仙、六本木AFURI柚子鹽、家系町田商店、新宿油拌麵日本油黨。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-22T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -67,7 +67,29 @@ const breadcrumbJsonLd = {
   ],
 };
 
-const shops = [
+type Shop = {
+  id: string;
+  number: number;
+  name: string;
+  highlight: string;
+  url: string;
+  tag: string;
+  recommend: string;
+  images: string[];
+  /** 直式照片（菜單・店面）不想被裁掉時：第1張橫的滿版、其餘用3:4顯示 */
+  portrait?: boolean;
+  intro: string;
+  reason: string;
+  menu?: { name: string; price: string; desc: string }[];
+  menuNote?: string;
+  order?: string[];
+  basicInfo: { address: string; access: string; price: string; hours?: string; seats?: string; payment?: string };
+  mapQuery?: string;
+  instagram?: string;
+  tags: string[];
+};
+
+const shops: Shop[] = [
   {
     id: "washo",
     number: 1,
@@ -184,6 +206,53 @@ const shops = [
     },
     tags: ["🐷 豚骨醬油", "🏪 全國連鎖", "👶 初次挑戰OK"],
   },
+  {
+    id: "aburato",
+    number: 7,
+    name: "日本油党 新宿東南口支部（日本油黨／Nihon Aburato）",
+    highlight: "新宿・沒有湯的拉麵「油拌麵（油そば）」",
+    url: "https://www.aburatou.com/",
+    instagram: "https://www.instagram.com/koushiki_nihon.aburato/",
+    tag: "東京",
+    recommend: "釜玉油拌麵（釜玉油そば）¥800／味噌油拌麵（味噌油そば）¥950",
+    images: [
+      "/ramen/aburato-1.jpg",
+      "/ramen/aburato-2.jpg",
+      "/ramen/aburato-3.jpg",
+      "/ramen/aburato-4.jpg",
+      "/ramen/aburato-5.jpg",
+    ],
+    portrait: true,
+    intro:
+      "離JR新宿站徒步約3分的油拌麵專門店，2025年10月開幕，紅色的大「油」字招牌很好認。油そば（Abura Soba）就是「沒有湯的拉麵」：碗底是醬汁和油，把麵從下往上拌開來吃，類似台灣的乾拌麵、香港的撈麵。名字裡雖然有「そば」，用的卻是小麥做的拉麵麵條，不是蕎麥麵。",
+    reason:
+      "一碗<strong>¥800起</strong>，而且<strong>大碗（大盛）免費</strong>：普通200g、大碗300g（煮前重量）同價，在新宿想省預算又想吃飽很實用。桌上有<strong>12種調味料</strong>，從花椒、麻辣、咖哩粉到魚粉、辣椒檸檬都有，再加上醋和辣油，一碗可以吃出好幾種味道。飲料方面，<strong>國寶茶（路易波士茶）和茉莉花茶免費喝到飽</strong>。店門口有英文菜單，不會日文也看得懂。",
+    menu: [
+      { name: "油拌麵（油そば）", price: "¥880", desc: "招牌款。叉燒・筍乾・青蔥" },
+      { name: "黑色重口味油拌麵（ブラックジャンク油そば）", price: "¥950", desc: "叉燒・筍乾・高麗菜・豆芽菜・豬背脂・大蒜" },
+      { name: "味噌油拌麵（味噌油そば）", price: "¥950", desc: "味噌肉燥・筍乾・青蔥" },
+      { name: "釜玉油拌麵（釜玉油そば）", price: "¥800", desc: "生蛋黃・海苔・柴魚片・青蔥" },
+    ],
+    menuNote:
+      "想多加料可以選套餐：前三款的A套餐＋¥120（炸洋蔥・蛋黃）、B套餐＋¥200（再加帕瑪森起司）、C套餐＋¥350（再加叉燒增量）；釜玉的套餐內容和價格不同。單點加料¥50〜¥250。另有冬季限定的激辛冬蔭功油拌麵（2026-12-14〜2027-02-28，每天限量40碗）。",
+    order: [
+      "有人排隊時，<strong>先不要買餐券</strong>，全員到齊後面向店門往左邊排（門口有中文說明）",
+      "進店後在<strong>餐券機</strong>選口味，大碗不用加錢",
+      "麵上桌後先從碗底把<strong>麵・醬汁・油拌勻</strong>，第一口直接吃原味",
+      "吃到一半加<strong>醋、辣油和桌上的調味料</strong>換味道",
+      "最後把剩下的醬汁加入<strong>免費的特製湯</strong>，或加點小碗白飯（追い飯・¥100）拌著吃完",
+    ],
+    basicInfo: {
+      address: "東京都新宿區新宿3-35-13 SHOWAKAN-BLD 1F",
+      access: "JR各線「新宿」站 徒步約3分（東南口方向）",
+      price: "¥800〜¥1,300",
+      hours: "10:00〜23:00",
+      seats: "吧台20席・不接受訂位",
+      payment: "信用卡・電子錢包可用，不支援掃碼支付（依食べログ資訊，建議備一點現金）",
+    },
+    mapQuery: "日本油党 新宿東南口支部 東京都新宿区新宿3-35-13",
+    tags: ["🍜 無湯油拌麵", "🆓 大碗免費", "🌶️ 12種調味料", "📖 有英文菜單", "🚶 新宿站徒步3分"],
+  },
 ];
 
 const ramenTypes = [
@@ -191,6 +260,7 @@ const ramenTypes = [
   { name: "家系拉麵", desc: "發源自橫濱的濃厚豚骨醬油系拉麵，配料通常有海苔、菠菜、叉燒。" },
   { name: "煮干・魚介系", desc: "使用小魚乾與柴魚等魚貝類熬製的湯底，帶有濃厚海鮮香氣，是東京拉麵的代表流派之一。" },
   { name: "柚子鹽", desc: "以雞骨清湯搭配柚子皮香氣的清爽系拉麵，口味清淡，海外旅客接受度很高。" },
+  { name: "油そば（油拌麵）", desc: "沒有湯的拉麵，把麵和碗底的醬汁・油拌勻再吃，途中加醋或辣油換味道。" },
 ];
 
 const relatedLinks = [
@@ -208,7 +278,7 @@ const faqJsonLd = {
     "name": "東京必吃拉麵有哪些？第一次來要選哪一間？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "這篇6間都是實際吃過的店：三軒茶屋的無招牌名店めん和正、目黑的和利道、中目黑的俺流鹽味拉麵、台場的金澤濃厚豚骨神仙、六本木的AFURI柚子鹽、以及到處都有的家系町田商店。第一次來東京、不吃太重口味的人先選AFURI柚子鹽；想體驗日本人排隊的那種店就去めん和正。"
+      "text": "這篇7間都是實際吃過的店：三軒茶屋的無招牌名店めん和正、目黑的和利道、中目黑的俺流鹽味拉麵、台場的金澤濃厚豚骨神仙、六本木的AFURI柚子鹽、到處都有的家系町田商店，以及新宿的油拌麵日本油黨。第一次來東京、不吃太重口味的人先選AFURI柚子鹽；想體驗日本人排隊的那種店就去めん和正。"
     }
   },
   {
@@ -216,7 +286,15 @@ const faqJsonLd = {
     "name": "東京拉麵一碗多少錢？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "2026年的行情是¥900〜¥1,600。清湯系（柚子鹽、醬油）約¥900〜¥1,200，濃厚豚骨與沾麵約¥1,100〜¥1,800，加叉燒或味玉再多¥150〜¥300。很多老店只收現金。"
+      "text": "2026年的行情是¥800〜¥1,600。油拌麵（油そば）約¥800〜¥950，清湯系（柚子鹽、醬油）約¥900〜¥1,200，濃厚豚骨與沾麵約¥1,100〜¥1,800，加叉燒或味玉再多¥150〜¥300。很多老店只收現金。"
+    }
+  },
+  {
+    "@type": "Question",
+    "name": "油そば是什麼？跟拉麵、蕎麥麵有什麼不同？",
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "油そば（Abura Soba・油拌麵）是沒有湯的拉麵，把麵和碗底的醬汁、油拌勻後吃，類似台灣的乾拌麵、香港的撈麵。名字有「そば」，但用的是小麥做的拉麵麵條，不是蕎麥麵。想在新宿試的話，日本油黨一碗¥800起，大碗免費。"
     }
   },
   {
@@ -248,7 +326,7 @@ const faqJsonLd = {
     "name": "這幾間可以排在同一天嗎？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "中目黑與六本木都在日比谷線上，串在同一天很順；三軒茶屋與台場要另外換車。"
+      "text": "中目黑與六本木都在日比谷線上，串在同一天很順；新宿、三軒茶屋與台場要另外換車。"
     }
   }
 ],
@@ -283,9 +361,9 @@ export default function RamenArticle() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          東京必吃拉麵推薦6選｜<br />排隊名店・柚子鹽・家系拉麵🍜
+          東京必吃拉麵推薦7選｜<br />排隊名店・柚子鹽・家系拉麵🍜
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-22</p>
 
         {/* Why ramen */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -294,10 +372,10 @@ export default function RamenArticle() {
             <strong>東京</strong>是全世界拉麵店密度最高的城市，光是市區就有<strong>數千間</strong>拉麵店，而且流派非常多元——醬油、鹽味、豚骨、煮干、沾麵⋯⋯每一間都有自己的個性🍜
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            這篇整理了<strong>6間我實際吃過的東京拉麵</strong>：三軒茶屋幾乎沒有招牌的煮干名店「めん和正」、目黑的排隊名店和利道、中目黑可以自由加配料的鹽味拉麵、台場「神仙」的金澤濃厚豚骨醬油、六本木AFURI的柚子鹽清湯，以及全國到處都有的家系連鎖町田商店。從硬派老饕店到觀光客友善店都有，請依行程選擇！
+            這篇整理了<strong>7間我實際吃過的東京拉麵</strong>：三軒茶屋幾乎沒有招牌的煮干名店「めん和正」、目黑的排隊名店和利道、中目黑可以自由加配料的鹽味拉麵、台場「神仙」的金澤濃厚豚骨醬油、六本木AFURI的柚子鹽清湯、全國到處都有的家系連鎖町田商店，以及新宿沒有湯的油拌麵「日本油黨」。從硬派老饕店到觀光客友善店都有，請依行程選擇！
           </p>
           <p className="text-sm text-stone-600 leading-relaxed mt-2">
-            這篇寫給<strong>不知道該挑哪一碗、又怕踩雷</strong>的台灣・香港旅人。<strong>你會知道</strong>：東京拉麵有哪些流派、6間店各自的位置與價格帶、食券機怎麼買、排隊時間怎麼抓，以及一個人去會不會尷尬。
+            這篇寫給<strong>不知道該挑哪一碗、又怕踩雷</strong>的台灣・香港旅人。<strong>你會知道</strong>：東京拉麵有哪些流派、7間店各自的位置與價格帶、食券機怎麼買、排隊時間怎麼抓，以及一個人去會不會尷尬。
           </p>
           <div className="mt-3 bg-amber-50 border border-amber-100 rounded-xl px-4 py-3">
             <p className="text-xs text-stone-600">
@@ -325,7 +403,7 @@ export default function RamenArticle() {
         </section>
 
         {/* H2: 推薦 */}
-        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">東京拉麵推薦（推介）・6間必吃（必食）</h2>
+        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">東京拉麵推薦（推介）・7間必吃（必食）</h2>
 
         {/* Shops */}
         <div className="space-y-8 mb-10">
@@ -334,12 +412,12 @@ export default function RamenArticle() {
               {/* Photos */}
               <div className={`grid ${shop.images.length > 1 ? "grid-cols-2" : "grid-cols-1"} gap-0.5`}>
                 {shop.images.map((src, i) => (
-                  <div key={i} className="relative aspect-[4/3] bg-stone-100">
+                  <div key={i} className={`relative bg-stone-100 ${shop.portrait ? (i === 0 ? "col-span-2 aspect-[4/3]" : "aspect-[3/4]") : "aspect-[4/3]"}`}>
                     <Image
                       src={src}
                       alt={`${shop.name} - 東京拉麵推薦`}
                       fill
-                      sizes={shop.images.length > 1 ? "50vw" : "100vw"}
+                      sizes={shop.images.length > 1 && !(shop.portrait && i === 0) ? "50vw" : "100vw"}
                       className="object-cover"
                       {...(shop.number === 1 && i === 0 ? { priority: true } : {})}
                     />
@@ -375,16 +453,50 @@ export default function RamenArticle() {
                   ))}
                 </div>
 
+                {/* 菜單 */}
+                {shop.menu && (
+                  <div className="border border-red-100 rounded-xl px-4 py-3 mb-3">
+                    <p className="text-xs font-bold text-red-500 mb-2">🍜 菜單與價格（2026年12月店頭標示）</p>
+                    <ul className="space-y-2">
+                      {shop.menu.map((m) => (
+                        <li key={m.name}>
+                          <div className="flex justify-between gap-3 text-sm font-bold text-stone-700">
+                            <span>{m.name}</span>
+                            <span className="shrink-0">{m.price}</span>
+                          </div>
+                          <p className="text-xs text-stone-500">{m.desc}</p>
+                        </li>
+                      ))}
+                    </ul>
+                    {shop.menuNote && <p className="text-xs text-stone-600 leading-relaxed mt-2">{shop.menuNote}</p>}
+                  </div>
+                )}
+
+                {/* 怎麼點餐 */}
+                {shop.order && (
+                  <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 mb-3">
+                    <p className="text-xs font-bold text-amber-700 mb-2">🎫 怎麼點餐・怎麼吃</p>
+                    <ol className="list-decimal pl-5 space-y-1 text-sm text-stone-600 leading-relaxed">
+                      {shop.order.map((step) => (
+                        <li key={step} dangerouslySetInnerHTML={{ __html: step }} />
+                      ))}
+                    </ol>
+                  </div>
+                )}
+
                 {/* 基本資訊 */}
                 <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
                   <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
                   <p className="text-xs text-stone-600 ib ib-pin">{shop.basicInfo.address}</p>
-                  <MapButton name={shop.name} address={shop.basicInfo.address} />
+                  <MapButton name={shop.name} address={shop.basicInfo.address} q={shop.mapQuery} />
                   <p className="text-xs text-stone-600 ib ib-train">{shop.basicInfo.access}</p>
                   <p className="text-xs text-stone-600 ib ib-yen">{shop.basicInfo.price}</p>
                   {shop.id === "washo" && (
                     <p className="text-xs text-stone-600 ib ib-clock">11:30〜14:30／18:30〜22:00（週一公休）</p>
                   )}
+                  {shop.basicInfo.hours && <p className="text-xs text-stone-600 ib ib-clock">{shop.basicInfo.hours}</p>}
+                  {shop.basicInfo.seats && <p className="text-xs text-stone-600">🪑 {shop.basicInfo.seats}</p>}
+                  {shop.basicInfo.payment && <p className="text-xs text-stone-600">💳 {shop.basicInfo.payment}</p>}
                   <p className="text-xs text-red-600 font-semibold">💡 推薦：{shop.recommend}</p>
                 </div>
 
@@ -394,8 +506,18 @@ export default function RamenArticle() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2"
                 >
-                  🔗 查看店家資訊
+                  🔗 {shop.instagram ? "官方網站" : "查看店家資訊"}
                 </a>
+                {shop.instagram && (
+                  <a
+                    href={shop.instagram}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="ml-4 inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2"
+                  >
+                    📷 官方Instagram
+                  </a>
+                )}
               </div>
             </section>
           ))}
@@ -421,13 +543,19 @@ export default function RamenArticle() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 東京必吃拉麵有哪些？第一次來要選哪一間？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                這6間都是實際吃過的店。<strong>第一次來東京、不吃太重口味</strong>的人，先選六本木的AFURI柚子鹽；想體驗<strong>日本人排隊的那種店</strong>就去三軒茶屋的めん和正；想吃濃的選台場的神仙或家系的町田商店。
+                這7間都是實際吃過的店。<strong>第一次來東京、不吃太重口味</strong>的人，先選六本木的AFURI柚子鹽；想體驗<strong>日本人排隊的那種店</strong>就去三軒茶屋的めん和正；想吃濃的選台場的神仙或家系的町田商店；<strong>不想喝熱湯、想省預算</strong>就去新宿的日本油黨吃油拌麵。
               </p>
             </div>
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 東京拉麵一碗多少錢？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                2026年的行情是<strong>¥900〜¥1,600</strong>。清湯系（柚子鹽、醬油）約¥900〜¥1,200，濃厚豚骨與沾麵約¥1,100〜¥1,800，加叉燒或味玉再多¥150〜¥300。
+                2026年的行情是<strong>¥800〜¥1,600</strong>。油拌麵（油そば）約¥800〜¥950，清湯系（柚子鹽、醬油）約¥900〜¥1,200，濃厚豚骨與沾麵約¥1,100〜¥1,800，加叉燒或味玉再多¥150〜¥300。
+              </p>
+            </div>
+            <div>
+              <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 油そば是什麼？跟拉麵、蕎麥麵有什麼不同？</h3>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                油そば（Abura Soba・油拌麵）是<strong>沒有湯的拉麵</strong>，把麵和碗底的醬汁、油拌勻後吃，類似台灣的乾拌麵、香港的撈麵。名字有「そば」，但用的是<strong>小麥做的拉麵麵條，不是蕎麥麵</strong>。想在新宿試的話，日本油黨一碗¥800起，大碗免費。
               </p>
             </div>
             <div>
@@ -457,7 +585,7 @@ export default function RamenArticle() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 這幾間可以排在同一天嗎？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                中目黑與六本木都在東京メトロ日比谷線上，串在同一天很順；三軒茶屋與台場則要另外換車。如果當天會搭好幾趟地下鐵，可以順便看看
+                中目黑與六本木都在東京メトロ日比谷線上，串在同一天很順；新宿、三軒茶屋與台場則要另外換車。如果當天會搭好幾趟地下鐵，可以順便看看
                 <Link href="/tokyo-subway-ticket" className="text-blue-600 underline underline-offset-2">Tokyo Subway Ticket 划不划算</Link>。
               </p>
             </div>
@@ -467,7 +595,7 @@ export default function RamenArticle() {
         {/* ぽやぴよ總結 */}
         <div className="bg-white rounded-3xl border border-yellow-200 shadow-sm p-6 mb-10">
           <p className="text-sm text-stone-600 leading-relaxed mb-4">
-            這6間各有特色✨ 三軒茶屋的硬派煮干、目黑的排隊名店、中目黑的自由配料鹽味、台場的濃厚豚骨、六本木的柚子鹽清湯，還有隨處可見的家系拉麵——<br />
+            這7間各有特色✨ 三軒茶屋的硬派煮干、目黑的排隊名店、中目黑的自由配料鹽味、台場的濃厚豚骨、六本木的柚子鹽清湯，隨處可見的家系拉麵，還有新宿的無湯油拌麵——<br />
             來東京旅遊，一定要安排一餐專程去吃拉麵！
           </p>
           <div className="flex items-start gap-3 bg-yellow-50 border border-yellow-200 rounded-2xl p-4">
