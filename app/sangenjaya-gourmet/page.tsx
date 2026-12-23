@@ -12,9 +12,9 @@ const PAGE_URL = "https://www.japantrippicks.com/sangenjaya-gourmet";
 const OG_IMAGE = "/sangenjaya-gourmet/wanzhuji-1.jpg";
 
 export const metadata: Metadata = {
-  title: "萬豚記 三軒茶屋｜營業到凌晨4點的中華料理✅實吃",
+  title: "三軒茶屋美食推薦｜萬豚記開到凌晨4點・澀谷5分✅實吃",
   description:
-    "三軒茶屋站附近的萬豚記（Wanzhuji），週二〜週日營業到凌晨4點、全年無休。招牌豬五花青菜炒飯、50g大餃子，可刷卡・QR支付。",
+    "三軒茶屋的中華料理萬豚記，週二〜週日開到凌晨4點、全年無休，澀谷搭車約5分¥180。招牌豬五花青菜炒飯、50g大餃子，小菜¥308起，可刷卡。",
   alternates: {
     canonical: PAGE_URL,
     languages: {
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "萬豚記 三軒茶屋｜營業到凌晨4點的中華料理",
-    description: "三軒茶屋的深夜中華。招牌豬五花青菜炒飯、大餃子，全年無休🥟",
+    title: "三軒茶屋美食推薦｜萬豚記開到凌晨4點・澀谷5分✅實吃",
+    description: "三軒茶屋深夜中華，開到凌晨4點🥟 澀谷搭車約5分",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -37,8 +37,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "萬豚記 三軒茶屋｜營業到凌晨4點的中華料理",
-    description: "三軒茶屋的深夜中華，全年無休、可刷卡🥟",
+    title: "三軒茶屋美食推薦｜萬豚記開到凌晨4點・澀谷5分✅實吃",
+    description: "三軒茶屋深夜中華，開到凌晨4點🥟 澀谷搭車約5分",
     images: [OG_IMAGE],
   },
 };
@@ -46,14 +46,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "萬豚記 三軒茶屋｜營業到凌晨4點的中華料理【實際造訪】",
-  description: "三軒茶屋的中華料理萬豚記：營業時間、招牌菜、座位、付款方式整理。",
+  headline: "三軒茶屋美食推薦｜萬豚記開到凌晨4點・澀谷5分✅實吃",
+  description: "三軒茶屋的中華料理萬豚記，週二〜週日開到凌晨4點、全年無休，澀谷搭車約5分¥180。招牌豬五花青菜炒飯、50g大餃子，小菜¥308起，可刷卡。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-11-19T00:00:00+09:00",
-  dateModified: "2026-11-19T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -144,9 +144,41 @@ export default function SangenjayaGourmetPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          萬豚記 三軒茶屋｜<br />營業到凌晨4點的中華料理🥟
+          三軒茶屋美食｜<br />萬豚記開到凌晨4點🥟
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-11-19</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">澀谷深夜肚子餓，<strong>搭車約5分到三軒茶屋</strong>就有熱騰騰的中華料理👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🌙 週二〜週日</span>
+              <span className="text-right">11:30〜凌晨4:00（L.O. 3:30）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">⚠️ 週一</span>
+              <span className="text-right">11:30〜22:30（L.O. 22:00）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📅 公休</span>
+              <span className="text-right">全年無休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍢 小菜</span>
+              <span className="text-right">約¥300〜750</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💳 付款</span>
+              <span className="text-right">信用卡・QR支付</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 澀谷</span>
+              <span className="text-right">約5分・¥180</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月官網資訊。小菜價錢來自2026年7月的新聞報導。電車末班過後要搭計程車回去。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -212,7 +244,7 @@ export default function SangenjayaGourmetPage() {
                 <li><strong>牛肉燴炒飯</strong>：蛋炒飯淋上牛肉和蔬菜的醬油芡汁，人氣菜</li>
                 <li><strong>大餃子</strong>：一顆50g以上，餡料在店內做、一顆一顆手工包</li>
               </ul>
-              <p className="text-xs text-stone-500 mt-2">官網沒有公布價格，以店內菜單為準。</p>
+              <p className="text-xs text-stone-500 mt-2">官網沒有公布價格。2026年7月重新開幕時的報導：麻辣蛋¥308、燉內臟¥649、酥脆豬腳¥748，小菜大多¥500左右。</p>
             </div>
 
             <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 mb-3">
@@ -229,7 +261,7 @@ export default function SangenjayaGourmetPage() {
               <p className="text-xs text-stone-600 ib ib-pin">東京都世田谷區三軒茶屋2-13-22</p>
               <p className="text-xs text-stone-600 ib ib-train">東急田園都市線「三軒茶屋站」附近</p>
               <p className="text-xs text-stone-600 ib ib-clock">週二〜週日 11:30〜凌晨4:00（L.O. 3:30）／週一 11:30〜22:30（L.O. 22:00）・全年無休</p>
-              <p className="text-xs text-stone-600 ib ib-yen">價格以店內菜單為準</p>
+              <p className="text-xs text-stone-600 ib ib-yen">小菜約¥300〜750，其他以店內菜單為準</p>
               <p className="text-xs text-stone-600">💳 付款：信用卡・QR碼支付可</p>
               <p className="text-xs text-stone-600">🪑 座位：60席（吧檯24席）・可包場・全店禁菸</p>
               <p className="text-xs text-stone-600">🛵 外送：Uber Eats・出前館</p>
@@ -273,7 +305,7 @@ export default function SangenjayaGourmetPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">旅遊小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 從<strong>澀谷搭田園都市線2站</strong>就到三軒茶屋</li>
+            <li>✅ 從<strong>澀谷搭田園都市線2站</strong>（約5分・¥180）就到三軒茶屋</li>
             <li>✅ 深夜去的話<strong>避開週一</strong>（只開到22:30）</li>
             <li>✅ <strong>可以刷卡和QR支付</strong>，不用特地準備現金</li>
             <li>✅ 幾個人一起去，<strong>多點幾盤分著吃</strong>最划算</li>

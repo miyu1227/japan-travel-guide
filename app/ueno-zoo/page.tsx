@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/ueno-zoo";
 const OG_IMAGE = "/ueno-zoo/zoo-1.jpg";
 
 export const metadata: Metadata = {
-  title: "上野動物園門票¥600｜東京動物園推薦・小熊貓與逛法✅實訪",
+  title: "上野動物園門票¥600值得去嗎？｜逛多久・年末年始休園✅實訪",
   description:
-    "日本最古老的動物園，亞洲象・蘇門答臘虎・大猩猩・小熊貓等超人氣動物。門票只要¥600，親子旅行・情侶約會都推薦。大熊貓已於2026年1月返還中國。附交通方式・門票・營業時間。",
+    "上野動物園門票¥600、小學生以下免費，9:30〜17:00，逛2〜3小時剛好。附週一與12/29〜1/1休園日、免費入園日、從新宿・澀谷・淺草怎麼去。大熊貓已於2026年1月返還。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "上野動物園推薦｜東京必去親子景點・門票¥600",
-    description: "東京必去！日本最古老的動物園，亞洲象與小熊貓超人氣。門票¥600，附交通・營業時間。大熊貓已返還中國。",
+    title: "上野動物園門票¥600值得去嗎？｜逛多久・年末年始休園✅實訪",
+    description: "上野動物園門票¥600・小學生以下免費🐘 附休園日、逛多久、怎麼去",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "上野動物園推薦｜東京必去親子景點",
-    description: "東京必去！日本最古老的動物園・門票¥600🐘",
+    title: "上野動物園門票¥600值得去嗎？｜逛多久・年末年始休園✅實訪",
+    description: "上野動物園門票¥600・小學生以下免費🐘 附休園日、逛多久、怎麼去",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "上野動物園推薦｜東京必去親子景點・門票¥600【實際造訪】",
-  description: "東京必去景點「上野動物園」。日本最古老的動物園，門票¥600，亞洲象與小熊貓等豐富展示。",
+  headline: "上野動物園門票¥600值得去嗎？｜逛多久・年末年始休園✅實訪",
+  description: "上野動物園門票¥600、小學生以下免費，9:30〜17:00，逛2〜3小時剛好。附週一與12/29〜1/1休園日、免費入園日、從新宿・澀谷・淺草怎麼去。大熊貓已於2026年1月返還。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -101,7 +101,7 @@ const faqJsonLd = {
     "name": "門票能現場買嗎？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "可以，但假日與櫻花季會排隊。網路購票（東京都立公園網站）可以省去排隊時間。門票大人¥600，中學生¥200，65歲以上¥300，小學生以下免費——超佛心！"
+      "text": "可以，但假日與櫻花季會排隊。先在官網買電子票可以省去排隊時間。門票大人¥600，中學生¥200，65歲以上¥300，小學生以下免費——超佛心！"
     }
   },
   {
@@ -117,7 +117,7 @@ const faqJsonLd = {
     "name": "帶小朋友需要注意什麼？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "可租借嬰兒車（¥300/日）、園內有多個育兒室＆餵奶處。夏天特別要注意防曬＆水分補給，東園東邊有兒童動物園可以近距離接觸小動物。"
+      "text": "園內3處可以租借嬰兒車、園內有多個育兒室＆餵奶處。夏天特別要注意防曬＆水分補給，西園有兒童動物園，可以近距離看家畜等小動物。"
     }
   },
   {
@@ -125,7 +125,7 @@ const faqJsonLd = {
     "name": "雨天可以去嗎？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "可以，室內展示館包含兩棲爬蟲類館、鳥館都能避雨。動物在雨天反而較活躍，人潮也少，是拍照的好時機📸"
+      "text": "可以，西園的兩棲爬蟲類館、小獸館是室內，可以避雨。動物在雨天反而較活躍，人潮也少，是拍照的好時機📸"
     }
   }
 ],
@@ -158,9 +158,49 @@ export default function UenoZooPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          上野動物園推薦｜東京必去<br />親子景點・門票¥600🐘
+          上野動物園門票¥600｜<br />值得去嗎？要逛多久🐘
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>上野動物園值得去嗎？</strong>大熊貓已經回中國了，但門票只要<strong>¥600</strong>、離上野站走5分，帶小孩來很划算👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎫 門票</span>
+              <span className="text-right">大人¥600／中學生¥200／小學生以下免費</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕘 時間</span>
+              <span className="text-right">9:30〜17:00（最後入園16:00）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚫 休園</span>
+              <span className="text-right">週一（遇假日改隔天）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎍 年末年始</span>
+              <span className="text-right">12/29〜1/1休園，1/2起開</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">⏱️ 逛多久</span>
+              <span className="text-right">2〜3小時</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 東京站</span>
+              <span className="text-right">約7分・¥200</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 新宿</span>
+              <span className="text-right">約25分・¥260</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚇 淺草</span>
+              <span className="text-right">約5分・¥180</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月官網資訊。交通時間是搭車到上野站，再走5分到動物園。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -204,7 +244,7 @@ export default function UenoZooPage() {
             </div>
 
             <p className="text-sm text-stone-600 leading-relaxed mb-3">
-              日本歷史最悠久的動物園，園區分為<strong>東園</strong>和<strong>西園</strong>，由單軌電車連接。東園有大猩猩、老虎等人氣動物；西園有企鵝、長頸鹿、河馬等。整個園區走一圈約需2〜3小時，規模適中不會太累。
+              日本歷史最悠久的動物園，園區分為<strong>東園</strong>和<strong>西園</strong>，中間走橋相連（園內接駁車從12/20起暫停）。東園有大猩猩、老虎等人氣動物；西園有長頸鹿、河馬、犀牛、狐猴和兒童動物園。整個園區走一圈約需2〜3小時，規模適中不會太累。
             </p>
 
             <div className="bg-green-50 border border-green-100 rounded-xl px-4 py-3 mb-3">
@@ -236,7 +276,7 @@ export default function UenoZooPage() {
               <p className="text-xs text-stone-600 ib ib-pin">東京都台東區上野公園9-83</p>
               <MapButton q="上野動物園" />
               <p className="text-xs text-stone-600 ib ib-train">JR・東京メトロ「上野」駅 徒歩約5分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">9:30〜17:00（週一休園・國定假日順延翌日休）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">9:30〜17:00（最後入園16:00）・週一休園（遇國定假日改隔天）・12/29〜1/1休園</p>
               <p className="text-xs text-stone-600 ib ib-yen">大人 ¥600／中學生 ¥200／小學以下 免費／65歲以上 ¥300</p>
             </div>
 
@@ -260,7 +300,7 @@ export default function UenoZooPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">上野動物園的歷史</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
-            上野動物園（正式名稱：<strong>東京都恩賜上野動物園</strong>）於<strong>1882年3月20日</strong>開園，是<strong>日本最古老的動物園</strong>🐘 佔地約14.3公頃，飼育約<strong>350種、3000隻</strong>動物，是日本最具代表性的動物園之一。
+            上野動物園（正式名稱：<strong>東京都恩賜上野動物園</strong>）於<strong>1882年3月20日</strong>開園，是<strong>日本最古老的動物園</strong>🐘 佔地約14.3公頃，飼育約<strong>250種、3,000隻</strong>動物，是日本最具代表性的動物園之一。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
             園區分為<strong>東園＆西園</strong>，兩園之間有<strong>「東園～西園架空索道（東京都営）」</strong>連結（目前運休中）。1972年中日建交紀念，中國贈送第一對大熊貓「康康＆蘭蘭」，從此上野動物園＝大熊貓的印象深植人心🐼 不過2021年出生的雙胞胎<strong>曉曉＆蕾蕾</strong>已在2026年1月返還中國，這段超過50年的緣分暫時告一段落。
@@ -323,7 +363,7 @@ export default function UenoZooPage() {
             <div className="flex gap-3">
               <span className="text-orange-400 font-black text-sm shrink-0">▸</span>
               <div>
-                <p className="text-sm font-bold text-stone-700">淺草（電車約8分）</p>
+                <p className="text-sm font-bold text-stone-700">淺草（電車約5分・¥180）</p>
                 <p className="text-xs text-stone-500 leading-relaxed">從上野搭銀座線只要幾站就到淺草寺・仲見世通，行程串連很順。</p>
               </div>
             </div>
@@ -349,7 +389,7 @@ export default function UenoZooPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 門票能現場買嗎？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                可以，但假日與櫻花季會排隊。<strong>網路購票（東京都立公園網站）</strong>可以省去排隊時間。門票大人¥600，中學生¥200，65歲以上¥300，小學生以下免費——超佛心！
+                可以，但假日與櫻花季會排隊。<strong>先在官網買電子票</strong>可以省去排隊時間。門票大人¥600，中學生¥200，65歲以上¥300，小學生以下免費——超佛心！
               </p>
             </div>
             <div>
@@ -361,13 +401,13 @@ export default function UenoZooPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 帶小朋友需要注意什麼？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                可租借嬰兒車（¥300/日）、園內有多個育兒室＆餵奶處。夏天特別要注意<strong>防曬＆水分補給</strong>，東園東邊有兒童動物園可以近距離接觸小動物。
+                園內3處可以租借嬰兒車、園內有多個育兒室＆餵奶處。夏天特別要注意<strong>防曬＆水分補給</strong>，西園有兒童動物園，可以近距離看家畜等小動物。
               </p>
             </div>
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 雨天可以去嗎？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                可以，室內展示館包含<strong>兩棲爬蟲類館、鳥館</strong>都能避雨。動物在雨天反而較活躍，人潮也少，是拍照的好時機📸
+                可以，西園的<strong>兩棲爬蟲類館、小獸館</strong>是室內，可以避雨。動物在雨天反而較活躍，人潮也少，是拍照的好時機📸
               </p>
             </div>
           </div>
@@ -381,7 +421,7 @@ export default function UenoZooPage() {
             <li>✅ 園區走一圈約需2〜3小時，穿舒適的鞋子👟</li>
             <li>✅ 園內有餐廳，也可以自帶便當在休息區用餐</li>
             <li>✅ 逛完可以順遊<strong>上野公園</strong>和<strong>阿美橫丁</strong>購物</li>
-            <li>✅ 週一休園（遇國定假日則翌日休），出發前確認</li>
+            <li>✅ 週一休園（遇國定假日改隔天休），年末年始12/29〜1/1也休</li>
           </ul>
         </section>
 

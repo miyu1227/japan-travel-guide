@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/shibuya-yakiniku";
 const OG_IMAGE = "/shibuya-yakiniku/chiba-1.jpg";
 
 export const metadata: Metadata = {
-  title: "澀谷燒肉推薦｜ホルモン千葉・內臟名店✅實訪",
+  title: "澀谷燒肉推薦｜ホルモン千葉價錢・訂位・公休日✅實訪",
   description:
-    "京都發跡的內臟燒肉名店「ホルモン千葉」。獨創斜面鐵板收集肉汁、店員全程代烤、收尾炒烏龍麵必吃。附交通、營業時間、預約規則與價位。",
+    "澀谷的內臟燒肉名店ホルモン千葉。招牌千葉套餐約¥3,500、人均約¥5,000〜6,000，店員全程代烤。附營業時間、週一公休、平日電話訂位方式，從神泉站走4分。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "澀谷燒肉推薦｜ホルモン千葉・京都發跡的內臟燒肉名店",
-    description: "獨創收集肉汁的斜面鐵板！店員代烤・收尾炒烏龍麵，澀谷必吃內臟燒肉。",
+    title: "澀谷燒肉推薦｜ホルモン千葉價錢・訂位・公休日✅實訪",
+    description: "澀谷燒肉ホルモン千葉：人均¥5,000〜6,000・店員全程代烤🥩",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "澀谷燒肉推薦｜ホルモン千葉・內臟燒肉名店",
-    description: "京都發跡！獨創斜面鐵板＋店員代烤，收尾炒烏龍麵必吃🥩",
+    title: "澀谷燒肉推薦｜ホルモン千葉價錢・訂位・公休日✅實訪",
+    description: "澀谷燒肉ホルモン千葉：人均¥5,000〜6,000・店員全程代烤🥩",
     images: [OG_IMAGE],
   },
 };
@@ -49,15 +49,15 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "澀谷燒肉推薦｜ホルモン千葉・京都發跡的內臟燒肉名店【實際造訪】",
+  headline: "澀谷燒肉推薦｜ホルモン千葉價錢・訂位・公休日✅實訪",
   description:
-    "澀谷必吃內臟燒肉「ホルモン千葉」完整介紹。獨創斜面鐵板、店員代烤、收尾炒烏龍麵，附交通與預約規則。",
+    "澀谷的內臟燒肉名店ホルモン千葉。招牌千葉套餐約¥3,500、人均約¥5,000〜6,000，店員全程代烤。附營業時間、週一公休、平日電話訂位方式，從神泉站走4分。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-31T00:00:00+09:00",
-  dateModified: "2026-07-31T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -86,7 +86,7 @@ const relatedLinks = [
 const faqItems = [
   { q: "可以訂位嗎？", a: "平日可以電話預約，但週末與假日不接受預約，只能現場排隊。想避開人潮建議平日、或一開店就去。" },
   { q: "公休日是哪天？", a: "週一公休。不過各資訊來源不太一致，出發前致電確認比較保險。" },
-  { q: "一個人大概多少？", a: "每人約¥4,000〜¥6,000，套餐約¥2,800前後。" },
+  { q: "一個人大概多少？", a: "每人約¥5,000〜6,000。招牌的千葉套餐在食べログ上是¥3,498，再加飲料和單點。小菜費¥330，不需要可以跟店員說。" },
   { q: "座位是什麼型態？", a: "只有L型吧台座位、沒有包廂。人數多的話比較難安排。" },
 ];
 
@@ -116,9 +116,45 @@ export default function ShibuyaYakinikuPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          澀谷燒肉推薦｜ホルモン千葉<br />京都發跡的內臟燒肉名店🥩
+          澀谷燒肉推薦｜<br />內臟燒肉名店千葉的價錢🥩
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-07-31</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>不用自己烤</strong>，店員全程幫你烤好。第一次來點<strong>千葉套餐</strong>就對了👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥩 千葉套餐</span>
+              <span className="text-right">約¥3,500（9種肉＋收尾麵）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💴 人均</span>
+              <span className="text-right">約¥5,000〜6,000</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕔 平日</span>
+              <span className="text-right">17:00〜23:00（L.O. 22:00）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕓 週末・假日</span>
+              <span className="text-right">16:00〜23:00（L.O. 22:00）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚫 公休</span>
+              <span className="text-right">週一</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📞 訂位</span>
+              <span className="text-right">只有平日可以電話訂位</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 交通</span>
+              <span className="text-right">神泉站走4分／澀谷站走7分</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月查詢。套餐價錢和公休日來自食べログ，出發前可以打電話確認：03-3461-2933。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -168,7 +204,7 @@ export default function ShibuyaYakinikuPage() {
             <div className="bg-red-50 border border-red-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-red-600 mb-1">✨ 推薦給旅客的理由</p>
               <p className="text-sm text-stone-600 leading-relaxed">
-                對海外旅客最友善的一點，就是<strong>「你不用自己烤」</strong>——內臟最怕烤過頭或沒烤熟，這裡全部交給店員處理，只要負責吃就好👍 <strong>豆芽菜可以免費續加</strong>，跟油脂一起吃完全不膩。點<strong>「千葉套餐（千葉コース）</strong>」就能一次吃到店裡大部分的部位，第一次來的人幾乎都點這個，價位大約 <strong>¥2,800 前後</strong>，加上酒水一人約 ¥4,000〜¥6,000。同集團在<strong>京都本店・大阪梅田・東京新宿</strong>也有店，行程走關西的人一樣吃得到🚄
+                對海外旅客最友善的一點，就是<strong>「你不用自己烤」</strong>——內臟最怕烤過頭或沒烤熟，這裡全部交給店員處理，只要負責吃就好👍 <strong>豆芽菜可以免費續加</strong>，跟油脂一起吃完全不膩。點<strong>「千葉套餐（千葉コース）</strong>」就能一次吃到店裡大部分的部位，第一次來的人幾乎都點這個，價位大約 <strong>¥3,500</strong>，加上酒水一人約 ¥5,000〜6,000。同集團在<strong>京都本店・大阪梅田・東京新宿</strong>也有店，行程走關西的人一樣吃得到🚄
               </p>
             </div>
 
@@ -196,8 +232,8 @@ export default function ShibuyaYakinikuPage() {
               <MapButton name="ホルモン千葉 澀谷店" address="東京都澀谷區道玄坂2-14-17" />
               <p className="text-xs text-stone-600 ib ib-train">京王井之頭線「神泉」駅 徒歩約4分／JR・地下鐵「澀谷」駅 徒歩約7分</p>
               <p className="text-xs text-stone-600 ib ib-clock">平日 17:00〜23:00／週末・假日 16:00〜23:00（L.O. 22:00）</p>
-              <p className="text-xs text-stone-600">🚫 週一公休（部分資訊來源不一致，建議出發前致電確認）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">每人約 ¥4,000〜¥6,000（套餐約 ¥2,800 前後）</p>
+              <p className="text-xs text-stone-600">🚫 週一公休（年末年始出發前致電確認）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">每人約 ¥5,000〜6,000（千葉套餐約¥3,500・小菜費¥330可以不要）</p>
               <p className="text-xs text-stone-600">🪑 僅 L型吧台座位・無包廂</p>
               <p className="text-xs text-stone-600">📞 03-3461-2933</p>
             </div>

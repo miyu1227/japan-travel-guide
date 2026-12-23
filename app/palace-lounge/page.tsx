@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/palace-lounge";
 const OG_IMAGE = "/palace-lounge/palace-1.jpg";
 
 export const metadata: Metadata = {
-  title: "THE PALACE LOUNGE｜東京皇宮飯店聖代與下午茶✅實吃",
+  title: "東京皇宮酒店下午茶・草莓聖代價錢｜THE PALACE LOUNGE✅",
   description:
-    "東京皇宮飯店1樓THE PALACE LOUNGE，大手町站直結。麝香葡萄聖代¥6,000、下午茶¥9,000，附季節菜單、訂位方式與服裝規定。",
+    "東京皇宮酒店（Palace Hotel Tokyo）的大廳酒廊。草莓聖代¥5,000到4/30、下午茶¥9,000，另收15%服務費。附人均預算、訂位方式、服裝規定與年末年始時間。",
   alternates: {
     canonical: PAGE_URL,
     languages: {
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "THE PALACE LOUNGE｜東京皇宮飯店的季節聖代與下午茶",
-    description: "大手町站直結的飯店大廳酒廊。麝香葡萄聖代、草莓聖代與下午茶「Stones」整理🍇",
+    title: "東京皇宮酒店下午茶・草莓聖代價錢｜THE PALACE LOUNGE✅",
+    description: "東京皇宮酒店：草莓聖代¥5,000・下午茶¥9,000🍓 大手町站直結",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "THE PALACE LOUNGE｜東京皇宮飯店聖代與下午茶",
-    description: "麝香葡萄聖代¥6,000・下午茶¥9,000，大手町站直結🍇",
+    title: "東京皇宮酒店下午茶・草莓聖代價錢｜THE PALACE LOUNGE✅",
+    description: "東京皇宮酒店：草莓聖代¥5,000・下午茶¥9,000🍓 大手町站直結",
     images: [OG_IMAGE],
   },
 };
@@ -47,14 +47,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "THE PALACE LOUNGE｜東京皇宮飯店的季節聖代與下午茶【實際造訪】",
-  description: "東京皇宮飯店1樓THE PALACE LOUNGE的季節聖代、下午茶、價格、訂位與服裝規定整理。",
+  headline: "東京皇宮酒店下午茶・草莓聖代價錢｜THE PALACE LOUNGE✅",
+  description: "東京皇宮酒店（Palace Hotel Tokyo）的大廳酒廊。草莓聖代¥5,000到4/30、下午茶¥9,000，另收15%服務費。附人均預算、訂位方式、服裝規定與年末年始時間。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-11-19T00:00:00+09:00",
-  dateModified: "2026-11-19T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -75,7 +75,7 @@ const faqs = [
   },
   {
     q: "聖代和下午茶的價錢多少？",
-    a: "麝香葡萄聖代¥6,000（附咖啡或紅茶¥7,500，供應到2026年11月30日）、3種草莓聖代¥5,000（附飲料¥6,500，2026年12月1日〜2027年4月30日）、下午茶「Stones」¥9,000（附一杯香檳¥12,000）。價格含消費稅，另收15%服務費。",
+    a: "3種草莓聖代¥5,000（附飲料¥6,500，2026年12月1日〜2027年4月30日）、下午茶「Stones」¥9,000（附一杯香檳¥12,000）。價格含消費稅，另收15%服務費。",
   },
   {
     q: "要訂位嗎？怎麼訂？",
@@ -147,9 +147,45 @@ export default function PalaceLoungePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          THE PALACE LOUNGE｜<br />東京皇宮飯店的季節聖代與下午茶🍇
+          東京皇宮酒店｜<br />草莓聖代・下午茶價錢🍓
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-11-19</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">東京皇宮酒店（飯店）的大廳酒廊，現在是<strong>草莓季</strong>。人均大約<strong>¥5,750〜10,350</strong>（加15%服務費後）👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍓 3種草莓聖代</span>
+              <span className="text-right">¥5,000（到4/30）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">☕ 聖代＋飲料</span>
+              <span className="text-right">¥6,500</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🫖 下午茶</span>
+              <span className="text-right">¥9,000／附香檳¥12,000</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎄 聖誕下午茶</span>
+              <span className="text-right">¥10,000（到12/25）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕚 平常</span>
+              <span className="text-right">11:00〜23:30點餐截止</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎍 12/31〜1/3</span>
+              <span className="text-right">11:00〜22:30點餐截止</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📱 訂位</span>
+              <span className="text-right">TableCheck（有繁體中文）</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月官網資訊，含稅價，另收15%服務費。照片是秋天的麝香葡萄聖代，2026年的已經結束。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -158,7 +194,7 @@ export default function PalaceLoungePage() {
             <strong>THE PALACE LOUNGE</strong>是<strong>東京皇宮飯店（Palace Hotel Tokyo／香港多稱東京皇宮酒店）</strong>1樓的大廳酒廊🏨 位在皇居旁的丸之內1-1-1，地下鐵<strong>大手町站C13b出口直結</strong>，下雨天也不用撐傘。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            這裡最有名的是<strong>每一季換一款的水果聖代</strong>和<strong>下午茶「Stones」</strong>。我們吃的是秋季限定的<strong>麝香葡萄聖代</strong>——一整碗大顆的晴王麝香葡萄，上面停著一隻白天鵝造型的餅乾🦢 想在東京找一個安靜、有質感的地方慶生或休息，這裡很適合✨
+            這裡最有名的是<strong>每一季換一款的水果聖代</strong>和<strong>下午茶「Stones」</strong>。我們秋天吃的是<strong>麝香葡萄聖代</strong>（2026年已結束，現在是草莓）——一整碗大顆的晴王麝香葡萄，上面停著一隻白天鵝造型的餅乾🦢 想在東京找一個安靜、有質感的地方慶生或休息，這裡很適合✨
           </p>
         </section>
 
@@ -203,7 +239,7 @@ export default function PalaceLoungePage() {
             </div>
 
             <div className="flex flex-wrap gap-2 mb-4">
-              {["🍇 季節限定聖代", "🫖 下午茶Stones", "🚇 大手町站直結", "🎹 晚上鋼琴演奏", "📱 TableCheck訂位", "👔 Smart Casual"].map((t) => (
+              {["🍓 季節限定聖代", "🫖 下午茶Stones", "🚇 大手町站直結", "🎹 晚上鋼琴演奏", "📱 TableCheck訂位", "👔 Smart Casual"].map((t) => (
                 <span key={t} className="text-xs bg-pink-50 text-pink-700 border border-pink-200 px-3 py-1 rounded-full">{t}</span>
               ))}
             </div>
@@ -212,11 +248,11 @@ export default function PalaceLoungePage() {
             <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-amber-700 mb-2">🍨 季節聖代（含稅・另收15%服務費）</p>
               <ul className="text-xs text-stone-600 space-y-1.5">
-                <li><strong>麝香葡萄聖代</strong>：¥6,000／附咖啡或紅茶¥7,500 — <strong>2026年9月1日〜11月30日</strong>。大顆晴王麝香葡萄、水面般的果凍、白天鵝貓舌餅</li>
                 <li><strong>3種草莓聖代</strong>：¥5,000／附飲料¥6,500 — 2026年12月1日〜2027年4月30日</li>
                 <li><strong>3種草莓聖代 香檳套餐</strong>：¥10,000</li>
                 <li><strong>栗子香緹（全年）</strong>：¥1,500／附飲料¥3,000</li>
                 <li><strong>越後姬草莓變奏（每日限量20份）</strong>：¥1,800／附飲料¥3,300</li>
+                <li><strong>麝香葡萄聖代（我們吃的）</strong>：2026年是9月1日〜11月30日、¥6,000，已經結束</li>
               </ul>
               <p className="text-xs text-stone-500 mt-2">聖代只接受線上預約，每人都要點聖代套餐，90分鐘制。</p>
             </div>
@@ -227,8 +263,7 @@ export default function PalaceLoungePage() {
               <ul className="text-xs text-stone-600 space-y-1.5">
                 <li><strong>價格</strong>：¥9,000／附一杯香檳¥12,000</li>
                 <li><strong>器皿</strong>：用輪島塗漆器「Stones」盛裝（漆藝家赤木明登的作品）</li>
-                <li><strong>秋季菜單（〜11月30日）</strong>：先來一碗抹茶，再上蘋果慕斯、洋梨黑醋栗蛋糕、葡萄蛋白霜等甜點，地瓜濃湯、晴王麝香葡萄配起司等鹹點，以及抹茶柳橙司康</li>
-                <li><strong>冬季菜單</strong>：2026年12月1日〜2027年2月28日，價格相同，內容官網陸續公布</li>
+                <li><strong>冬季菜單</strong>：2026年12月1日〜2027年2月28日</li>
                 <li><strong>聖誕版</strong>：2026年12月19日〜25日，¥10,000／附香檳¥13,000</li>
                 <li><strong>入場時段</strong>：11:00・11:30・14:00・14:30・17:00・17:30，可坐2個半小時</li>
               </ul>
@@ -239,8 +274,8 @@ export default function PalaceLoungePage() {
               <p className="text-xs text-stone-600 ib ib-pin">東京都千代田區丸之內1-1-1 東京皇宮飯店1樓</p>
               <MapButton q="パレスホテル東京 ザ パレス ラウンジ" />
               <p className="text-xs text-stone-600 ib ib-train">大手町站C13b出口地下通道直結／JR東京站丸之內北口步行約8分鐘</p>
-              <p className="text-xs text-stone-600 ib ib-clock">11:00〜23:30 L.O.（24:00打烊）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">聖代¥5,000〜6,000、下午茶¥9,000起（含稅，另收15%服務費）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">11:00〜23:30 L.O.（24:00打烊）・12/31〜1/3是11:00〜23:00（L.O. 22:30）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">聖代¥5,000、下午茶¥9,000起（含稅，另收15%服務費）</p>
               <p className="text-xs text-stone-600">📅 訂位：TableCheck線上（有繁體中文）／下午茶專線03-3211-5370</p>
               <p className="text-xs text-stone-600">👔 服裝：Smart Casual（背心、海灘拖鞋等不行）</p>
               <p className="text-xs text-stone-600">⏱️ 時間：喫茶・聖代90分鐘／下午茶2個半小時</p>
@@ -249,7 +284,7 @@ export default function PalaceLoungePage() {
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
               <span className="text-sm shrink-0">💡</span>
               <p className="text-xs text-stone-600">
-                麝香葡萄聖代只到<strong>2026年11月30日</strong>，12月1日起換成草莓聖代。聖代和下午茶都要先訂位，<strong>只訂座位、只喝咖啡不能預約</strong>，一組最多4人
+                草莓聖代到<strong>2027年4月30日</strong>。聖代和下午茶都要先訂位，<strong>只訂座位、只喝咖啡不能預約</strong>，一組最多4人
               </p>
             </div>
 

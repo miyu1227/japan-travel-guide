@@ -12,9 +12,9 @@ const PAGE_URL = "https://www.japantrippicks.com/shukugawa";
 const OG_IMAGE = "/shukugawa/crepe-1.jpg";
 
 export const metadata: Metadata = {
-  title: "夙川咖啡廳推薦2選｜關西必去法式可麗餅＆精品咖啡【實際造訪】",
+  title: "夙川咖啡廳推薦2選｜關西可麗餅午餐・大阪15分✅實訪",
   description:
-    "兵庫・夙川咖啡廳推薦2選！法式可麗餅午餐「クレープリー・ルポ」與精品自家焙煎「ゆげ焙煎所」。關西旅遊咖啡廳散步好去處，附交通方式・菜單・推薦。台灣・香港旅客必看！",
+    "夙川咖啡廳推薦2選：法式鹹可麗餅午餐¥1,800，和自家烘焙的精品咖啡。大阪梅田搭阪急約15分¥280、神戶三宮約18分¥240，兩間都是週二公休。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "夙川咖啡廳推薦2選｜關西必去法式可麗餅＆精品咖啡",
-    description: "兵庫・夙川人氣咖啡廳2選！法式可麗餅＆精品咖啡。關西咖啡散步推薦。",
+    title: "夙川咖啡廳推薦2選｜關西可麗餅午餐・大阪15分✅實訪",
+    description: "大阪梅田約15分到夙川☕ 法式鹹可麗餅午餐與自家烘焙咖啡",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "夙川咖啡廳推薦2選｜關西必去法式可麗餅＆精品咖啡",
-    description: "兵庫・夙川人氣咖啡廳！法式可麗餅＆精品咖啡，關西推薦☕",
+    title: "夙川咖啡廳推薦2選｜關西可麗餅午餐・大阪15分✅實訪",
+    description: "大阪梅田約15分到夙川☕ 法式鹹可麗餅午餐與自家烘焙咖啡",
     images: [OG_IMAGE],
   },
 };
@@ -47,14 +47,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "夙川咖啡廳推薦2選｜關西必去法式可麗餅＆精品咖啡【實際造訪】",
-  description: "兵庫・夙川咖啡廳推薦2選。法式可麗餅＆精品咖啡。",
+  headline: "夙川咖啡廳推薦2選｜關西可麗餅午餐・大阪15分✅實訪",
+  description: "夙川咖啡廳推薦2選：法式鹹可麗餅午餐¥1,800，和自家烘焙的精品咖啡。大阪梅田搭阪急約15分¥280、神戶三宮約18分¥240，兩間都是週二公休。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-07-21T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -79,6 +79,8 @@ const shops = [
     urlLabel: "店家資訊",
     mapQ: "クレープリー・ルポ 西宮市相生町7-12",
     images: ["/shukugawa/crepe-1.jpg", "/shukugawa/crepe-2.jpg", "/shukugawa/crepe-3.jpg"],
+    hours: "11:00〜14:00（L.O. 13:30）／17:30〜21:00（L.O. 19:30）・週二公休・阪急夙川站走3分",
+    price: "午餐套餐¥1,800、晚餐套餐¥2,800起・可刷卡",
     desc: "在夙川想吃可麗餅，這間絕對不能錯過🥞 法式風格的外觀和沉穩的店內空間令人印象深刻。午餐的蕎麥粉鹹可麗餅（galette）口感Q彈又香氣十足，份量也非常滿足！",
     reason: "正宗法式鹹可麗餅在關西很少見，這間的品質讓人驚艷✨ 蕎麥粉香氣迷人，搭配火腿和蛋的經典組合完美無缺。店內氛圍沉穩放鬆，非常適合約會或女生聚餐💑",
     tags: ["🥞 法式可麗餅", "🍽️ 午餐推薦", "💑 約會推薦"],
@@ -95,6 +97,8 @@ const shops = [
     urlLabel: "官方網站",
     mapQ: "ゆげ焙煎所 夙川店 西宮市寿町5-26",
     images: ["/shukugawa/coffee-1.jpg", "/shukugawa/coffee-2.jpg"],
+    hours: "10:00〜19:00・週二公休",
+    price: "價格以店內菜單為準",
     desc: "喜歡咖啡的人一定要來這間「ゆげ焙煎所」☕ 店內設計簡約洗練，非常安靜舒適。咖啡品質很高，一口喝下去香氣立刻蔓延。也可以外帶，搭配夙川河畔散步最完美！",
     reason: "精品咖啡品質出色，每一杯都能感受到用心☕ 一個人也能輕鬆入座，適合獨自閱讀或作業。可外帶搭配夙川河畔散步，春天的櫻花季來更是絕配🌸",
     tags: ["☕ 精品咖啡", "📚 適合一人", "🚶 外帶散步"],
@@ -104,13 +108,13 @@ const shops = [
 
 const relatedLinks = [
   { href: "/kobe-cafe", label: "☕ 神戶咖啡推薦｜フロインドリーブ＆異人館咖啡", desc: "教堂改建咖啡廳・北野異人館洋館咖啡" },
-  { href: "/steak-zen", label: "🥩 神戶牛推薦｜ステーキハウスZEN 三宮店", desc: "A5鐵板燒名店・主廚現煎" },
+  { href: "/steak-zen", label: "🥩 神戶三宮神戶牛推薦｜牛排館ZEN", desc: "午餐¥2,310起・主廚現煎鐵板燒" },
   { href: "/cafe", label: "☕ 自由之丘咖啡推薦｜東京必去咖啡散步地區", desc: "貝果・義式冰淇淋・起司披薩" },
 ];
 
 const faqs = [
-  { q: "夙川在哪裡？好到嗎？", a: "在兵庫，從大阪梅田或神戶三宮搭阪急電車都很快，是關西行程裡很好插進去的安靜住宅區。" },
-  { q: "兩間怎麼排？", a: "中午先吃法式可麗餅當正餐，下午再去自家焙煎的咖啡廳（咖啡店）收尾，兩間走路就能移動。" },
+  { q: "夙川在哪裡？好到嗎？", a: "在兵庫，從大阪梅田搭阪急特急約15分（¥280）、神戶三宮約18分（¥240），是關西行程裡很好插進去的安靜住宅區。" },
+  { q: "兩間怎麼排？", a: "中午先吃法式可麗餅當正餐，下午再去自家焙煎的咖啡廳（咖啡店）收尾，兩間走路就能移動。兩間都是週二公休，記得避開。" },
 ];
 
 export default function ShukugawaPage() {
@@ -139,9 +143,41 @@ export default function ShukugawaPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          夙川咖啡廳推薦2選｜<br />關西必去法式可麗餅＆精品咖啡☕
+          夙川咖啡廳推薦2選｜<br />關西可麗餅與精品咖啡☕
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-07-21</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">夙川在大阪和神戶中間，<strong>搭阪急不到20分</strong>。兩間店<strong>都是週二公休</strong>，排行程要避開👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 大阪梅田</span>
+              <span className="text-right">特急約15分・¥280</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 神戶三宮</span>
+              <span className="text-right">約18分・¥240</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 西宮北口</span>
+              <span className="text-right">約2〜3分・¥170</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥞 可麗餅</span>
+              <span className="text-right">11:00〜14:00／17:30〜21:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">☕ 咖啡</span>
+              <span className="text-right">10:00〜19:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚫 公休</span>
+              <span className="text-right">2間都是週二</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月查詢。可麗餅店1月上旬的訂位日曆很多天是休息；咖啡店的時間來自旅遊網站，出發前再看一次店家公告。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -226,6 +262,9 @@ export default function ShukugawaPage() {
                   ))}
                 </div>
 
+                <p className="text-xs text-stone-600 ib ib-clock mb-1">{shop.hours}</p>
+                <p className="text-xs text-stone-600 ib ib-yen mb-3">{shop.price}</p>
+
                 <div className="flex items-center gap-2 bg-yellow-50 border border-yellow-200 rounded-xl px-3 py-2 mb-3">
                   <span className="text-lg shrink-0">🐥</span>
                   <p className="text-xs text-stone-600 font-medium">「{shop.poyaComment}」</p>
@@ -245,9 +284,9 @@ export default function ShukugawaPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">夙川咖啡散步小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 從大阪搭阪急電鐵約30分鐘即可抵達夙川</li>
+            <li>✅ 從大阪梅田搭阪急特急約15分（¥280）就到夙川</li>
             <li>✅ 春天（3〜4月）夙川河畔的<strong>櫻花</strong>非常美，推薦搭配咖啡散步🌸</li>
-            <li>✅ 兩間店距離不遠，可以安排同一天順遊</li>
+            <li>✅ 兩間店距離不遠，可以排同一天，但<strong>週二兩間都休息</strong></li>
             <li>✅ 附近也有許多雜貨店和麵包店，很適合慢慢逛</li>
             <li>✅ 也可以從神戶出發，搭配三宮・北野行程一起安排</li>
           </ul>

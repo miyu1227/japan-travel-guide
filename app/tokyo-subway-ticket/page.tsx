@@ -10,9 +10,9 @@ const KLOOK_URL =
   "https://affiliate.klook.com/redirect?aid=124502&aff_adid=1307238&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F1552-subway-ticket-tokyo%2F";
 
 export const metadata: Metadata = {
-  title: "東京地鐵券Tokyo Subway Ticket 2026｜價錢、購買、24/48/72小時怎麼選",
+  title: "東京地鐵券2027｜Tokyo Subway Ticket價錢・哪裡買",
   description:
-    "外國旅客限定的地下鐵周遊券，可不限次數搭乘東京メトロ與都營地下鐵。24/48/72小時該選哪種、哪裡買、計時方式，以及「不能搭JR山手線」等常見誤會一次說清。",
+    "東京地鐵券Tokyo Subway Ticket：24小時¥1,000、48小時¥1,500、72小時¥2,000。機場・車站哪裡買、QR碼電子票怎麼用、搭幾趟回本，以及不能搭JR山手線等注意事項。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -25,8 +25,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "東京地鐵券攻略｜Tokyo Subway Ticket 24/48/72小時怎麼選",
-    description: "Tokyo Subway Ticket 24/48/72小時票券完整解說。東京メトロ＆都營地下鐵不限次搭乘。",
+    title: "東京地鐵券2027｜Tokyo Subway Ticket價錢・哪裡買",
+    description: "24小時¥1,000・48小時¥1,500・72小時¥2,000🚇 哪裡買、幾趟回本",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -36,8 +36,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "東京地鐵券攻略｜Tokyo Subway Ticket 24/48/72小時怎麼選",
-    description: "東京自由行必看！地下鐵周遊券完整解說🚇",
+    title: "東京地鐵券2027｜Tokyo Subway Ticket價錢・哪裡買",
+    description: "24小時¥1,000・48小時¥1,500・72小時¥2,000🚇 哪裡買、幾趟回本",
     images: [OG_IMAGE],
   },
 };
@@ -45,14 +45,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "東京地鐵券攻略｜Tokyo Subway Ticket 24/48/72小時怎麼選",
-  description: "Tokyo Subway Ticket完整指南。24/48/72小時票券差別、使用範圍與行程建議。",
+  headline: "東京地鐵券2027｜Tokyo Subway Ticket價錢・哪裡買",
+  description: "東京地鐵券Tokyo Subway Ticket：24小時¥1,000、48小時¥1,500、72小時¥2,000。機場・車站哪裡買、QR碼電子票怎麼用、搭幾趟回本，以及不能搭JR山手線等注意事項。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -88,7 +88,7 @@ const faqJsonLd = {
     "name": "在哪裡買？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "成田・羽田機場的巴士櫃台與旅客服務中心、東京メトロ主要站的旅客服務處（新橋、新宿西口、上野御徒町等）、BIC CAMERA等電器行，以及Klook・KKday等平台先買兌換券。購買需出示護照。"
+      "text": "成田機場1樓入境大廳、羽田機場第3航廈2樓的旅客服務中心、東京メトロ的上野・銀座・新宿・東京等站、都營地下鐵的新橋・新宿西口・上野御徒町等站、BIC CAMERA，也可以在官網或Klook等平台先買。在日本現場買要出示護照。"
     }
   },
   {
@@ -161,9 +161,45 @@ export default function TokyoSubwayTicketPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          東京地鐵24/48/72小時乘車券｜<br />Tokyo Subway Ticket購買與使用方式🚇
+          東京地鐵券｜<br />價錢・哪裡買・幾趟回本🚇
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>一天搭6趟以上地鐵就划算</strong>。兒童半價，<strong>不能搭JR山手線</strong>👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎫 24小時</span>
+              <span className="text-right">¥1,000（6趟回本）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎫 48小時</span>
+              <span className="text-right">¥1,500（2天共9趟回本）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎫 72小時</span>
+              <span className="text-right">¥2,000（3天共12趟回本）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🛒 哪裡買</span>
+              <span className="text-right">機場・地鐵站・BIC CAMERA・網路</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🛂 要帶</span>
+              <span className="text-right">護照</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">⏱️ 計時</span>
+              <span className="text-right">從第一次進站開始算</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📱 QR碼版</span>
+              <span className="text-right">2026/3/25起可用</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月確認。回本趟數用東京メトロ最低票價¥180計算，搭得越遠越快回本。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -283,7 +319,7 @@ export default function TokyoSubwayTicketPage() {
           <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 mb-3">
             <p className="text-xs font-bold text-amber-700 mb-2">💡 簡單的判斷標準</p>
             <p className="text-xs text-stone-600 leading-relaxed">
-              東京地鐵的單程票價會依距離不同而變動。如果一天會搭乘多次地下鐵，使用周遊券通常會比較方便，也不用每次都單獨購票，行程也會更順暢。
+              用最低票價¥180來算，<strong>24小時券搭6趟、48小時券搭9趟、72小時券搭12趟</strong>就回本。平均下來72小時券一天約¥667，待越多天越划算。一天只搭2〜3趟的話，直接刷Suica就好。
             </p>
           </div>
 
@@ -308,10 +344,10 @@ export default function TokyoSubwayTicketPage() {
               <li>・早上：<strong>淺草（淺草線）</strong> → 雷門・淺草寺</li>
               <li>・中午：<strong>上野（銀座線）</strong> → 阿美橫丁＆上野公園</li>
               <li>・下午：<strong>銀座（銀座線）</strong> → 購物＆下午茶</li>
-              <li>・傍晚：<strong>築地市場（日比谷線）</strong> → 海鮮晚餐</li>
+              <li>・傍晚：<strong>築地場外市場（日比谷線）</strong> → 海鮮晚餐</li>
               <li>・晚上：<strong>六本木（日比谷線）</strong> → 東京鐵塔夜景</li>
             </ul>
-            <p className="text-xs text-stone-500 mt-2 leading-relaxed">光是這一天就會搭4〜5次地鐵，使用 Subway Ticket 移動會輕鬆很多。</p>
+            <p className="text-xs text-stone-500 mt-2 leading-relaxed">這一天大約搭4〜5次，車費跟24小時券¥1,000差不多。再多跑一站就回本，也省下每次買票的時間。</p>
           </div>
 
           <div>
@@ -355,7 +391,7 @@ export default function TokyoSubwayTicketPage() {
             <div>
               <p className="text-sm font-bold text-stone-700 mb-1">✔️ 票券開始計時的方式</p>
               <p className="text-xs text-stone-600 leading-relaxed">
-                電子票券或實體票券<strong>第一次過閘口才開始計算時間</strong>，買了不一定要當天用，可以配合你正式開始觀光的那一天。
+                電子票券或實體票券<strong>第一次過閘口才開始計算時間</strong>，買了不一定要當天用，可以配合你正式開始觀光的那一天。QR碼版在<strong>中目黑、中野、北千住（日比谷線）、澀谷（半藏門線・副都心線）、押上（淺草線）</strong>等沒有讀取機的車站，要走有站員的閘門。
               </p>
             </div>
           </div>
@@ -389,7 +425,7 @@ export default function TokyoSubwayTicketPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 在哪裡買？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                成田・羽田機場的巴士櫃台與旅客服務中心、東京メトロ主要站的旅客服務處（新橋、新宿西口、上野御徒町等）、BIC CAMERA等電器行，以及Klook・KKday等平台先買兌換券。購買需出示護照。
+                成田機場1樓入境大廳、羽田機場第3航廈2樓的旅客服務中心、東京メトロ的上野・銀座・新宿・東京等站、都營地下鐵的新橋・新宿西口・上野御徒町等站、BIC CAMERA，也可以在官網或Klook等平台先買。在日本現場買要出示護照。
               </p>
             </div>
             <div>

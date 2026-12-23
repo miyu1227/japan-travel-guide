@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/tokyo-cookies";
 const OG_IMAGE = "/tokyo-cookies/kayanuma-1.jpg";
 
 export const metadata: Metadata = {
-  title: "東京伴手禮推薦｜高級手工餅乾・必買甜點【實際購買】",
+  title: "東京伴手禮推薦｜赤坂必買手工餅乾・價錢與預約✅實購",
   description:
-    "東京伴手禮推薦！赤坂「ツッカベッカライ カヤヌマ」的手工餅乾禮盒，奧地利國家認證甜點大師的絕品餅乾。需預約才能買到的超人氣伴手禮，附購買方式・價格・交通。台灣・香港旅客必看！",
+    "赤坂必買的手工餅乾Zuckerbäckerei Kayanuma：餅乾罐¥4,320起，可以放2週。附電話預約方式、限購數量、營業時間、年末年始休息日，以及從銀座・東京站怎麼去。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "東京伴手禮推薦｜高級手工餅乾・必買甜點",
-    description: "東京必買伴手禮！奧地利認證大師的手工餅乾禮盒。需預約的超人氣甜點。",
+    title: "東京伴手禮推薦｜赤坂必買手工餅乾・價錢與預約✅實購",
+    description: "赤坂手工餅乾罐¥4,320起🍪 預約方式・限購・營業時間",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "東京伴手禮推薦｜高級手工餅乾・必買甜點",
-    description: "東京必買！奧地利認證大師的手工餅乾禮盒🍪",
+    title: "東京伴手禮推薦｜赤坂必買手工餅乾・價錢與預約✅實購",
+    description: "赤坂手工餅乾罐¥4,320起🍪 預約方式・限購・營業時間",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "東京伴手禮推薦｜高級手工餅乾・必買甜點【實際購買】",
-  description: "東京必買伴手禮：赤坂ツッカベッカライ カヤヌマ的手工餅乾禮盒。",
+  headline: "東京伴手禮推薦｜赤坂必買手工餅乾・價錢與預約✅實購",
+  description: "赤坂必買的手工餅乾Zuckerbäckerei Kayanuma：餅乾罐¥4,320起，可以放2週。附電話預約方式、限購數量、營業時間、年末年始休息日，以及從銀座・東京站怎麼去。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-07-21T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -100,9 +100,49 @@ export default function TokyoCookiesPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          東京伴手禮推薦｜高級手工<br />餅乾・必買甜點🍪
+          東京伴手禮推薦｜<br />赤坂必買的手工餅乾罐🍪
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-07-21</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">赤坂的<strong>Kayanuma</strong>餅乾罐，<strong>最好先打電話預約</strong>，店裡不一定有現貨👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍪 價錢</span>
+              <span className="text-right">¥4,320／¥5,400／¥6,480</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📅 保存</span>
+              <span className="text-right">購買日起2週</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📞 預約</span>
+              <span className="text-right">03-3582-5689（最多8罐）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🛍️ 沒預約</span>
+              <span className="text-right">一組最多3罐，賣完為止</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕚 時間</span>
+              <span className="text-right">11:00〜16:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚫 公休</span>
+              <span className="text-right">週日・週一・國定假日</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎍 年末年始</span>
+              <span className="text-right">12/27〜1/5休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚇 銀座</span>
+              <span className="text-right">銀座線5分到溜池山王・¥180</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月官網資訊，含稅。今年的預約已經額滿。不寄送，只能到店裡拿。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -151,7 +191,7 @@ export default function TokyoCookiesPage() {
             <div className="bg-orange-50 border border-orange-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-orange-600 mb-1">✨ 推薦給旅客的理由</p>
               <p className="text-sm text-stone-600 leading-relaxed">
-                招牌<strong>餅乾禮盒</strong>有三種口味：<strong>香草・巧克力・肉桂</strong>，每一片都是手工製作🍪 入口即化、酥鬆細緻，帶有濃郁奶油香氣，甜度恰到好處。黑色高級包裝非常適合送禮，送給家人朋友絕對會被稱讚！因為每天限量手工製作，建議出發前先<strong>電話預約</strong>📞
+                招牌<strong>餅乾禮盒</strong>有三種口味：<strong>香草・巧克力・肉桂</strong>，每一片都是手工製作🍪 入口即化、酥鬆細緻，帶有濃郁奶油香氣，甜度恰到好處。黑色高級包裝非常適合送禮，送給家人朋友絕對會被稱讚！因為是手工製作、數量有限，建議出發前先<strong>電話預約</strong>📞
               </p>
             </div>
 
@@ -166,8 +206,8 @@ export default function TokyoCookiesPage() {
             <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-amber-700 mb-2">🍽️ 推薦商品</p>
               <ul className="text-xs text-stone-600 space-y-1">
-                <li>・餅乾禮盒 A缶（3種口味）約¥4,400</li>
-                <li>・餅乾禮盒 小缶・中缶・大缶 可選</li>
+                <li>・餅乾罐 A罐¥4,320／B罐¥5,400／C罐¥6,480（含稅）</li>
+                <li>・加包裝 ＋¥380</li>
                 <li>・口味：香草（Vanille）・巧克力（Schokolade）・肉桂（Zimt）</li>
               </ul>
             </div>
@@ -177,16 +217,16 @@ export default function TokyoCookiesPage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都港區赤坂1-4-5</p>
               <MapButton name="ツッカベッカライ カヤヌマ" address="東京都港區赤坂1-4-5" />
-              <p className="text-xs text-stone-600 ib ib-train">東京メトロ銀座線・南北線「溜池山王」駅 徒歩約3分</p>
+              <p className="text-xs text-stone-600 ib ib-train">東京メトロ銀座線・南北線「溜池山王」駅9號出口 徒歩約2分</p>
               <p className="text-xs text-stone-600 ib ib-clock">11:00〜16:00（週日・週一・國定假日公休）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">餅乾禮盒 約¥4,400〜</p>
-              <p className="text-xs text-stone-600">📞 03-3582-5689（可電話預約，最多5盒）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">餅乾罐 ¥4,320〜6,480</p>
+              <p className="text-xs text-stone-600">📞 03-3582-5689（可電話預約到下個月底，最多8罐）</p>
               <p className="text-xs text-stone-600">💳 僅收現金</p>
             </div>
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
               <span className="text-sm shrink-0">💡</span>
-              <p className="text-xs text-stone-600">數量有限，建議出發前先電話預約。旺季（年末年始等）更容易售罄，早點預訂最安心</p>
+              <p className="text-xs text-stone-600">數量有限，建議出發前先電話預約。沒預約的話一組最多買3罐。2026年的預約已額滿，12/27〜1/5休息</p>
             </div>
 
             <a
@@ -215,7 +255,7 @@ export default function TokyoCookiesPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">其他東京人氣伴手禮</h2>
           <div className="space-y-2 text-sm text-stone-600">
-            <p>🍯 <strong>東京香蕉（東京ばな奈）</strong> — 東京車站限定，最經典的東京伴手禮</p>
+            <p>🍯 <strong>東京香蕉（東京ばな奈）</strong> — 東京車站就買得到，最經典的東京伴手禮</p>
             <p>🍪 <strong>NEW YORK PERFECT CHEESE</strong> — 東京車站高人氣起司（芝士）餅乾</p>
             <p>🎂 <strong>PRESS BUTTER SAND</strong> — 焦糖奶油夾心餅，包裝時尚</p>
             <p>🍰 <strong>Pierre Marcolini 生chocolat</strong> — 比利時巧克力大師，銀座本店</p>
@@ -231,7 +271,7 @@ export default function TokyoCookiesPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 保存期限多久？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                手工餅乾類通常<strong>常溫可保存2〜4週</strong>。冬天可以稍長，夏天請避免高溫。開封後建議<strong>7〜10天內</strong>吃完口感最佳。
+                Kayanuma的餅乾罐是<strong>購買日起2週</strong>，建議排在回國前幾天去拿。其他伴手禮看包裝上的日期，夏天避免高溫。
               </p>
             </div>
             <div>
@@ -249,7 +289,7 @@ export default function TokyoCookiesPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 預算大概多少？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                單盒<strong>¥1,000〜¥3,000</strong>是常見範圍。高級品牌如Pierre Marcolini可達¥5,000以上。多人分享建議選<strong>小包裝＋多顆入</strong>的款式，方便分送。
+                單盒<strong>¥1,000〜¥3,000</strong>是常見範圍，Kayanuma的餅乾罐是¥4,320起。高級品牌如Pierre Marcolini可達¥5,000以上。多人分享建議選<strong>小包裝＋多顆入</strong>的款式，方便分送。
               </p>
             </div>
           </div>

@@ -12,9 +12,9 @@ const PAGE_URL = "https://www.japantrippicks.com/steak-zen";
 const OG_IMAGE = "/steak-zen/zen-1.jpg";
 
 export const metadata: Metadata = {
-  title: "神戶牛推薦｜ステーキハウスZEN三宮・A5鐵板燒",
+  title: "神戶三宮神戶牛推薦｜牛排館ZEN午餐・晚餐價錢✅實吃",
   description:
-    "神戶旅遊必吃神戶牛！「ステーキハウスZEN 三宮店」是當地人氣鐵板燒名店，A5等級神戶牛在主廚眼前現煎，肉質入口即化。附交通方式・推薦菜單・價格・預約方式。台灣・香港旅客必看！",
+    "神戶三宮的鐵板燒牛排館ZEN（ステーキハウスZEN）。和牛漢堡排午餐¥2,310起、神戶牛套餐¥19,140起，附營業時間、週二公休、年末年始休息日與預約方式。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "神戶牛推薦｜ステーキハウスZEN 三宮店・鐵板燒名店",
-    description: "神戶牛A5鐵板燒名店「ステーキハウスZEN 三宮店」。主廚現煎・入口即化。附交通・菜單・預約。",
+    title: "神戶三宮神戶牛推薦｜牛排館ZEN午餐・晚餐價錢✅實吃",
+    description: "三宮鐵板燒ZEN：午餐¥2,310起・神戶牛套餐¥19,140起🥩",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "神戶牛推薦｜ステーキハウスZEN 三宮店",
-    description: "神戶必吃A5神戶牛鐵板燒名店！主廚現煎・入口即化。",
+    title: "神戶三宮神戶牛推薦｜牛排館ZEN午餐・晚餐價錢✅實吃",
+    description: "三宮鐵板燒ZEN：午餐¥2,310起・神戶牛套餐¥19,140起🥩",
     images: [OG_IMAGE],
   },
 };
@@ -47,14 +47,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "神戶牛推薦｜ステーキハウスZEN 三宮店・鐵板燒名店【實際品嚐】",
-  description: "神戶牛A5鐵板燒名店「ステーキハウスZEN 三宮店」實際品嚐心得。交通・菜單・預約方式。",
+  headline: "神戶三宮神戶牛推薦｜牛排館ZEN午餐・晚餐價錢✅實吃",
+  description: "神戶三宮的鐵板燒牛排館ZEN（ステーキハウスZEN）。和牛漢堡排午餐¥2,310起、神戶牛套餐¥19,140起，附營業時間、週二公休、年末年始休息日與預約方式。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-07-21T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -78,7 +78,7 @@ const photos = [
 
 const relatedLinks = [
   { href: "/ramen", label: "🍜 東京必吃拉麵推薦7選｜排隊名店・柚子鹽・家系", desc: "三軒茶屋無招牌名店・台場豚骨・六本木柚子鹽" },
-  { href: "/shukugawa", label: "☕ 夙川おすすめカフェ2選｜兵庫・神戸", desc: "ガレットランチ＆本格コーヒー" },
+  { href: "/shukugawa", label: "☕ 夙川咖啡廳推薦2選｜兵庫", desc: "法式鹹可麗餅午餐＆自家烘焙咖啡" },
   { href: "/museum", label: "🎨 東京美術館推薦｜國立新美術館＆根津美術館", desc: "現代建築・日本庭園" },
 ];
 
@@ -110,9 +110,45 @@ export default function SteakZenPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          神戶牛推薦｜ステーキハウスZEN<br />三宮店・A5鐵板燒名店🥩
+          神戶三宮神戶牛推薦｜<br />牛排館ZEN價錢與菜單🥩
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-07-21</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">想吃<strong>真正的神戶牛</strong>，預算抓<strong>¥19,140起</strong>。預算少一點，午餐的和牛漢堡排¥2,310就吃得到鐵板燒👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍽️ 午餐最便宜</span>
+              <span className="text-right">黑毛和牛漢堡排¥2,310（限量）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥩 國產牛菲力</span>
+              <span className="text-right">午餐¥3,850／晚餐¥5,280起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">👑 神戶牛套餐</span>
+              <span className="text-right">¥19,140起（午・晚都有）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕚 午餐</span>
+              <span className="text-right">11:30〜14:00點餐截止</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🌙 晚餐</span>
+              <span className="text-right">17:00〜21:00點餐截止</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚫 公休</span>
+              <span className="text-right">週二（遇假日改隔天）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎍 年末年始</span>
+              <span className="text-right">12/30〜1/2休，1/3從12:00開</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年11月版官方菜單，含稅。17:00以後另收10%服務費。12/24・25只有聖誕套餐。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -121,7 +157,7 @@ export default function SteakZenPage() {
             來日本關西旅遊，<strong>神戶牛</strong>絕對是必吃名單第一名🥩 油花細緻、入口即化，是世界知名的和牛代表。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            這次推薦（推介）的是位於三宮的人氣鐵板燒名店<strong>「ステーキハウスZEN 三宮店」</strong>。由主廚在你眼前現場煎烤，從聲音到香氣都是一場饗宴✨ 是台灣・香港旅客造訪神戶時CP值很高的神戶牛體驗。
+            這次推薦（推介）的是位於三宮的人氣鐵板燒名店<strong>「ステーキハウスZEN 三宮店」</strong>。由主廚在你眼前現場煎烤，從聲音到香氣都是一場饗宴✨ 很適合台灣・香港旅客來體驗。
           </p>
         </section>
 
@@ -153,20 +189,20 @@ export default function SteakZenPage() {
 
             {/* 介紹 */}
             <p className="text-sm text-stone-600 leading-relaxed mb-3">
-              位於三宮的人氣神戶牛專門店，主打<strong>A5等級神戶牛</strong>鐵板燒。坐在吧台前看著主廚現場切肉、煎烤，整個過程就像表演一樣✨ 環境高級但不會太拘謹，一個人也能輕鬆享用。
+              位於三宮的人氣神戶牛專門店，主打<strong>神戶牛和黑毛和牛</strong>的鐵板燒。坐在吧台前看著主廚現場切肉、煎烤，整個過程就像表演一樣✨ 環境高級但不會太拘謹，一個人也能輕鬆享用。
             </p>
 
             {/* 推薦理由 */}
             <div className="bg-red-50 border border-red-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-red-600 mb-1">✨ 推薦給旅客的理由</p>
               <p className="text-sm text-stone-600 leading-relaxed">
-                神戶牛油花分布超完美，入口即化、肉汁滿溢🤤 中午套餐CP值非常高，比晚上便宜很多，適合台灣・香港旅客當作神戶牛初體驗。主廚會用簡單英文解說，外國旅客也能放心。記得一定要事先預約！
+                神戶牛油花分布超完美，入口即化、肉汁滿溢🤤 中午有¥2,310起的平價套餐，想吃神戶牛則是¥19,140起，可以看預算選。主廚會用簡單英文解說，外國旅客也能放心。記得一定要事先預約！
               </p>
             </div>
 
             {/* Tags */}
             <div className="flex flex-wrap gap-2 mb-4">
-              {["🥩 A5神戶牛", "🔥 鐵板燒現煎", "💰 午餐CP值高", "🚉 三宮徒步", "🌍 外國旅客友善"].map((t) => (
+              {["🥩 神戶牛", "🔥 鐵板燒現煎", "💰 午餐¥2,310起", "🚉 三宮徒步", "🌍 外國旅客友善"].map((t) => (
                 <span key={t} className="text-xs bg-red-50 text-red-700 border border-red-200 px-3 py-1 rounded-full">{t}</span>
               ))}
             </div>
@@ -175,26 +211,26 @@ export default function SteakZenPage() {
             <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-amber-700 mb-2">🍽️ 推薦菜單</p>
               <ul className="text-xs text-stone-600 space-y-1">
-                <li>・神戶牛鐵板燒午餐套餐（含沙拉・蔬菜・飯・湯・甜點（甜品））</li>
-                <li>・神戶牛菲力／沙朗（依季節時價）</li>
-                <li>・神戶牛漢堡排（想輕鬆吃時的好選擇）</li>
+                <li>・午餐：黑毛和牛漢堡排¥2,310（限量）／國產牛菲力90g ¥3,850／黑毛和牛¥10,890</li>
+                <li>・午餐神戶牛：沙朗120g ¥19,140／菲力90g ¥21,450</li>
+                <li>・晚餐神戶牛套餐：沙朗130g ¥19,140起／菲力100g ¥22,110起</li>
               </ul>
             </div>
 
             {/* 基本資訊 */}
             <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
-              <p className="text-xs text-stone-600 ib ib-pin">兵庫縣神戶市中央區（三宮駅周邊）</p>
+              <p className="text-xs text-stone-600 ib ib-pin">兵庫縣神戶市中央區三宮町1-10-1 神戶交通中心大樓9樓</p>
               <MapButton q="ステーキハウスZEN 三宮店" />
               <p className="text-xs text-stone-600 ib ib-train">JR・阪急・阪神「三宮」駅 徒歩約5分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">午餐 11:30〜／晚餐 17:30〜（詳見官網）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">午餐 ¥5,000〜／晚餐 ¥10,000〜（依套餐）</p>
-              <p className="text-xs text-stone-600">📞 建議事前預約</p>
+              <p className="text-xs text-stone-600 ib ib-clock">午餐 11:30〜14:00 L.O.／晚餐 17:00〜21:00 L.O.・週二公休（遇假日改隔天）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">午餐 ¥2,310〜／晚餐 ¥5,280〜／神戶牛套餐 ¥19,140〜（17:00後另收10%服務費）</p>
+              <p className="text-xs text-stone-600">📞 078-392-2989（建議事前預約）</p>
             </div>
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
               <span className="text-sm shrink-0">💡</span>
-              <p className="text-xs text-stone-600">想CP值高的話強烈推薦「午餐時段」，同樣的神戶牛價格便宜很多</p>
+              <p className="text-xs text-stone-600">神戶牛套餐午餐和晚餐都是¥19,140起，但午餐不收服務費。想省錢就選午餐的漢堡排或國產牛菲力</p>
             </div>
 
             <a
@@ -277,7 +313,7 @@ export default function SteakZenPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 客單價大約多少？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                <strong>鐵板燒晚餐 ¥15,000〜¥30,000／人</strong>、<strong>午餐套餐 ¥8,000〜¥15,000</strong>是常見價位。想體驗神戶牛又控制預算，<strong>午餐時段</strong>是最佳選擇。
+                <strong>鐵板燒晚餐 ¥15,000〜¥30,000／人</strong>是常見價位。以ZEN來說，神戶牛套餐¥19,140起；不一定要吃神戶牛的話，午餐¥2,310起就能吃到黑毛和牛漢堡排。
               </p>
             </div>
             <div>
@@ -300,7 +336,7 @@ export default function SteakZenPage() {
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">吃神戶牛小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
             <li>✅ 一定要<strong>事前預約</strong>，特別是假日與晚餐時段</li>
-            <li>✅ 想CP值高就選<strong>午餐套餐</strong>，價格比晚餐親民很多</li>
+            <li>✅ 想省錢就選<strong>午餐套餐</strong>，¥2,310起，而且不收服務費</li>
             <li>✅ 神戶牛建議點<strong>中等熟度（Medium）</strong>，最能感受油脂風味</li>
             <li>✅ 三宮駅周邊店家集中，吃完還能順遊舊居留地・元町</li>
             <li>✅ 多數高級店都接受信用卡，不必擔心帶大量現金</li>
@@ -317,7 +353,7 @@ export default function SteakZenPage() {
             <div className="text-3xl shrink-0">🐥</div>
             <div>
               <p className="text-sm font-semibold text-stone-700 mb-0.5">ぽやぴよ的話</p>
-              <p className="text-sm text-stone-600">「神戶牛真的入口即化，來神戶絕對不能錯過！午餐時段去最划算🥩」</p>
+              <p className="text-sm text-stone-600">「神戶牛真的入口即化，來神戶絕對不能錯過！想省錢就中午去🥩」</p>
             </div>
           </div>
         </div>

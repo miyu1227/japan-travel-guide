@@ -16,9 +16,9 @@ const PAGE_URL = "https://www.japantrippicks.com/shirahama";
 const OG_IMAGE = "/shirahama/cover.jpg";
 
 export const metadata: Metadata = {
-  title: "和歌山白浜4選｜冒險大世界・海景咖啡・海鮮BBQ",
+  title: "和歌山白浜景點4選｜大阪出發2天1夜・交通與門票✅實訪",
   description:
-    "動物與海豚表演的「Adventure World冒險大世界」、白浜志原海岸的豪華露營、海景名店「Kagerou Café」、「とれとれ市場」海鮮BBQ。附交通・料金・營業時間。園內的大熊貓已於2025年6月返還中國。",
+    "大阪到白浜搭特急約2小時34分¥5,940。2天1夜景點4選：冒險大世界門票¥5,300、海邊豪華露營、海景咖啡、とれとれ市場海鮮BBQ，附營業時間與休園日。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -31,8 +31,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "和歌山白浜景點推薦4選｜動物樂園・海邊露營・海景咖啡・海鮮BBQ",
-    description: "和歌山白浜必去4選！冒險大世界看海豚表演與Safari・志原海岸豪華露營・海景咖啡・とれとれ市場海鮮BBQ。附交通・料金。",
+    title: "和歌山白浜景點4選｜大阪出發2天1夜・交通與門票✅實訪",
+    description: "大阪到白浜特急約2小時34分🐬 2天1夜景點4選・門票與交通",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -42,8 +42,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "和歌山白浜景點推薦4選｜動物樂園・海邊露營・海鮮BBQ",
-    description: "和歌山白浜必去4選！動物樂園・海邊豪華露營・海景咖啡・海鮮BBQ🐬🌊",
+    title: "和歌山白浜景點4選｜大阪出發2天1夜・交通與門票✅實訪",
+    description: "大阪到白浜特急約2小時34分🐬 2天1夜景點4選・門票與交通",
     images: [OG_IMAGE],
   },
 };
@@ -51,14 +51,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "和歌山白浜景點推薦4選｜動物樂園・海邊露營・海景咖啡・海鮮BBQ【實際造訪】",
-  description: "和歌山白浜必去景點：Adventure World冒險大世界、In the Outdoor白浜志原海岸、Kagerou Café、とれとれ市場海鮮BBQ。",
+  headline: "和歌山白浜景點4選｜大阪出發2天1夜・交通與門票✅實訪",
+  description: "大阪到白浜搭特急約2小時34分¥5,940。2天1夜景點4選：冒險大世界門票¥5,300、海邊豪華露營、海景咖啡、とれとれ市場海鮮BBQ，附營業時間與休園日。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -93,7 +93,7 @@ const relatedLinks = [
 ];
 
 const faqs = [
-  { q: "白浜怎麼去？從大阪多久？", a: "大阪天王寺・新大阪搭JR特急「くろしお」約2小時20分到「白浜」站，再搭巴士約15分到白良浜。飛機的話關西・羽田都有航班到南紀白浜機場，機場到市區約15分。" },
+  { q: "白浜怎麼去？從大阪多久？", a: "搭JR特急「くろしお」，新大阪約2小時34分（¥5,940）、天王寺約2小時15分（¥5,610）到「白浜」站，再搭巴士約15分到白良浜。飛機的話關西・羽田都有航班到南紀白浜機場，機場到市區約15分。" },
   { q: "現在還看得到熊貓嗎？", a: "看不到了。Adventure World原本飼養的4隻大熊貓已於2025年6月28日全部返還中國，日本國內目前沒有可以看到大熊貓的動物園。園區仍有Safari World的陸地動物、Marine World的海豚表演與遊樂設施，一整天都排得滿。" },
   { q: "白浜適合待幾天？", a: "景點分散在海岸線上，一天會很趕，住一晚比較從容。豪華露營與海景咖啡都適合安排在傍晚看夕陽。" },
 ];
@@ -134,9 +134,45 @@ export default function ShirahamaPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          和歌山白浜景點推薦4選｜動物樂園・<br />海邊露營・海景咖啡・海鮮BBQ🐬🌊
+          和歌山白浜景點4選｜<br />大阪出發2天1夜玩法🐬
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>大阪搭特急約2個半小時</strong>就到海邊。景點分散，住一晚最剛好👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 新大阪</span>
+              <span className="text-right">約2小時34分・¥5,940</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 天王寺</span>
+              <span className="text-right">約2小時15分・¥5,610</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 京都</span>
+              <span className="text-right">約2小時55分・¥7,470</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🐬 冒險大世界</span>
+              <span className="text-right">大人¥5,300・10:00〜17:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍰 海景咖啡</span>
+              <span className="text-right">8:00〜18:00・週三休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🦐 海鮮BBQ</span>
+              <span className="text-right">入場¥1,000＋食材</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📅 建議</span>
+              <span className="text-right">2天1夜</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月確認。冒險大世界2027年1月休園：12・13・19・20・21・26・27・28日。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -171,7 +207,7 @@ export default function ShirahamaPage() {
               <span className="text-green-400 font-black text-sm shrink-0">▸</span>
               <div>
                 <p className="text-sm font-bold text-stone-700">Kagerou Café → 海景咖啡・白浜名產かげろう</p>
-                <p className="text-xs text-stone-500 leading-relaxed">露台看海，招牌生かげろう一個只要120円</p>
+                <p className="text-xs text-stone-500 leading-relaxed">露台看海，招牌生かげろう一個¥150</p>
               </div>
             </div>
             <div className="flex gap-3">
@@ -235,8 +271,8 @@ export default function ShirahamaPage() {
               <p className="text-xs text-stone-600 ib ib-pin">和歌山縣西牟婁郡白浜町堅田2399</p>
               <MapButton name="Adventure World（冒險大世界）" address="和歌山縣西牟婁郡白浜町堅田2399" />
               <p className="text-xs text-stone-600 ib ib-train">JR「白浜」駅 搭巴士約10分／南紀白浜IC 車程約5分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">10:00〜17:00（依季節變動・不定休，詳見官網）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">1日票 大人¥5,300／中人（12〜17歲）¥4,300／小人（4〜11歲）¥3,300</p>
+              <p className="text-xs text-stone-600 ib ib-clock">10:00〜17:00（依季節變動）・2027年休園：1/12・13・19〜21・26〜28、2/3・10・17・24、3/2・3・10・17</p>
+              <p className="text-xs text-stone-600 ib ib-yen">1日票 大人¥5,300／65歲以上¥4,800／中學・高中生¥4,300／4〜11歲¥3,300</p>
             </div>
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
@@ -348,7 +384,7 @@ export default function ShirahamaPage() {
             </div>
 
             <p className="text-sm text-stone-600 leading-relaxed mb-3">
-              白浜名產「<strong>かげろう</strong>」的老店「福菱」直營的海景咖啡廳（咖啡店）☕ 露台座位可以一邊看海一邊享用甜點（甜品），店內外約有50個座位。招牌是本店限定的<strong>「生かげろう」</strong>——入口即化的鬆軟蛋糕夾心，一個只要120円，便宜又好吃。
+              白浜名產「<strong>かげろう</strong>」的老店「福菱」直營的海景咖啡廳（咖啡店）☕ 露台座位可以一邊看海一邊享用甜點（甜品），店內外約有50個座位。招牌是本店限定的<strong>「生かげろう」</strong>——入口即化的鬆軟蛋糕夾心，一個¥150，便宜又好吃。
             </p>
 
             <div className="bg-green-50 border border-green-100 rounded-xl px-4 py-3 mb-3">
@@ -369,8 +405,8 @@ export default function ShirahamaPage() {
               <p className="text-xs text-stone-600 ib ib-pin">和歌山縣西牟婁郡白浜町1279-3</p>
               <MapButton name="Kagerou Café（かげろうカフェ）" address="和歌山縣西牟婁郡白浜町1279-3" />
               <p className="text-xs text-stone-600 ib ib-train">JR「白浜」駅 車程約10分／巴士「白浜桟橋」下車 徒歩約3分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">8:00〜18:00（Cafe &amp; Bar 18:00〜20:00・無休，臨時休業另計）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">生かげろう ¥120〜／午餐 ¥650〜¥1,200 左右</p>
+              <p className="text-xs text-stone-600 ib ib-clock">8:00〜18:00（L.O. 17:30）・咖啡廳週三公休（買伴手禮的賣店無休）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">生かげろう ¥150〜／雞蛋三明治 ¥650・炸豬排三明治 ¥1,200／咖啡 ¥450</p>
             </div>
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
@@ -452,7 +488,7 @@ export default function ShirahamaPage() {
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
               <span className="text-sm shrink-0">💡</span>
-              <p className="text-xs text-stone-600">套餐採預約制（使用日4天前17時前），假日很熱門建議早點到場</p>
+              <p className="text-xs text-stone-600">BBQ是90分鐘制。套餐採預約制（使用日4天前17時前），12/30〜1/4不接受預約，早點到場比較好</p>
             </div>
 
             <a
