@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/kobe-gourmet";
 const OG_IMAGE = "/kobe-gourmet/famiglia-1.jpg";
 
 export const metadata: Metadata = {
-  title: "神戶美食推薦｜LA FAMIGLIA・元町西西里料理✅實訪",
+  title: "神戶美食推薦｜元町西西里義大利麵 LA FAMIGLIA✅實吃",
   description:
-    "元町站徒步3分的西西里料理專門店「LA FAMIGLIA」。日本少見的西西里菜與自然派葡萄酒，午餐¥2,500起。附交通・營業時間・公休日。",
+    "神戶元町站3分的西西里料理店LA FAMIGLIA：午餐¥2,500起、晚餐套餐¥4,500起，12:00〜15:00／18:00〜21:00，週三公休。附菜單、訂位建議與大阪出發的交通。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "神戶美食推薦｜LA FAMIGLIA・元町的西西里料理專門店",
-    description: "日本少見的西西里料理！元町站徒步3分，自製佛卡夏與西西里自然派葡萄酒。",
+    title: "神戶美食推薦｜元町西西里義大利麵 LA FAMIGLIA✅實吃",
+    description: "神戶元町站3分的西西里義大利麵🍝 午餐¥2,500起・週三休",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "神戶美食推薦｜LA FAMIGLIA・元町西西里料理",
-    description: "日本少見的西西里料理專門店！元町站徒步3分，午餐¥2,500起🍝",
+    title: "神戶美食推薦｜元町西西里義大利麵 LA FAMIGLIA✅實吃",
+    description: "神戶元町站3分的西西里義大利麵🍝 午餐¥2,500起・週三休",
     images: [OG_IMAGE],
   },
 };
@@ -49,15 +49,15 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "神戶美食推薦｜LA FAMIGLIA・元町的西西里料理專門店【實際造訪】",
+  headline: "神戶美食推薦｜元町西西里義大利麵 LA FAMIGLIA✅實吃",
   description:
-    "神戶元町的西西里料理專門店「La Famiglia ラ・ファミリア」完整介紹。日本少見的西西里菜、自製佛卡夏與西西里自然派葡萄酒。",
+    "神戶元町站3分的西西里料理店LA FAMIGLIA：午餐¥2,500起、晚餐套餐¥4,500起，12:00〜15:00／18:00〜21:00，週三公休。附菜單、訂位建議與大阪出發的交通。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-09-04T00:00:00+09:00",
-  dateModified: "2026-09-04T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -89,7 +89,7 @@ const faqItems = [
   },
   {
     q: "午餐大概多少錢？",
-    a: "午餐預算約¥2,500起，義大利麵單點約¥2,500（含稅）。晚餐約¥4,000起，也有附無限暢飲的肉類套餐。",
+    a: "午餐預算約¥2,500起，義大利麵單點約¥2,500（含稅）。晚餐約¥4,000起，選義大利麵的套餐¥4,500、加前菜和甜點的¥5,000、還有主菜的¥5,500。",
   },
   {
     q: "需要訂位嗎？",
@@ -127,9 +127,41 @@ export default function KobeGourmetPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          神戶美食推薦｜LA FAMIGLIA<br />元町的西西里料理專門店🍝
+          神戶美食推薦｜元町<br />西西里義大利麵🍝
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-04</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">在神戶想吃神戶牛以外的午餐，推薦<strong>元町站走3分的西西里料理店</strong>👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍝 午餐</span>
+              <span className="text-right">¥2,500起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍷 晚餐</span>
+              <span className="text-right">套餐¥4,500起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕛 中午</span>
+              <span className="text-right">12:00〜15:00（點餐到14:30）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕕 晚上</span>
+              <span className="text-right">18:00〜21:00（點餐到20:00）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚫 公休</span>
+              <span className="text-right">週三</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 大阪站→元町站</span>
+              <span className="text-right">JR約30分・¥420</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月確認。座位約30個，假日建議先訂位。年末年始的時間請看店家公告。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -193,7 +225,7 @@ export default function KobeGourmetPage() {
               <p className="text-xs font-bold text-amber-700 mb-2">🍝 這樣點最順</p>
               <ul className="text-xs text-stone-600 space-y-1.5">
                 <li><strong>午餐</strong>：義大利麵單點約 ¥2,500（含稅）、預算 ¥2,500 起</li>
-                <li><strong>晚餐</strong>：預算約 ¥4,000 起，另有附無限暢飲的肉類套餐</li>
+                <li><strong>晚餐</strong>：預算約 ¥4,000 起，另有義大利麵套餐¥4,500／¥5,000／含主菜¥5,500</li>
                 <li>招牌是西西里名菜<strong>沙丁魚茴香義大利麵（Pasta con le sarde）</strong>為底的一道；番茄醬汁配布拉塔起司的義大利麵也很多人點</li>
                 <li>兩人以上的話：<strong>前菜拼盤＋兩種義大利麵</strong>剛好分著吃</li>
               </ul>

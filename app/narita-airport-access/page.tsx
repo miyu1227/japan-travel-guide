@@ -14,9 +14,9 @@ const KLOOK_9H =
   "https://affiliate.klook.com/redirect?aid=124502&aff_adid=1314574&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fhotels%2Fdetail%2F587377-9h-nine-hours-narita-airport%2F";
 
 export const metadata: Metadata = {
-  title: "成田機場到東京交通2026｜Skyliner、N'EX、巴士價錢與時間",
+  title: "成田機場到東京交通2027｜Skyliner・N'EX・巴士價錢比較",
   description:
-    "Skyliner、Narita Express、機場巴士、JR普通電車、包車的所要時間與適合的人一次比較。另附行李配送、深夜抵達的前泊選項與上野・新宿・池袋的最佳路線。",
+    "成田機場到東京怎麼去最便宜？巴士到東京站¥1,500、Skyliner到上野¥2,580（2027/3/13起¥2,780）、N'EX到東京站¥3,140、新宿¥3,330。附時間與住宿區域的選法。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "成田機場到東京交通攻略2026｜Skyliner、N'EX、巴士的價錢與時間",
-    description: "成田機場到東京交通方式比較。Skyliner・NEX・機場巴士・JR・包車・行李配送・前泊完整介紹。",
+    title: "成田機場到東京交通2027｜Skyliner・N'EX・巴士價錢比較",
+    description: "成田機場到東京交通比較🚄 最便宜巴士¥1,500、Skyliner ¥2,580、N'EX ¥3,140",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "成田機場到東京交通攻略2026｜Skyliner、N'EX、巴士的價錢與時間",
-    description: "成田機場到東京市區交通完整指南！Skyliner・NEX・機場巴士・包車比較🚄",
+    title: "成田機場到東京交通2027｜Skyliner・N'EX・巴士價錢比較",
+    description: "成田機場到東京交通比較🚄 最便宜巴士¥1,500、Skyliner ¥2,580、N'EX ¥3,140",
     images: [OG_IMAGE],
   },
 };
@@ -49,14 +49,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "成田機場到東京交通攻略2026｜Skyliner、N'EX、巴士的價錢與時間",
-  description: "成田機場到東京市區交通方式比較。Skyliner、Narita Express、機場巴士、JR、包車、行李配送與成田機場前泊整理。",
+  headline: "成田機場到東京交通2027｜Skyliner・N'EX・巴士價錢比較",
+  description: "成田機場到東京怎麼去最便宜？巴士到東京站¥1,500、Skyliner到上野¥2,580（2027/3/13起¥2,780）、N'EX到東京站¥3,140、新宿¥3,330。附時間與住宿區域的選法。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -84,7 +84,7 @@ const faqJsonLd = {
     "name": "成田機場到東京多少錢？最便宜和最快的是哪個？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "最快是Skyliner到日暮里・上野約40分、¥2,580；住新宿・澀谷選N'EX約60〜90分、東京站約¥3,070；最便宜是京成本線＋JR約1.5小時、¥1,200〜1,410。利木津巴士直達飯店約1.5〜2小時，票價2026年10月起改定，以官網為準。"
+      "text": "最快是Skyliner到日暮里・上野約40分、¥2,580；住新宿・澀谷選N'EX約60〜90分，東京站¥3,140、新宿¥3,330；想省錢可以搭到東京站的巴士（TYO-NRT）¥1,500，或普通電車¥1,060〜1,580。利木津巴士到東京站¥3,100、新宿¥3,600，約1.5〜2小時。Skyliner從2027年3月13日起預定變成¥2,780。"
     }
   },
   {
@@ -157,9 +157,45 @@ export default function NaritaAirportAccessPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          成田機場到東京交通攻略 2026｜<br />Skyliner、N&apos;EX、巴士的價錢與時間🚄
+          成田機場到東京交通比較｜<br />Skyliner・N&apos;EX・巴士🚄
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>住上野選Skyliner、住新宿選N&apos;EX、想省錢選到東京站的巴士</strong>👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💰 巴士→東京站</span>
+              <span className="text-right">¥1,500・約65分起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚄 Skyliner→上野</span>
+              <span className="text-right">¥2,580・約40分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚆 N&apos;EX→東京站</span>
+              <span className="text-right">¥3,140・約53分起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚆 N&apos;EX→新宿</span>
+              <span className="text-right">¥3,330・約80分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚌 利木津→東京站</span>
+              <span className="text-right">¥3,100</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚌 利木津→新宿</span>
+              <span className="text-right">¥3,600</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 普通電車→上野</span>
+              <span className="text-right">¥1,060・約75分</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月確認。Skyliner從2027年3月13日起預定漲¥200，變成¥2,780。巴士會遇到塞車，時間要留多一點。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -255,7 +291,7 @@ export default function NaritaAirportAccessPage() {
         <section className="bg-white rounded-2xl border border-stone-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">① Keisei Skyliner</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-3">
-            京成電鐵推出的<strong>機場特急列車</strong>🚄 是從成田機場到<strong>日暮里・上野</strong>的最快選項之一，約36〜40分鐘抵達日暮里，大人單程<strong>¥2,580</strong>（乘車券¥1,280＋特急券¥1,300），全車對號座。班次穩定、不太塞車，是<strong>住上野・淺草・日暮里</strong>附近的旅客的首選之一。
+            京成電鐵推出的<strong>機場特急列車</strong>🚄 是從成田機場到<strong>日暮里・上野</strong>的最快選項之一，約36〜40分鐘抵達日暮里，大人單程<strong>¥2,580</strong>（乘車券¥1,280＋特急券¥1,300），全車對號座。2027年3月13日起特急券預定漲¥200，合計¥2,780。班次穩定、不太塞車，是<strong>住上野・淺草・日暮里</strong>附近的旅客的首選之一。
           </p>
           <div className="bg-pink-50 border border-pink-100 rounded-xl px-4 py-3 mb-3">
             <p className="text-xs font-bold text-pink-700 mb-1">✨ 推薦給</p>
@@ -276,7 +312,7 @@ export default function NaritaAirportAccessPage() {
         <section className="bg-white rounded-2xl border border-stone-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">② Narita Express（N&apos;EX）</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-3">
-            JR東日本的<strong>機場特急列車</strong>🚆 從成田機場直達<strong>東京・品川・新宿・澀谷・池袋・橫濱</strong>等主要車站，所要時間約60〜90分，到東京站<strong>約¥3,070〜3,140</strong>、新宿約¥3,250。JR PASS可搭。優點是直接連接 JR 山手線沿線，<strong>住新宿・澀谷・池袋</strong>的旅客可以一車到達。
+            JR東日本的<strong>機場特急列車</strong>🚆 從成田機場直達<strong>東京・品川・新宿・澀谷・池袋・橫濱</strong>等主要車站，所要時間約60〜90分，到東京站<strong>¥3,140</strong>、新宿<strong>¥3,330</strong>。JR PASS可搭。優點是直接連接 JR 山手線沿線，<strong>住新宿・澀谷・池袋</strong>的旅客可以一車到達。
           </p>
           <div className="bg-sky-50 border border-sky-100 rounded-xl px-4 py-3 mb-3">
             <p className="text-xs font-bold text-sky-700 mb-1">✨ 推薦給</p>
@@ -297,7 +333,7 @@ export default function NaritaAirportAccessPage() {
         <section className="bg-white rounded-2xl border border-stone-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">③ 機場巴士 / Limousine Bus</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-3">
-            從成田機場直達<strong>主要飯店或車站</strong>的高速巴士🚌 包含 Airport Limousine Bus、京成バス、Tokyo Shuttle 等多家公司。最大魅力是<strong>「無需轉乘、直接到飯店附近」</strong>，行李可放在巴士底部行李艙，特別輕鬆。
+            從成田機場直達<strong>主要飯店或車站</strong>的高速巴士🚌 包含 Airport Limousine Bus、京成バス、Tokyo Shuttle 等多家公司。最大魅力是<strong>「無需轉乘、直接到飯店附近」</strong>，行李可放在巴士底部行李艙，特別輕鬆。利木津巴士到東京站¥3,100、新宿¥3,600；<strong>最便宜的是到東京站的「TYO-NRT」¥1,500</strong>（深夜・早晨班次另計），自由座、不用預約。
           </p>
           <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 mb-3">
             <p className="text-xs font-bold text-amber-700 mb-1">✨ 推薦給</p>
@@ -494,7 +530,7 @@ export default function NaritaAirportAccessPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 成田機場到東京多少錢？最便宜和最快的是哪個？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                最快是<strong>Skyliner</strong>到日暮里・上野約40分、¥2,580；住新宿・澀谷選<strong>N&apos;EX</strong>約60〜90分、東京站約¥3,070；最便宜是京成本線＋JR約1.5小時、¥1,200〜1,410。利木津巴士直達飯店約1.5〜2小時，票價2026年10月起改定，以官網為準。
+                最快是<strong>Skyliner</strong>到日暮里・上野約40分、¥2,580；住新宿・澀谷選<strong>N&apos;EX</strong>約60〜90分，東京站¥3,140、新宿¥3,330；想省錢可以搭到東京站的巴士（TYO-NRT）¥1,500，或普通電車¥1,060〜1,580。利木津巴士到東京站¥3,100、新宿¥3,600，約1.5〜2小時。Skyliner從2027年3月13日起預定變成¥2,780。
               </p>
             </div>
             <div>

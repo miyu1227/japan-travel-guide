@@ -20,9 +20,9 @@ const PAGE_URL = "https://www.japantrippicks.com/kagawa";
 const OG_IMAGE = "/kagawa/yamagoe-1.jpg";
 
 export const metadata: Metadata = {
-  title: "香川美食・觀光推薦5選｜四國讚岐烏龍麵、水族館、金刀比羅宮",
+  title: "香川美食・烏龍麵推薦｜山越・山下・金刀比羅宮✅實訪",
   description:
-    "讚岐烏龍麵名店「山越うどん」「山下うどん」、四國水族館、金刀比羅宮、溫泉旅館御宿敷島館。香川一日遊・兩日遊行程，附交通・門票・必吃。",
+    "香川讚岐烏龍麵推薦：山越うどん釜玉¥400、山下うどん¥300起，附公休日。加上四國水族館¥2,600、金刀比羅宮785階與溫泉旅館，一日・兩日遊的走法。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -35,8 +35,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "香川美食・觀光推薦5選｜四國讚岐烏龍麵、水族館、金刀比羅宮",
-    description: "香川旅遊指南！讚岐烏龍麵名店＆四國水族館＆金刀比羅宮＆人氣溫泉旅館。",
+    title: "香川美食・烏龍麵推薦｜山越・山下・金刀比羅宮✅實訪",
+    description: "香川讚岐烏龍麵🍜 山越釜玉¥400・山下¥300起，加上金刀比羅宮",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -46,8 +46,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "香川美食・觀光推薦5選｜四國讚岐烏龍麵、水族館、金刀比羅宮",
-    description: "香川旅遊指南！讚岐烏龍麵＆四國水族館＆金刀比羅宮🍜",
+    title: "香川美食・烏龍麵推薦｜山越・山下・金刀比羅宮✅實訪",
+    description: "香川讚岐烏龍麵🍜 山越釜玉¥400・山下¥300起，加上金刀比羅宮",
     images: [OG_IMAGE],
   },
 };
@@ -55,14 +55,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "香川美食・觀光推薦5選｜四國讚岐烏龍麵、水族館、金刀比羅宮【實際造訪】",
-  description: "香川縣旅遊完全指南。讚岐烏龍麵名店、四國水族館、金刀比羅宮、人氣溫泉旅館。",
+  headline: "香川美食・烏龍麵推薦｜山越・山下・金刀比羅宮✅實訪",
+  description: "香川讚岐烏龍麵推薦：山越うどん釜玉¥400、山下うどん¥300起，附公休日。加上四國水族館¥2,600、金刀比羅宮785階與溫泉旅館，一日・兩日遊的走法。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -92,7 +92,7 @@ const faqs = [
   { q: "香川美食除了烏龍麵還有什麼？", a: "骨付鳥（帶骨烤雞腿）、鯛魚飯、和三盆糖點心是香川三大代表。這篇也整理了金刀比羅宮參道與水族館周邊可以順路吃的店。" },
   { q: "烏龍麵店幾點去比較好？", a: "讚岐的名店多半中午前後最擠，而且賣完就收，建議上午就先去吃第一碗。" },
   { q: "金刀比羅宮要爬很多階梯嗎？", a: "參道階梯不少，建議穿好走的鞋並預留半天。和四國水族館排在同一天會偏趕，兩天行程會輕鬆很多。" },
-  { q: "適合帶小朋友一起去嗎？（親子）", a: "四國水族館最適合，從高松站搭電車約15分，有海豚秀，黃昏的「Sunset Time」夕陽染紅大廳特別夢幻。烏龍麵店多是自助式、一碗¥300〜¥600，小朋友也好點。金刀比羅宮的參道階梯多，帶小小孩的話建議另外排一天。" },
+  { q: "適合帶小朋友一起去嗎？（親子）", a: "四國水族館最適合，從高松站搭電車到宇多津站約21分，有海豚秀，黃昏的「Sunset Time」夕陽染紅大廳特別夢幻。烏龍麵店多是自助式、一碗¥300〜¥600，小朋友也好點。金刀比羅宮的參道階梯多，帶小小孩的話建議另外排一天。" },
 ];
 
 
@@ -129,9 +129,45 @@ export default function KagawaPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          香川美食・觀光推薦5選｜四國<br />讚岐烏龍麵・水族館・金刀比羅宮🍜
+          香川美食・烏龍麵推薦｜<br />山越・山下・金刀比羅宮🍜
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>香川必吃是讚岐烏龍麵</strong>，一碗¥300〜¥600。<strong>店多半下午就關</strong>，早上先去吃👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥚 山越うどん</span>
+              <span className="text-right">釜玉¥400・9:00〜13:30</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　公休</span>
+              <span className="text-right">週三、週日</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍜 山下うどん</span>
+              <span className="text-right">¥300起・9:30〜16:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　公休</span>
+              <span className="text-right">週二</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🐬 四國水族館</span>
+              <span className="text-right">¥2,600・9:00〜18:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">⛩️ 金刀比羅宮</span>
+              <span className="text-right">6:00〜18:00・免費</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 高松→琴平</span>
+              <span className="text-right">JR約50〜70分・¥980</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月確認。烏龍麵店賣完就關，也會臨時公休。金刀比羅宮到1/10為止開放時間會延長。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -177,17 +213,17 @@ export default function KagawaPage() {
             <div className="bg-green-50 border border-green-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-green-700 mb-1">✨ 推薦給旅客的理由</p>
               <p className="text-sm text-stone-600 leading-relaxed">
-                一份釜玉只要<strong>¥350左右</strong>，CP值爆表💰 熱烏龍麵搭配生蛋的綿密口感是台灣・香港少見的體驗。位於山間的店面有獨特氛圍，吃完還可以在店外的庭園散步。常常排隊但翻桌快，建議早上去最不擠。
+                一份釜玉只要<strong>¥400</strong>，CP值爆表💰 熱烏龍麵搭配生蛋的綿密口感是台灣・香港少見的體驗。位於山間的店面有獨特氛圍，吃完還可以在店外的庭園散步。常常排隊但翻桌快，建議早上去最不擠。
               </p>
             </div>
-            <div className="flex flex-wrap gap-2 mb-4">{["🥚 釜玉發祥店", "🍜 讚岐烏龍麵", "💰 ¥350〜", "🌿 庭園氛圍"].map((t) => (<span key={t} className="text-xs bg-green-50 text-green-700 border border-green-200 px-3 py-1 rounded-full">{t}</span>))}</div>
+            <div className="flex flex-wrap gap-2 mb-4">{["🥚 釜玉發祥店", "🍜 讚岐烏龍麵", "💰 ¥350起", "🌿 庭園氛圍"].map((t) => (<span key={t} className="text-xs bg-green-50 text-green-700 border border-green-200 px-3 py-1 rounded-full">{t}</span>))}</div>
             <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
-              <p className="text-xs text-stone-600 ib ib-pin">香川縣綾歌郡綾川町羽床下623</p>
-              <MapButton name="山越うどん" address="香川縣綾歌郡綾川町羽床下623" />
+              <p className="text-xs text-stone-600 ib ib-pin">香川縣綾歌郡綾川町羽床上602-2</p>
+              <MapButton name="山越うどん" address="香川縣綾歌郡綾川町羽床上602-2" />
               <p className="text-xs text-stone-600 ib ib-train">JR「滝宮」駅 開車約10分（建議自駕）</p>
-              <p className="text-xs text-stone-600 ib ib-clock">9:00〜13:30（週日公休）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">釜玉 ¥350／釜揚 ¥250</p>
+              <p className="text-xs text-stone-600 ib ib-clock">9:00〜13:30（週三・週日公休，另有臨時休息）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">釜玉（1球）¥400／釜揚（1球）¥350</p>
             </div>
             <a href="https://yamagoeudon.com/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2">🔗 官方網站</a>
           </div>
@@ -209,7 +245,7 @@ export default function KagawaPage() {
             <div className="bg-blue-50 border border-blue-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-blue-600 mb-1">✨ 推薦給旅客的理由</p>
               <p className="text-sm text-stone-600 leading-relaxed">
-                <strong>海豚秀絕景</strong>以瀨戶大橋＆瀨戶內海為背景，是日本最美的海豚表演舞台之一✨ 黃昏時段的「Sunset Time」夕陽染紅大廳特別夢幻🌅 適合<strong>親子旅遊・情侶約會・攝影愛好者</strong>。從高松站搭電車約15分，交通方便。
+                <strong>海豚秀絕景</strong>以瀨戶大橋＆瀨戶內海為背景，是日本最美的海豚表演舞台之一✨ 黃昏時段的「Sunset Time」夕陽染紅大廳特別夢幻🌅 適合<strong>親子旅遊・情侶約會・攝影愛好者</strong>。從高松站搭電車到宇多津站約21分（¥630），交通方便。
               </p>
             </div>
             <div className="flex flex-wrap gap-2 mb-4">{["🐬 海豚秀絕景", "🌅 Sunset Time", "👶 親子推薦", "🌊 四國水景"].map((t) => (<span key={t} className="text-xs bg-blue-50 text-blue-700 border border-blue-200 px-3 py-1 rounded-full">{t}</span>))}</div>
@@ -218,8 +254,8 @@ export default function KagawaPage() {
               <p className="text-xs text-stone-600 ib ib-pin">香川縣綾歌郡宇多津町浜一番丁4番地</p>
               <MapButton name="四國水族館" address="香川縣綾歌郡宇多津町浜一番丁4番地" />
               <p className="text-xs text-stone-600 ib ib-train">JR予讚線「宇多津」駅 徒歩約12分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">9:00〜18:00（季節變動）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">大人 ¥2,400／中・高校生 ¥1,700／小學生 ¥1,000</p>
+              <p className="text-xs text-stone-600 ib ib-clock">9:00〜18:00（最後入館17:30・季節變動）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">大人（高中生以上）¥2,600／中小學生 ¥1,400／幼兒（3歲以上）¥700</p>
             </div>
             <a href="https://shikoku-aquarium.jp/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2">🔗 官方網站</a>
 
@@ -280,8 +316,8 @@ export default function KagawaPage() {
               <p className="text-xs text-stone-600 ib ib-pin">香川縣善通寺市與北町284-1</p>
               <MapButton name="山下うどん" address="香川縣善通寺市與北町284-1" />
               <p className="text-xs text-stone-600 ib ib-train">JR「善通寺」駅 開車約10分（建議自駕）</p>
-              <p className="text-xs text-stone-600 ib ib-clock">9:30〜15:00（週四公休）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">ぶっかけ ¥300〜／釜揚 ¥250〜</p>
+              <p className="text-xs text-stone-600 ib ib-clock">9:30〜16:00（週二公休，賣完就關）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">ぶっかけ（小）¥300／釜揚（小）¥300</p>
             </div>
             <a href="https://www.instagram.com/yamashitaudon/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2">🔗 Instagram</a>
           </div>
@@ -374,8 +410,8 @@ export default function KagawaPage() {
               <p className="text-xs text-stone-600 ib ib-pin">香川縣仲多度郡琴平町892-1</p>
               <MapButton name="金刀比羅宮" address="香川縣仲多度郡琴平町892-1" />
               <p className="text-xs text-stone-600 ib ib-train">JR土讚線「琴平」駅 徒歩約20分（到參道入口）</p>
-              <p className="text-xs text-stone-600 ib ib-clock">6:00〜18:00（御守授與所）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">免費參拜／書院・寶物館 ¥800</p>
+              <p className="text-xs text-stone-600 ib ib-clock">6:00〜18:00（大門）／本宮 7:00〜17:00／御守授與所 8:30〜17:00</p>
+              <p className="text-xs text-stone-600 ib ib-yen">免費參拜／寶物館等另外收費（開館日請看官網）</p>
             </div>
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
               <span className="text-sm shrink-0">💡</span>

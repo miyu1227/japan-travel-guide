@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/shimokitazawa-cafe";
 const OG_IMAGE = "/shimokitazawa-cafe/vegan-1.jpg";
 
 export const metadata: Metadata = {
-  title: "下北澤美食・咖啡廳推薦4選｜甜點、派、純素烘焙與BONUS TRACK【實際造訪】",
+  title: "下北澤咖啡廳推薦4選｜起司蛋糕・肉派・純素麵包✅實訪",
   description:
-    "純素烘焙・手工起司蛋糕・自家焙煎咖啡＆派，加上新文化複合設施BONUS TRACK。下北澤人氣咖啡廳完整介紹，附交通・推薦菜單・價格。",
+    "下北澤咖啡廳4選：早上8點開的Pati coffee&plants、手工起司蛋糕La Piña、純素麵包TOKYO VEGAN BAKES、聚集15間小店的BONUS TRACK。附價格、公休日與交通。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "下北澤美食・咖啡廳推薦4選｜甜點、派、純素烘焙與BONUS TRACK",
-    description: "下北澤咖啡廳推薦4選！純素烘焙・起司蛋糕・自家焙煎咖啡，東京人氣美食完整指南。",
+    title: "下北澤咖啡廳推薦4選｜起司蛋糕・肉派・純素麵包✅實訪",
+    description: "下北澤咖啡廳4選☕ 早上8點開的咖啡店・起司蛋糕・純素麵包",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "下北澤美食・咖啡廳推薦4選｜甜點、派、純素烘焙與BONUS TRACK",
-    description: "下北澤必去3間人氣咖啡廳推薦！純素烘焙・起司蛋糕・自家焙煎咖啡。",
+    title: "下北澤咖啡廳推薦4選｜起司蛋糕・肉派・純素麵包✅實訪",
+    description: "下北澤咖啡廳4選☕ 早上8點開的咖啡店・起司蛋糕・純素麵包",
     images: [OG_IMAGE],
   },
 };
@@ -49,14 +49,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "下北澤美食・咖啡廳推薦4選｜甜點、派、純素烘焙與BONUS TRACK【實際造訪】",
-  description: "下北澤咖啡廳推薦4選！東京必去的人氣咖啡廳美食＆甜點完整介紹。",
+  headline: "下北澤咖啡廳推薦4選｜起司蛋糕・肉派・純素麵包✅實訪",
+  description: "下北澤咖啡廳4選：早上8點開的Pati coffee&plants、手工起司蛋糕La Piña、純素麵包TOKYO VEGAN BAKES、聚集15間小店的BONUS TRACK。附價格、公休日與交通。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -88,7 +88,7 @@ const relatedLinks = [
 const faqItems = [
   { q: "下北澤美食推薦哪些？", a: "這篇4個地方都實際去過：純素烘焙TOKYO VEGAN BAKES（¥330〜880）、只有6席的起司蛋糕店La Piña（¥500起）、早上8點開門的派專門店Pati coffee&plants（派¥480〜630）、以及聚集十幾間小店的BONUS TRACK。從下北澤站走路5〜12分都到得了。" },
   { q: "下北澤怎麼去？", a: "小田急線或京王井之頭線「下北澤」站，從新宿約8分、澀谷約4分。BONUS TRACK離小田急「世田谷代田」站更近，走1分。" },
-  { q: "有公休日嗎？", a: "TOKYO VEGAN BAKES 週一・週二公休，Pati coffee&plants 週二公休。週初造訪的話一定要先確認。" },
+  { q: "有公休日嗎？", a: "Pati coffee&plants 週二公休，La Piña 不定休。TOKYO VEGAN BAKES 的時間和公休日有調整過，出發前請先看官方IG。" },
   { q: "座位很少嗎？", a: "La Piña 只有6個座位，假日可能需要等候，建議平日前往。" },
   { q: "早上就有開的店嗎？", a: "Pati coffee&plants 8:00開門，適合當第一站。BONUS TRACK 的店舖多數是11:00〜20:00。" },
   { q: "預算大概多少？", a: "TOKYO VEGAN BAKES ¥330〜¥880、起司蛋糕¥500起、派¥480〜¥630、飲品¥550〜¥700。" },
@@ -128,9 +128,41 @@ export default function ShimokitazawaCafePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          下北澤美食・咖啡廳推薦4選｜<br />甜點、派、純素烘焙與BONUS TRACK☕
+          下北澤咖啡廳推薦4選｜<br />起司蛋糕・肉派・純素麵包☕
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">想在<strong>下北澤喝咖啡、吃甜點</strong>，這4個地方都走得到。<strong>早上去就先到Pati</strong>👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🌿 Pati</span>
+              <span className="text-right">8:00〜18:00・週二休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　派</span>
+              <span className="text-right">¥480〜¥630</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🧀 La Piña</span>
+              <span className="text-right">起司蛋糕¥500起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥐 VEGAN BAKES</span>
+              <span className="text-right">麵包¥330起・只能外帶</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🏛️ BONUS TRACK</span>
+              <span className="text-right">15間小店</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 交通</span>
+              <span className="text-right">澀谷約4分・新宿約8分</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月確認。小店常常調整時間和公休日，出發前請看各店官方IG。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -231,7 +263,7 @@ export default function ShimokitazawaCafePage() {
               <p className="text-xs text-stone-600 ib ib-pin">東京都世田谷區北澤3-19-20 reload 2F</p>
               <MapButton name="TOKYO VEGAN BAKES" address="東京都世田谷區北澤3-19-20 reload 2F" />
               <p className="text-xs text-stone-600 ib ib-train">小田急線・京王井之頭線「下北澤」駅 徒歩約5分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">10:00〜18:00（週一・週二公休）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">出發前看官方IG（週末・假日通常到18:00）</p>
               <p className="text-xs text-stone-600 ib ib-yen">¥330〜¥880</p>
             </div>
 
@@ -456,8 +488,8 @@ export default function ShimokitazawaCafePage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">下北澤咖啡散步小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 兩間店距離很近，可以安排同一天順遊</li>
-            <li>✅ TOKYO VEGAN BAKES 週一週二公休，出發前先確認</li>
+            <li>✅ 4個地方離下北澤站都是徒步5〜12分，可以安排同一天順遊</li>
+            <li>✅ Pati 週二公休，TOKYO VEGAN BAKES 出發前先看官方IG確認時間</li>
             <li>✅ 下北澤也有很多古著店，邊逛邊吃剛剛好👟</li>
             <li>✅ 下北線路街「reload」裡還有很多其他特色店，值得多花時間逛逛</li>
             <li>✅ 附近還有「下北沢ケージ」等新開發區域，散步範圍很廣</li>

@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/tokyo-tower";
 const OG_IMAGE = "/tokyo-tower/tower-1.jpg";
 
 export const metadata: Metadata = {
-  title: "東京鐵塔攻略｜門票¥1,500起、營業時間、夜景與附近景點【實際造訪】",
+  title: "東京鐵塔門票・夜景2026-27｜東京站・上野・六本木怎麼去",
   description:
-    "東京必去地標「東京鐵塔」完整介紹！333公尺高的東京象徵，主展望台＆頂層展望台夜景超震撼。附門票價格・交通方式・營業時間・拍照景點。台灣・香港旅客東京自由行必看！",
+    "東京鐵塔門票：150m主展望台¥1,500、250m頂層¥3,300起，9:00〜23:00。從東京站約13分、上野約24分、六本木1站、原宿約21分，附各站路線、票價與看夜景的時間。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "東京鐵塔攻略｜門票¥1,500起、營業時間、夜景與附近景點",
-    description: "東京必去！333公尺東京象徵。主展望台＆頂層展望台夜景。附門票・交通・營業時間。",
+    title: "東京鐵塔門票・夜景2026-27｜東京站・上野・六本木怎麼去",
+    description: "東京鐵塔門票¥1,500🗼 開到23:00，附東京站・上野・原宿・六本木的走法",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "東京鐵塔攻略｜門票¥1,500起、營業時間、夜景與附近景點",
-    description: "東京必去！333公尺地標，主展望台＆頂層展望台夜景🗼",
+    title: "東京鐵塔門票・夜景2026-27｜東京站・上野・六本木怎麼去",
+    description: "東京鐵塔門票¥1,500🗼 開到23:00，附東京站・上野・原宿・六本木的走法",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "東京鐵塔攻略｜門票¥1,500起、營業時間、夜景與附近景點【實際造訪】",
-  description: "東京必去地標「東京鐵塔」。333公尺東京象徵，夜景超震撼。",
+  headline: "東京鐵塔門票・夜景2026-27｜東京站・上野・六本木怎麼去",
+  description: "東京鐵塔門票：150m主展望台¥1,500、250m頂層¥3,300起，9:00〜23:00。從東京站約13分、上野約24分、六本木1站、原宿約21分，附各站路線、票價與看夜景的時間。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -167,9 +167,45 @@ export default function TokyoTowerPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          東京鐵塔攻略｜門票、營業時間、<br />夜景與附近景點🗼
+          東京鐵塔門票・夜景｜<br />東京站・上野怎麼去🗼
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>東京鐵塔門票¥1,500</strong>，開到<strong>晚上23:00</strong>，吃完晚餐再去看夜景也來得及👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎫 150m展望台</span>
+              <span className="text-right">¥1,500</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎫 150m＋250m</span>
+              <span className="text-right">網路¥3,300／現場¥3,500</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕘 營業</span>
+              <span className="text-right">9:00〜23:00（最後入場22:30）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚇 東京站</span>
+              <span className="text-right">約13分・¥180</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚇 上野</span>
+              <span className="text-right">約24分・¥210</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚇 六本木</span>
+              <span className="text-right">搭1站・約2分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚇 原宿</span>
+              <span className="text-right">約21分・¥180</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月官網資訊。時間是搭車到車站，再走5〜7分到鐵塔。年末年始的時間，出發前請看官網。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -179,6 +215,39 @@ export default function TokyoTowerPage() {
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
             白天可以登上展望台欣賞<strong>東京360度全景</strong>，夜晚則被絢麗的<strong>燈光點亮</strong>，是東京最浪漫的夜景景點之一✨ 不論是情侶約會、家庭旅遊還是IG打卡，都是來東京絕對不能錯過的景點。
+          </p>
+        </section>
+
+        {/* 各站怎麼去 */}
+        <section className="bg-white rounded-2xl border border-stone-100 shadow-sm p-5 mb-8">
+          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-walk">東京鐵塔怎麼去？東京站・上野・原宿・六本木</h2>
+          <p className="text-sm text-stone-600 leading-relaxed mb-3">
+            最近的車站是大江戶線<strong>「赤羽橋」（走5分）</strong>和日比谷線<strong>「神谷町」（走7分）</strong>。從各區出發這樣搭最簡單👇
+          </p>
+          <div className="overflow-x-auto -mx-5 px-5">
+            <table className="w-full text-xs text-stone-600 border-collapse">
+              <thead>
+                <tr className="bg-amber-50">
+                  <th className="border border-stone-200 px-2 py-2 text-left font-bold text-stone-700 whitespace-nowrap">出發地</th>
+                  <th className="border border-stone-200 px-2 py-2 text-left font-bold text-stone-700 whitespace-nowrap">路線</th>
+                  <th className="border border-stone-200 px-2 py-2 text-left font-bold text-stone-700 whitespace-nowrap">時間</th>
+                  <th className="border border-stone-200 px-2 py-2 text-left font-bold text-stone-700 whitespace-nowrap">票價</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td className="border border-stone-200 px-2 py-2 font-semibold whitespace-nowrap">東京站</td><td className="border border-stone-200 px-2 py-2">丸之內線→霞關換日比谷線→神谷町</td><td className="border border-stone-200 px-2 py-2 whitespace-nowrap">約13分</td><td className="border border-stone-200 px-2 py-2">¥180</td></tr>
+                <tr className="bg-stone-50/50"><td className="border border-stone-200 px-2 py-2 font-semibold whitespace-nowrap">上野</td><td className="border border-stone-200 px-2 py-2">日比谷線直達神谷町</td><td className="border border-stone-200 px-2 py-2 whitespace-nowrap">約24分</td><td className="border border-stone-200 px-2 py-2">¥210</td></tr>
+                <tr><td className="border border-stone-200 px-2 py-2 font-semibold whitespace-nowrap">銀座</td><td className="border border-stone-200 px-2 py-2">日比谷線直達神谷町</td><td className="border border-stone-200 px-2 py-2 whitespace-nowrap">約6分</td><td className="border border-stone-200 px-2 py-2">¥180</td></tr>
+                <tr className="bg-stone-50/50"><td className="border border-stone-200 px-2 py-2 font-semibold whitespace-nowrap">六本木</td><td className="border border-stone-200 px-2 py-2">日比谷線1站到神谷町，或大江戶線到赤羽橋</td><td className="border border-stone-200 px-2 py-2 whitespace-nowrap">約2〜3分</td><td className="border border-stone-200 px-2 py-2">¥180</td></tr>
+                <tr><td className="border border-stone-200 px-2 py-2 font-semibold whitespace-nowrap">原宿</td><td className="border border-stone-200 px-2 py-2">明治神宮前站搭千代田線→霞關換日比谷線→神谷町</td><td className="border border-stone-200 px-2 py-2 whitespace-nowrap">約21分</td><td className="border border-stone-200 px-2 py-2">¥180</td></tr>
+                <tr className="bg-stone-50/50"><td className="border border-stone-200 px-2 py-2 font-semibold whitespace-nowrap">新宿</td><td className="border border-stone-200 px-2 py-2">大江戶線直達赤羽橋</td><td className="border border-stone-200 px-2 py-2 whitespace-nowrap">約13分</td><td className="border border-stone-200 px-2 py-2">¥220</td></tr>
+                <tr><td className="border border-stone-200 px-2 py-2 font-semibold whitespace-nowrap">澀谷</td><td className="border border-stone-200 px-2 py-2">JR到惠比壽→日比谷線→神谷町</td><td className="border border-stone-200 px-2 py-2 whitespace-nowrap">約19分</td><td className="border border-stone-200 px-2 py-2">¥340</td></tr>
+                <tr className="bg-stone-50/50"><td className="border border-stone-200 px-2 py-2 font-semibold whitespace-nowrap">淺草</td><td className="border border-stone-200 px-2 py-2">都營淺草線→大門站換大江戶線→赤羽橋</td><td className="border border-stone-200 px-2 py-2 whitespace-nowrap">約25分</td><td className="border border-stone-200 px-2 py-2">¥220</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">
+            ※ 時間是搭車到車站（含換車），不含走到鐵塔的5〜7分。東京站丸之內南口也有東急巴士「東98」，約20分、下車走2分就到。
           </p>
         </section>
 
@@ -252,7 +321,7 @@ export default function TokyoTowerPage() {
               <p className="text-xs text-stone-600 ib ib-train">大江戶線「赤羽橋」駅 徒歩約5分／日比谷線「神谷町」駅 徒歩約7分</p>
               <p className="text-xs text-stone-600 ib ib-clock">9:00〜23:00（Main Deck・最終入場22:30）</p>
               <p className="text-xs text-stone-600 ib ib-yen">Main Deck ¥1,500／Top Deck Tour ¥3,300〜</p>
-              <p className="text-xs text-stone-600">🅿️ 停車場150台（¥600/時〜）</p>
+              <p className="text-xs text-stone-600">🅿️ 停車場（最初1小時¥800）</p>
             </div>
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">

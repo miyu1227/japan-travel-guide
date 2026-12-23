@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/museum";
 const OG_IMAGE = "/museum/nact-1.jpg";
 
 export const metadata: Metadata = {
-  title: "東京美術館推薦｜國立新美術館・根津美術館2選【實際造訪】",
+  title: "東京美術館推薦2選｜根津美術館預約・國立新美術館✅實訪",
   description:
-    "東京旅遊必去的人氣美術館推薦：六本木「國立新美術館」與表參道「根津美術館」。建築美學・日本庭園・拍照景點完整介紹，附交通方式・門票・最佳造訪時間。台灣・香港旅客必看！",
+    "根津美術館要先預約嗎？官網可預約，企劃展¥1,400、當天買多¥200。國立新美術館免費入館，看特展才要買票。附年末年始休館日、表參道・六本木的交通與日本庭園。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "東京美術館推薦｜國立新美術館・根津美術館2選",
-    description: "六本木國立新美術館・表參道根津美術館。建築・庭園・拍照景點完整指南。附交通・門票・推薦時段。",
+    title: "東京美術館推薦2選｜根津美術館預約・國立新美術館✅實訪",
+    description: "根津美術館¥1,400・國立新美術館免費入館🎨 附年末年始休館日",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "東京美術館推薦｜國立新美術館・根津美術館",
-    description: "東京最值得去的2間美術館。建築美學・日本庭園・IG拍照聖地！",
+    title: "東京美術館推薦2選｜根津美術館預約・國立新美術館✅實訪",
+    description: "根津美術館¥1,400・國立新美術館免費入館🎨 附年末年始休館日",
     images: [OG_IMAGE],
   },
 };
@@ -49,14 +49,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "東京美術館推薦｜國立新美術館・根津美術館2選【實際造訪】",
-  description: "東京旅遊必去美術館：六本木國立新美術館、表參道根津美術館。建築・庭園・拍照景點。",
+  headline: "東京美術館推薦2選｜根津美術館預約・國立新美術館✅實訪",
+  description: "根津美術館要先預約嗎？官網可預約，企劃展¥1,400、當天買多¥200。國立新美術館免費入館，看特展才要買票。附年末年始休館日、表參道・六本木的交通與日本庭園。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -79,7 +79,7 @@ const relatedLinks = [
 ];
 
 const faqs = [
-  { q: "國立新美術館和根津美術館門票多少錢？", a: "國立新美術館入館免費，只有看特展才要買票，票價依展覽不同（多在¥1,500〜¥2,300）。根津美術館企劃展一般¥1,300、特別展¥1,500，中學生以下免費，需要事先網路預約。" },
+  { q: "國立新美術館和根津美術館門票多少錢？", a: "國立新美術館入館免費，只有看特展才要買票，票價依展覽不同（多在¥1,500〜¥2,300）。根津美術館企劃展一般¥1,400、特別展¥1,600，高中生以下免費。這是網路預約的價格，當天有空位也可以現場買，但要多付¥200。" },
   { q: "東京美術館推薦第一次去哪一間？", a: "只想拍建築、時間有限選六本木的國立新美術館，免費又離地鐵近；想看日本庭園與東洋古美術選表參道的根津美術館。兩間搭地鐵約15分，可以排同一天。" },
   { q: "沒有看展也值得去嗎？", a: "值得。國立新美術館的玻璃曲面建築本身就是拍照重點，根津美術館則有很漂亮的日本庭園，光是散步就很好逛。" },
   { q: "兩間可以排同一天嗎？", a: "可以。六本木與表參道之間搭地鐵很近，排成「上午美術館、下午咖啡廳（咖啡店）」剛剛好。" },
@@ -123,9 +123,41 @@ export default function MuseumPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          東京美術館推薦｜國立新美術館＆<br />根津美術館2選🎨
+          東京美術館推薦2選｜<br />根津美術館・國立新美術館🎨
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>根津美術館建議先在官網預約</strong>，當天買票貴¥200。<strong>國立新美術館免費入館</strong>👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🌿 根津美術館</span>
+              <span className="text-right">企劃展¥1,400／特別展¥1,600</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　時間</span>
+              <span className="text-right">10:00〜17:00・週一休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　年末年始</span>
+              <span className="text-right">12/26〜1/4休館</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🏛️ 國立新美術館</span>
+              <span className="text-right">免費入館（特展另購票）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　時間</span>
+              <span className="text-right">10:00〜18:00・週二休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　年末年始</span>
+              <span className="text-right">12/28〜1/5休館</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月官網資訊。根津美術館1/18〜1/29換展休館。兩館入場都到閉館前30分。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -212,7 +244,7 @@ export default function MuseumPage() {
               <p className="text-xs text-stone-600 ib ib-pin">東京都港區六本木7-22-2</p>
               <MapButton name="國立新美術館" address="東京都港區六本木7-22-2" />
               <p className="text-xs text-stone-600 ib ib-train">東京メトロ千代田線「乃木坂」駅 徒歩約0分／日比谷線・大江戸線「六本木」駅 徒歩約5分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">10:00〜18:00（展期中週五到20:00・週二休館）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">10:00〜18:00（週二休館・特展的夜間開放看官網／2026-27年末年始 12/28〜1/5休館）</p>
               <p className="text-xs text-stone-600 ib ib-yen">入館免費（特展需另購票）</p>
             </div>
 
@@ -279,13 +311,13 @@ export default function MuseumPage() {
               <p className="text-xs text-stone-600 ib ib-pin">東京都港區南青山6-5-1</p>
               <MapButton name="根津美術館" address="東京都港區南青山6-5-1" />
               <p className="text-xs text-stone-600 ib ib-train">東京メトロ「表參道」駅A5出口 徒歩約8分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">10:00〜17:00（週一休館）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">企劃展 一般¥1,300／特別展 ¥1,500（中學生以下免費・需事先網路預約）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">10:00〜17:00（最後入館16:30・週一休館／12/26〜1/4、1/18〜1/29休館）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">企劃展 一般¥1,400／特別展 ¥1,600（高中生以下免費・現場買多¥200）</p>
             </div>
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
               <span className="text-sm shrink-0">💡</span>
-              <p className="text-xs text-stone-600">需事先在官網預約入場時段，建議出發前先確認</p>
+              <p className="text-xs text-stone-600">建議先在官網預約入場時段，當天有空位才有現場票</p>
             </div>
 
             <a
@@ -303,7 +335,7 @@ export default function MuseumPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">逛美術館小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 根津美術館需事先預約，國立新美術館特展也建議先買票</li>
+            <li>✅ 根津美術館建議先預約，國立新美術館特展也建議先買票</li>
             <li>✅ 平日上午人少，能安靜地欣賞作品與拍照📸</li>
             <li>✅ 兩間距離不遠，可以安排同一天順遊（六本木→表參道）</li>
             <li>✅ 雨天的備案行程也非常推薦，整天都在室內也不無聊</li>

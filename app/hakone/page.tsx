@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/hakone";
 const OG_IMAGE = "/hakone/shrine-1.jpg";
 
 export const metadata: Metadata = {
-  title: "箱根一日遊推薦｜從東京出發的浪漫特快完整攻略",
+  title: "東京到箱根一日遊｜浪漫特快票價・周遊券・景點5選✅實訪",
   description:
-    "從新宿搭浪漫特快約1.5小時。實際走過的一日行程：玻璃美術館、箱根神社湖上鳥居、足湯、自然薯蕎麥麵共5個景點。附浪漫特快訂位與周遊券該不該買的判斷。",
+    "從新宿搭小田急浪漫特快到箱根湯本約80〜90分、單程¥2,470，箱根周遊券2日¥7,100。實際走過的一日遊：玻璃之森美術館、自然薯蕎麥麵、足湯、箱根神社。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "箱根一日遊推薦｜從東京出發的浪漫特快完整攻略",
-    description: "從東京搭浪漫特快1.5小時到箱根！玻璃美術館・神社・足湯・蕎麥麵5個必去景點完整攻略。",
+    title: "東京到箱根一日遊｜浪漫特快票價・周遊券・景點5選✅實訪",
+    description: "新宿到箱根約80〜90分・浪漫特快¥2,470🚃 一日遊景點5選",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "箱根一日遊推薦｜從東京搭浪漫特快出發",
-    description: "浪漫特快1.5小時到箱根！神社・美術館・足湯・蕎麥麵完整攻略。",
+    title: "東京到箱根一日遊｜浪漫特快票價・周遊券・景點5選✅實訪",
+    description: "新宿到箱根約80〜90分・浪漫特快¥2,470🚃 一日遊景點5選",
     images: [OG_IMAGE],
   },
 };
@@ -49,14 +49,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "箱根一日遊推薦｜從東京出發的浪漫特快完整攻略",
-  description: "從東京搭浪漫特快1.5小時到箱根。玻璃美術館・箱根神社・足湯・蕎麥麵5個必去景點。",
+  headline: "東京到箱根一日遊｜浪漫特快票價・周遊券・景點5選✅實訪",
+  description: "從新宿搭小田急浪漫特快到箱根湯本約80〜90分、單程¥2,470，箱根周遊券2日¥7,100。實際走過的一日遊：玻璃之森美術館、自然薯蕎麥麵、足湯、箱根神社。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-08-12T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -82,7 +82,7 @@ const spots = [
     basicInfo: {
       address: "神奈川県足柄下郡箱根町仙石原940-48",
       access: "箱根登山バス「ガラスの森」バス停 すぐ",
-      price: "大人¥1,800",
+      price: "大人¥1,800／10:00〜17:30（最後入場17:00）",
     },
     tags: ["📸 拍照首選", "💑 情侶・女生推薦", "🌿 歐式庭園"],
     url: "https://www.hakone-garasunomori.jp/",
@@ -99,7 +99,7 @@ const spots = [
     basicInfo: {
       address: "箱根湯本周辺",
       access: "箱根湯本駅 徒歩圏内",
-      price: "¥500〜¥900",
+      price: "¥500〜¥900／10:00〜20:00",
     },
     tags: ["🍦 必吃甜點", "📸 拍照打卡", "💴 價格親民"],
     url: "https://hakonestella.com/",
@@ -116,7 +116,7 @@ const spots = [
     basicInfo: {
       address: "神奈川県足柄下郡箱根町湯本635",
       access: "箱根湯本駅 徒歩約5分",
-      price: "¥1,200〜¥2,000",
+      price: "¥1,200〜¥2,000／本店 10:00〜19:00（週三公休）",
     },
     tags: ["🥢 午餐推薦", "🌿 清爽好吃", "🏮 老舖名店"],
     url: "https://hatsuhana.co.jp/",
@@ -201,9 +201,41 @@ export default function HakonePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          箱根一日遊推薦｜從東京搭<br />浪漫特快出發的完整攻略🚃
+          東京到箱根一日遊｜<br />浪漫特快票價・景點5選🚃
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-08-12</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">從<strong>新宿搭浪漫特快不用換車</strong>，約80〜90分就到箱根湯本，當天來回沒問題👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 浪漫特快</span>
+              <span className="text-right">單程¥2,470・約80〜90分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚉 一般電車</span>
+              <span className="text-right">¥1,270・約2小時（要換車）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎫 箱根周遊券</span>
+              <span className="text-right">新宿出發2日¥7,100</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🖼️ 玻璃之森</span>
+              <span className="text-right">¥1,800・10:00〜17:30</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍜 はつ花 本店</span>
+              <span className="text-right">10:00〜19:00・週三休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">⛩️ 箱根神社</span>
+              <span className="text-right">免費參拜</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月確認。浪漫特快的特急券（¥1,200）不包含在周遊券裡，要另外買。</p>
+        </section>
 
         {/* Why Hakone */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-6">
@@ -220,11 +252,11 @@ export default function HakonePage() {
         <section className="bg-white rounded-2xl border border-stone-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">🚃 怎麼從東京去箱根（浪漫特快）</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-3">
-            從<strong>新宿站</strong>搭乘小田急「<strong>浪漫特快（ロマンスカー）</strong>」直達箱根湯本，約1.5小時，座位舒適，是旅行的美好開始🌄
+            從<strong>新宿站</strong>搭乘小田急「<strong>浪漫特快（ロマンスカー）</strong>」直達箱根湯本，約80〜90分，座位舒適，是旅行的美好開始🌄
           </p>
           <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
-            <p className="text-xs text-stone-600 ib ib-train">新宿 → 箱根湯本：約1小時30分</p>
-            <p className="text-xs text-stone-600 ib ib-yen">費用：約¥2,000〜¥2,500（含特急券）</p>
+            <p className="text-xs text-stone-600 ib ib-train">新宿 → 箱根湯本：約80〜90分（最快的班次約75分）</p>
+            <p className="text-xs text-stone-600 ib ib-yen">費用：單程¥2,470（車票¥1,270＋特急券¥1,200）</p>
             <p className="text-xs text-stone-600">💺 指定席制，座位舒適</p>
           </div>
           <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 flex items-center gap-2">
@@ -372,7 +404,7 @@ export default function HakonePage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 需要買箱根周遊券（箱根フリーパス）嗎？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                要看你會不會用到山上的交通。周遊券涵蓋<strong>登山電車、纜車、空中纜車、海賊觀光船與部分巴士</strong>，如果打算跑大涌谷、蘆之湖那一圈，通常會比一段一段買划算；但如果像這篇一樣以<strong>箱根湯本周邊＋幾個定點</strong>為主，其實不一定用得到。要注意<strong>浪漫特快的特急券是另外計費</strong>的。
+                要看你會不會用到山上的交通。周遊券涵蓋<strong>登山電車、纜車、空中纜車、海賊觀光船與部分巴士</strong>，如果打算跑大涌谷、蘆之湖那一圈，通常會比一段一段買划算；但如果像這篇一樣以<strong>箱根湯本周邊＋幾個定點</strong>為主，其實不一定用得到。新宿出發的價格是<strong>2日¥7,100、3日¥7,500</strong>。要注意<strong>浪漫特快的特急券（單程¥1,200）是另外計費</strong>的。
               </p>
             </div>
             <div>

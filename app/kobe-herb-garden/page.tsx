@@ -16,9 +16,9 @@ const PAGE_URL = "https://www.japantrippicks.com/kobe-herb-garden";
 const OG_IMAGE = "/kobe-herb-garden/cover.jpg";
 
 export const metadata: Metadata = {
-  title: "神戶布引香草園推薦｜纜車空中散步・花海與夜景【實際造訪】",
+  title: "神戶布引香草園｜纜車票價・營業時間・冬天休園日✅實訪",
   description:
-    "搭纜車登上標高400m山頂，四季花海・薰衣草・古堡風建築・神戶港夜景一次擁有。從新神戶站直達，附交通・纜車料金・營業時間。",
+    "神戶布引香草園纜車來回¥2,500（含入園），12/28前聖誕期間¥3,300。新神戶站走5分、搭10分到山頂。2027年1/22〜2/19點檢休園，附四季花海與夜景時間。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -31,8 +31,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "神戶布引香草園推薦｜纜車空中散步・花海與夜景",
-    description: "搭纜車登上400m山頂！四季花海・薰衣草・古堡建築・神戶港夜景。從新神戶駅直達，附交通・纜車料金。",
+    title: "神戶布引香草園｜纜車票價・營業時間・冬天休園日✅實訪",
+    description: "神戶布引香草園纜車¥2,500（含入園）🌿 1/22〜2/19休園要注意",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -42,8 +42,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "神戶布引香草園推薦｜纜車空中散步・花海與夜景",
-    description: "搭纜車登上400m山頂！四季花海・古堡建築・神戶港夜景🌿",
+    title: "神戶布引香草園｜纜車票價・營業時間・冬天休園日✅實訪",
+    description: "神戶布引香草園纜車¥2,500（含入園）🌿 1/22〜2/19休園要注意",
     images: [OG_IMAGE],
   },
 };
@@ -51,14 +51,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "神戶布引香草園推薦｜纜車空中散步・花海與夜景【實際造訪】",
-  description: "神戶必去景點「神戶布引香草園」。搭纜車登上標高400m山頂，四季花海・古堡建築・神戶港夜景。",
+  headline: "神戶布引香草園｜纜車票價・營業時間・冬天休園日✅實訪",
+  description: "神戶布引香草園纜車來回¥2,500（含入園），12/28前聖誕期間¥3,300。新神戶站走5分、搭10分到山頂。2027年1/22〜2/19點檢休園，附四季花海與夜景時間。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -85,9 +85,9 @@ const relatedLinks = [
 ];
 
 const faqs = [
-  { q: "神戶布引香草園怎麼去？纜車多少錢？", a: "從三宮走約5分到新神戶站，再走約5分到纜車「ハーブ園山麓」站，搭纜車約10分到山頂。纜車來回票含入園費，大人約¥2,000前後，17:00以後有夜間優惠票；價格會依季節調整，出發前看官網。" },
+  { q: "神戶布引香草園怎麼去？纜車多少錢？", a: "從三宮搭地下鐵1站（約2分・¥210）到新神戶站，再走約5分到纜車「ハーブ園山麓」站，搭纜車約10分到山頂。纜車來回票含入園費，大人¥2,500、中小學生¥1,250；2026年11/7〜12/28聖誕期間是大人¥3,300。有夜間營業的日子，17:00以後大人¥2,000（夏季和聖誕期間沒有這個票）。" },
   { q: "怎麼上山？", a: "從新幹線「新神戶」站直接走到纜車站，搭纜車上標高約400公尺的山頂，沿途就能俯瞰神戶港。" },
-  { q: "白天去還是傍晚去好？", a: "想看花海選白天，想看神戶港夜景就抓傍晚上山。纜車的末班時間依季節調整，回程時間要先確認。" },
+  { q: "白天去還是傍晚去好？", a: "想看花海選白天。想看神戶港夜景要選有夜間營業的日子（春秋的週末假日、夏季、聖誕期間到12/28），上山末班20:15。12/29〜3/12每天17:15就是下山末班，看不到完整的夜景。" },
 ];
 
 
@@ -126,9 +126,41 @@ export default function KobeHerbGardenPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          神戶布引香草園推薦｜纜車<br />空中散步・花海與夜景🌿
+          神戶布引香草園｜<br />纜車票價・冬天休園日🌿
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">纜車來回<strong>¥2,500，已經包含入園費</strong>。冬天要注意，<strong>2027年1/22〜2/19點檢休園</strong>👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚡 纜車來回</span>
+              <span className="text-right">大人¥2,500／中小學生¥1,250</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎄 12/28前</span>
+              <span className="text-right">大人¥3,300／中小學生¥1,650</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕤 12/29〜3/12</span>
+              <span className="text-right">9:30〜16:45（上山末班）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚫 休園</span>
+              <span className="text-right">2027年1/22〜2/19</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚇 三宮→新神戶</span>
+              <span className="text-right">地下鐵2分・¥210</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚶 新神戶→纜車站</span>
+              <span className="text-right">走5分，搭10分到山頂</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月官網資訊。冬天下山末班17:15，看不到完整的夜景；12/28以前有夜間營業，上山末班20:15。強風或打雷會停駛。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -258,8 +290,8 @@ export default function KobeHerbGardenPage() {
               <p className="text-xs text-stone-600 ib ib-pin">兵庫縣神戶市中央區北野町1-4-3</p>
               <MapButton q="神戸布引ハーブ園" />
               <p className="text-xs text-stone-600 ib ib-train">各線「新神戶」駅 徒歩約5分至纜車山麓駅，搭纜車約10分至山頂</p>
-              <p className="text-xs text-stone-600 ib ib-clock">依季節而異（夏季夜間營業至21:00・詳見官網）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">纜車往復（含入園）約¥2,000 前後（依季節/時段，詳見官網）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">平日 9:30〜上山末班16:45（下山末班17:15）／有夜間營業的日子 上山末班20:15（下山末班21:00）／2027年1/22〜2/19點檢休園</p>
+              <p className="text-xs text-stone-600 ib ib-yen">纜車來回（含入園）大人¥2,500・中小學生¥1,250／聖誕期間（〜12/28）大人¥3,300・中小學生¥1,650</p>
             </div>
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
@@ -283,7 +315,7 @@ export default function KobeHerbGardenPage() {
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">造訪香草園小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
             <li>✅ 從<strong>新神戶駅</strong>徒步就能到纜車站，安排在神戶行程中很順路🚶</li>
-            <li>✅ 想看夜景的話<strong>傍晚上山</strong>最划算，一次收花海＋夕景＋夜景</li>
+            <li>✅ 想看夜景的話，選<strong>有夜間營業的日子傍晚上山</strong>最划算，一次收花海＋夕景＋夜景</li>
             <li>✅ 園區是<strong>山坡地形</strong>，建議穿好走的鞋子往下慢慢逛👟</li>
             <li>✅ 山頂氣溫較低，記得帶件<strong>薄外套</strong>，也留意纜車末班時間🕗</li>
             <li>✅ 出發前先上官網確認營業時間與季節活動，避免撲空</li>

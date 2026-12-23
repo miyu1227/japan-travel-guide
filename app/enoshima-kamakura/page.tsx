@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/enoshima-kamakura";
 const OG_IMAGE = "/enoshima-kamakura/enoshima-1.jpg";
 
 export const metadata: Metadata = {
-  title: "江之島・鎌倉一日遊｜江島神社到小町通7站✅實訪",
+  title: "江之島鎌倉一日遊｜新宿怎麼去・門票・路線7站✅實訪",
   description:
-    "從片瀨江之島站步行約10分上島。江島神社、魚見亭吻仔魚丼¥1,400起、新江之島水族館¥2,800，再搭江之電到鎌倉小町通與鶴岡八幡宮。附票價與路線。",
+    "江之島鎌倉一日遊：從新宿約65分、¥650，江之電到鎌倉約25分、¥260。江島神社、吻仔魚丼¥1,400、水族館¥2,800、小町通、鶴岡八幡宮，附7站路線與時間。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "江之島・鎌倉一日遊｜江島神社、吻仔魚丼、江之電、小町通、鶴岡八幡宮",
-    description: "實際走過的7站路線：上午江之島、下午搭江之電到鎌倉。附票價、營業時間與走法。",
+    title: "江之島鎌倉一日遊｜新宿怎麼去・門票・路線7站✅實訪",
+    description: "新宿到江之島約65分¥650🌊 江之電・鎌倉小町通7站路線",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "江之島・鎌倉一日遊｜實際走過的7站路線",
-    description: "江島神社・吻仔魚丼・水族館・江之電・小町通・鶴岡八幡宮🌊",
+    title: "江之島鎌倉一日遊｜新宿怎麼去・門票・路線7站✅實訪",
+    description: "新宿到江之島約65分¥650🌊 江之電・鎌倉小町通7站路線",
     images: [OG_IMAGE],
   },
 };
@@ -49,14 +49,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "江之島・鎌倉一日遊｜江島神社、魚見亭、新江之島水族館、江之電、小町通、鶴岡八幡宮【實際造訪】",
-  description: "從片瀨江之島站走上江之島，再搭江之電到鎌倉的一日路線。7站的票價、營業時間、交通與實際吃到的東西。",
+  headline: "江之島鎌倉一日遊｜新宿怎麼去・門票・路線7站✅實訪",
+  description: "江之島鎌倉一日遊：從新宿約65分、¥650，江之電到鎌倉約25分、¥260。江島神社、吻仔魚丼¥1,400、水族館¥2,800、小町通、鶴岡八幡宮，附7站路線與時間。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-10-02T00:00:00+09:00",
-  dateModified: "2026-10-02T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -115,7 +115,7 @@ const spots: Spot[] = [
       <>
         <p className="text-xs text-stone-600 ib ib-train">小田急江之島線「片瀨江之島」駅 徒步約10分（到島的入口）</p>
         <p className="text-xs text-stone-600 ib ib-clock">島上自由進出／あさひ本店 9:00〜18:00（週四公休・天候不佳時休）</p>
-        <p className="text-xs text-stone-600 ib ib-yen">上島免費／Escar（收費電扶梯）＋Sea Candle 套票 大人¥1,100</p>
+        <p className="text-xs text-stone-600 ib ib-yen">上島免費／Escar（收費電扶梯）全區 大人¥500／Sea Candle 大人¥800</p>
         <p className="text-xs text-stone-600">⏱️ 定番景點繞一圈約3〜4小時，含午餐建議抓半天</p>
       </>
     ),
@@ -230,7 +230,7 @@ const spots: Spot[] = [
       <>
         <p className="text-xs text-stone-600 ib ib-pin">神奈川縣藤澤市片瀨海岸2-19-1</p>
         <p className="text-xs text-stone-600 ib ib-train">小田急「片瀨江之島」駅 徒步3分／江之電「江之島」駅 徒步10分</p>
-        <p className="text-xs text-stone-600 ib ib-clock">9:00〜17:00（最後入場16:00）※12月〜2月多為10:00開館，1/18〜1/24休館</p>
+        <p className="text-xs text-stone-600 ib ib-clock">9:00〜17:00（最後入場16:00）※12/1〜25、1/7〜2/28是10:00開館，1/1是9:00〜16:00，1/18〜1/24休館</p>
         <p className="text-xs text-stone-600 ib ib-yen">大人 ¥2,800／高中生 ¥1,800／中小學生 ¥1,300／幼兒（3歲以上）¥900</p>
         <p className="text-xs text-stone-600">⏱️ 建議預留約1.5〜2小時</p>
       </>
@@ -386,7 +386,7 @@ const faqItems = [
   },
   {
     q: "從東京怎麼去江之島？",
-    a: "從新宿搭小田急線到終點「片瀨江之島」駅，出站過橋走約10分鐘就到島的入口。回程從鎌倉搭JR橫須賀線回東京方向，不用折返。",
+    a: "從新宿搭小田急線到終點「片瀨江之島」駅，約65〜70分、¥650（在藤澤換車一次），出站過橋走約10分鐘就到島的入口。回程從鎌倉搭JR橫須賀線回東京方向，不用折返。",
   },
   {
     q: "江之電從江之島到鎌倉要多久、多少錢？",
@@ -436,9 +436,45 @@ export default function EnoshimaKamakuraPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          江之島・鎌倉一日遊<br />江島神社、吻仔魚丼、江之電到小町通7站🌊
+          江之島鎌倉一日遊｜<br />新宿怎麼去・路線7站🌊
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-10-02</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">早上先去<strong>江之島</strong>，下午搭<strong>江之電到鎌倉</strong>，一天剛剛好👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 新宿→江之島</span>
+              <span className="text-right">約65分・¥650</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚋 江之島→鎌倉</span>
+              <span className="text-right">江之電約25分・¥260</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 鎌倉→東京</span>
+              <span className="text-right">JR約50分・¥1,040</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎫 江之電一日券</span>
+              <span className="text-right">¥800</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🐟 吻仔魚丼</span>
+              <span className="text-right">¥1,400</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🪼 水族館</span>
+              <span className="text-right">¥2,800</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🗼 Sea Candle</span>
+              <span className="text-right">¥800</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月確認。生吻仔魚1月〜3月中旬是禁漁期，吃不到（燙熟的全年都有）。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">

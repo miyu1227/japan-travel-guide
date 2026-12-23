@@ -14,9 +14,9 @@ const KLOOK_SKYTREE =
   "https://affiliate.klook.com/redirect?aid=124502&aff_adid=1320694&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F41352-tokyo-skytree";
 
 export const metadata: Metadata = {
-  title: "東京晴空塔攻略2026｜門票價錢、營業時間、交通與夜景",
+  title: "晴空塔門票・營業時間2026-27｜品川・新橋・淺草怎麼去",
   description:
-    "東京晴空塔門票2026：天望デッキ¥1,800起、加天望回廊套票¥3,000起、現場窗口每張多¥500。營業10:00〜22:00（最後入場21:00）。品川・新橋・淺草到押上站的交通、白天／傍晚／夜景時段比較、玻璃地板拍照點，實際造訪整理。",
+    "東京晴空塔門票¥1,800起、加450m回廊¥3,000起，現場買每張多¥500。平常10:00〜22:00，年末年始提早開門。附品川・新橋・淺草・成田機場的交通與夜景時段。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "東京晴空塔攻略2026｜門票價錢、營業時間、交通與夜景",
-    description: "晴空塔門票¥1,800起、套票¥3,000起、營業10:00〜22:00。品川・新橋・淺草怎麼去、夜景時段、拍照點整理。",
+    title: "晴空塔門票・營業時間2026-27｜品川・新橋・淺草怎麼去",
+    description: "晴空塔門票¥1,800起、10:00〜22:00🌃 附年末年始時間與交通",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "東京晴空塔攻略2026｜門票價錢、營業時間、交通與夜景",
-    description: "晴空塔門票¥1,800起、營業10:00〜22:00、品川・新橋直達押上。夜景時段與拍照點🌃",
+    title: "晴空塔門票・營業時間2026-27｜品川・新橋・淺草怎麼去",
+    description: "晴空塔門票¥1,800起、10:00〜22:00🌃 附年末年始時間與交通",
     images: [OG_IMAGE],
   },
 };
@@ -49,14 +49,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "東京晴空塔攻略2026｜門票價錢、營業時間、交通與夜景",
-  description: "東京晴空塔（Tokyo Skytree）完整指南：門票價錢（天望デッキ¥1,800起、套票¥3,000起）、營業時間、品川・新橋・淺草到押上的交通、夜景時段、玻璃地板拍照點與周邊景點。",
+  headline: "晴空塔門票・營業時間2026-27｜品川・新橋・淺草怎麼去",
+  description: "東京晴空塔門票¥1,800起、加450m回廊¥3,000起，現場買每張多¥500。平常10:00〜22:00，年末年始提早開門。附品川・新橋・淺草・成田機場的交通與夜景時段。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -67,7 +67,7 @@ const faqItems = [
   },
   {
     q: "東京晴空塔營業時間到幾點？",
-    a: "展望台10:00〜22:00，最後入場是閉館前1小時（21:00）。想看夜景的話20:00前上去最從容。年末年始等特定日會延長，出發前看官網當月營業時間。",
+    a: "展望台10:00〜22:00，最後入場是閉館前1小時（21:00）。想看夜景的話20:00前上去最從容。2026-27年末年始會提早開門：12/28和1/3是9:00〜22:00、12/29〜12/31是9:00〜22:30、1/1和1/2是8:00〜22:00，最後入場都是閉館前1小時。",
   },
   {
     q: "品川去晴空塔怎麼去？",
@@ -140,9 +140,45 @@ export default function SkytreePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          東京晴空塔攻略 2026｜門票價錢、<br />營業時間、交通與夜景時段🌃
+          晴空塔門票・營業時間｜<br />品川・新橋・淺草怎麼去🌃
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07（票價為2026年9月官網標示）</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23（票價為2026年12月官網標示）</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>晴空塔幾點關門？平常是22:00</strong>，最後入場21:00。門票先在網路買，每張便宜¥500👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎫 350m展望台</span>
+              <span className="text-right">¥1,800起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎫 350m＋450m</span>
+              <span className="text-right">¥3,000起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕙 平常</span>
+              <span className="text-right">10:00〜22:00（最後入場21:00）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎍 12/29〜12/31</span>
+              <span className="text-right">9:00〜22:30</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎍 1/1・1/2</span>
+              <span className="text-right">8:00〜22:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 品川</span>
+              <span className="text-right">約30分・¥430</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 新橋</span>
+              <span className="text-right">約18分・¥220</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月確認。12/28和1/3是9:00〜22:00。票價每天不同，以官網當天的價格為準。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -161,7 +197,7 @@ export default function SkytreePage() {
           <div className="overflow-x-auto -mx-5 px-5">
             <table className="w-full text-xs text-stone-600 border-collapse min-w-[420px]">
               <tbody>
-                <tr><th className="border border-stone-200 bg-amber-50 px-2 py-2 text-left font-bold text-stone-700 w-28">營業時間</th><td className="border border-stone-200 px-2 py-2">10:00〜22:00（最後入場 21:00）。年末年始等特定日延長</td></tr>
+                <tr><th className="border border-stone-200 bg-amber-50 px-2 py-2 text-left font-bold text-stone-700 w-28">營業時間</th><td className="border border-stone-200 px-2 py-2">10:00〜22:00（最後入場 21:00）。12/28・1/3 9:00〜22:00／12/29〜12/31 9:00〜22:30／1/1・1/2 8:00〜22:00</td></tr>
                 <tr><th className="border border-stone-200 bg-amber-50 px-2 py-2 text-left font-bold text-stone-700">門票（大人）</th><td className="border border-stone-200 px-2 py-2">天望デッキ ¥1,800起／デッキ＋回廊套票 ¥3,000起。<strong>變動價格制</strong>，週末與旺季較貴</td></tr>
                 <tr><th className="border border-stone-200 bg-amber-50 px-2 py-2 text-left font-bold text-stone-700">門票（小孩）</th><td className="border border-stone-200 px-2 py-2">6〜14歲半價（¥900起／套票¥1,500起）、5歲以下免費、高中生以上算大人</td></tr>
                 <tr><th className="border border-stone-200 bg-amber-50 px-2 py-2 text-left font-bold text-stone-700">現場加價</th><td className="border border-stone-200 px-2 py-2">4樓窗口購票<strong>每張加收¥500</strong>，網路預購沒有這筆</td></tr>
