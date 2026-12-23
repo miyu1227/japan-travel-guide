@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/ikejiri-cafe";
 const OG_IMAGE = "/ikejiri-cafe/unlivre-1.jpg";
 
 export const metadata: Metadata = {
-  title: "池尻大橋咖啡廳｜UN LIVRE 法式甜點✅實訪",
+  title: "池尻大橋咖啡廳推薦｜UN LIVRE法式甜點・澀谷3分✅",
   description:
-    "澀谷搭車一站就到的「UN LIVRE（アンリブレ）」法式甜點咖啡廳。草莓蛋糕・季節限定刨冰・戶外露台座位。附交通、營業時間、必點甜點與價位。",
+    "澀谷搭1站3分、¥140的池尻大橋咖啡廳「UN LIVRE（アンリブレ）」。蛋糕約¥600、飲料¥550起，露台可帶寵物，11:00〜19:00・週一公休。附點心鐵罐伴手禮¥2,916。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "池尻大橋咖啡廳推薦｜UN LIVRE 法式甜點店・澀谷一站的隱藏名店",
-    description: "澀谷一站直達！池尻大橋人氣甜點咖啡廳，草莓蛋糕・季節刨冰・寵物友善露台。",
+    title: "池尻大橋咖啡廳推薦｜UN LIVRE法式甜點・澀谷3分✅",
+    description: "澀谷搭1站3分。蛋糕約¥600、露台可帶寵物的法式甜點店🍓",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "池尻大橋咖啡廳推薦｜UN LIVRE 法式甜點店",
-    description: "澀谷一站直達！池尻大橋必去甜點咖啡廳，草莓蛋糕＆季節限定刨冰🍓",
+    title: "池尻大橋咖啡廳推薦｜UN LIVRE法式甜點・澀谷3分✅",
+    description: "澀谷搭1站3分。蛋糕約¥600、露台可帶寵物的法式甜點店🍓",
     images: [OG_IMAGE],
   },
 };
@@ -49,15 +49,15 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "池尻大橋咖啡廳推薦｜UN LIVRE 法式甜點店・澀谷一站的隱藏名店【實際造訪】",
+  headline: "池尻大橋咖啡廳推薦｜UN LIVRE法式甜點・澀谷3分✅",
   description:
-    "池尻大橋必去咖啡廳「UN LIVRE（アンリブレ）」完整介紹。法式甜點・季節限定刨冰・露台座位，附交通與營業時間。",
+    "澀谷搭1站3分、¥140的池尻大橋咖啡廳「UN LIVRE（アンリブレ）」。蛋糕約¥600、飲料¥550起，露台可帶寵物，11:00〜19:00・週一公休。附點心鐵罐伴手禮¥2,916。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-31T00:00:00+09:00",
-  dateModified: "2026-07-31T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -79,7 +79,7 @@ const photos = [
 const relatedLinks = [
   { href: "/nakameguro-cafe", label: "☕ 中目黑咖啡廳推薦｜星巴克臻選東京烘焙工坊", desc: "隈研吾建築・目黑川賞櫻聖地" },
   { href: "/shibuya-cafe", label: "🎵 澀谷咖啡廳推薦｜RECOCO 黑膠唱片試聽咖啡", desc: "約300張唱片聽到飽的音樂體驗" },
-  { href: "/daikanyama-cafe", label: "☕ 代官山咖啡廳推薦2選｜義式烘焙＆高級甜點", desc: "PRINCI＆DOLCE TACUBO" },
+  { href: "/daikanyama-cafe", label: "☕ 代官山咖啡廳推薦4選｜麵包・可頌・甜點", desc: "PRINCI＆DOLCE TACUBO" },
 ];
 
 const faqs = [
@@ -113,15 +113,47 @@ export default function IkejiriCafePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          池尻大橋咖啡廳推薦｜UN LIVRE<br />澀谷一站直達的法式甜點名店🍓
+          池尻大橋咖啡廳推薦｜<br />UN LIVRE法式甜點🍓
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-07-31</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">逛完澀谷想坐下來吃蛋糕，<strong>池尻大橋的UN LIVRE</strong>搭1站就到👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍰 蛋糕</span>
+              <span className="text-right">約¥600</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">☕ 飲料</span>
+              <span className="text-right">¥550起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕚 時間</span>
+              <span className="text-right">11:00〜19:00・週一公休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎁 點心鐵罐</span>
+              <span className="text-right">¥2,916起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🐶 寵物</span>
+              <span className="text-right">露台座位可以</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 從澀谷</span>
+              <span className="text-right">東急田園都市線 3分・¥140</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 價格是實際造訪時的資訊。年末年始的營業日請看店家Instagram。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">池尻大橋——澀谷隔壁的大人系散步街區</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
-            <strong>池尻大橋</strong>位在東急田園都市線上，從<strong>澀谷搭車只要一站、約2分鐘</strong>就能抵達🚃 一走出車站，觀光客的喧鬧瞬間消失，取而代之的是住宅區的安靜街道、選品店與一間間個性咖啡廳，是東京人自己在假日散步的區域。
+            <strong>池尻大橋</strong>位在東急田園都市線上，從<strong>澀谷搭車只要一站、約3分鐘（¥140）</strong>就能抵達🚃 一走出車站，觀光客的喧鬧瞬間消失，取而代之的是住宅區的安靜街道、選品店與一間間個性咖啡廳，是東京人自己在假日散步的區域。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
             這次介紹的<strong>「UN LIVRE（アンリブレ）」</strong>是這一帶最有人氣的法式甜點（甜品）咖啡廳之一。店名在法文中是「<strong>一本書</strong>」的意思，理念來自「從一本書得到靈感的甜點店」，蛋糕櫃裡永遠排著當季水果做的甜點🍰 逛完澀谷後順道繞過來，就能用最短的移動距離換到完全不同的東京風景✨
@@ -191,7 +223,7 @@ export default function IkejiriCafePage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都目黑區東山3-5-2 1F</p>
               <MapButton name="UN LIVRE 池尻大橋店" address="東京都目黑區東山3-5-2 1F" />
-              <p className="text-xs text-stone-600 ib ib-train">東急田園都市線「池尻大橋」駅 東口 徒歩約3分（澀谷駅搭車1站）</p>
+              <p className="text-xs text-stone-600 ib ib-train">東急田園都市線「池尻大橋」站 東口 徒步約3分（澀谷站搭車1站）</p>
               <p className="text-xs text-stone-600 ib ib-clock">11:00〜19:00（週一公休）</p>
               <p className="text-xs text-stone-600 ib ib-yen">每人約 ¥1,000〜¥2,000</p>
               <p className="text-xs text-stone-600">🪑 34席（室內20席／露台14席）</p>
@@ -228,7 +260,7 @@ export default function IkejiriCafePage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">池尻大橋咖啡散步小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 從<strong>澀谷駅</strong>搭東急田園都市線只要1站約2分鐘，安排在澀谷行程的前後最順</li>
+            <li>✅ 從<strong>澀谷站</strong>搭東急田園都市線只要1站約3分鐘（¥140），安排在澀谷行程的前後最順</li>
             <li>✅ <strong>週一公休</strong>，行程排在週一的話請避開，出發前建議再確認官方 Instagram</li>
             <li>✅ 季節限定品項（刨冰、當季水果蛋糕）每年推出時期不同，想吃刨冰請鎖定<strong>夏季</strong>🍧</li>
             <li>✅ 蛋糕櫃的人氣品項下午常常售完，<strong>中午前後</strong>到訪選擇最多</li>

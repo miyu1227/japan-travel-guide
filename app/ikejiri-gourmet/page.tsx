@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/ikejiri-gourmet";
 const OG_IMAGE = "/ikejiri-gourmet/nichinichi-1.jpg";
 
 export const metadata: Metadata = {
-  title: "日日烏龍麵 池尻大橋｜飛魚高湯×雞肉天婦羅✅實吃",
+  title: "池尻大橋美食｜日日烏龍麵¥690起・雞肉天婦羅✅實吃",
   description:
-    "池尻大橋站東口徒步2分的日日烏龍麵，國產小麥100%的粗麵配每天早上熬的無添加飛魚高湯。招牌雞肉天婦羅烏龍麵¥900，可刷卡・支付寶・微信支付。",
+    "澀谷搭1站3分的池尻大橋美食：日日烏龍麵（日日うどん），招牌雞肉天婦羅烏龍麵¥900、基本款¥690起。東口走2分、週二公休、晚上只到20:00，可刷卡・支付寶・微信支付。",
   alternates: {
     canonical: PAGE_URL,
     languages: {
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "日日烏龍麵 池尻大橋｜飛魚高湯×雞肉天婦羅",
-    description: "池尻大橋站東口徒步2分。國產小麥100%的Q彈粗麵、無添加飛魚高湯、大塊天婦羅🍜",
+    title: "池尻大橋美食｜日日烏龍麵¥690起・雞肉天婦羅✅實吃",
+    description: "澀谷搭1站・東口走2分。烏龍麵¥690起，可用支付寶・微信支付🍜",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "日日烏龍麵 池尻大橋｜飛魚高湯×雞肉天婦羅",
-    description: "池尻大橋站東口徒步2分的烏龍麵店，可刷卡・支付寶・微信支付🍜",
+    title: "池尻大橋美食｜日日烏龍麵¥690起・雞肉天婦羅✅實吃",
+    description: "澀谷搭1站・東口走2分。烏龍麵¥690起，可用支付寶・微信支付🍜",
     images: [OG_IMAGE],
   },
 };
@@ -47,14 +47,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "日日烏龍麵 池尻大橋｜飛魚高湯×雞肉天婦羅【實際造訪】",
-  description: "池尻大橋的烏龍麵店「日日烏龍麵（日日うどん／Nichinichi Udon）池尻大橋本店」：菜單價格、點餐方式、營業時間、付款方式整理。",
+  headline: "池尻大橋美食｜日日烏龍麵¥690起・雞肉天婦羅✅實吃",
+  description: "澀谷搭1站3分的池尻大橋美食：日日烏龍麵（日日うどん），招牌雞肉天婦羅烏龍麵¥900、基本款¥690起。東口走2分、週二公休、晚上只到20:00，可刷卡・支付寶・微信支付。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-12-02T00:00:00+09:00",
-  dateModified: "2026-12-02T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -149,9 +149,41 @@ export default function IkejiriGourmetPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          日日烏龍麵 池尻大橋｜<br />國產小麥粗麵×無添加飛魚高湯🍜
+          池尻大橋美食推薦｜<br />日日烏龍麵¥690起🍜
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-02</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>池尻大橋</strong>就在澀谷隔壁1站，想安靜吃一碗烏龍麵就來這間👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍗 人氣No.1</span>
+              <span className="text-right">雞肉天婦羅烏龍麵¥900</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍜 最便宜</span>
+              <span className="text-right">飛魚高湯烏龍麵¥690</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕚 時間</span>
+              <span className="text-right">11:30〜15:00／17:30〜20:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📅 公休</span>
+              <span className="text-right">週二（遇假日也休）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 從澀谷</span>
+              <span className="text-right">東急田園都市線 1站3分・¥140</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💳 付款</span>
+              <span className="text-right">刷卡・Suica・支付寶・微信支付</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 食べログ・Hot Pepper的資訊（2026年12月）。年末年始的營業日請看店家Instagram。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -221,7 +253,7 @@ export default function IkejiriGourmetPage() {
                 <li><strong>晚上限定</strong>：炒烏龍麵¥980／炒烏龍麵套餐¥1,180／高湯馬鈴薯沙拉¥780</li>
                 <li><strong>飲料</strong>：生啤酒¥690／檸檬沙瓦¥500／Highball¥600</li>
               </ul>
-              <p className="text-xs text-stone-500 mt-2">價格是食べログ菜單（2026年11月更新）的資料，季節限定菜單會換，以店內為準。</p>
+              <p className="text-xs text-stone-500 mt-2">價格是食べログ菜單（2026年12月更新）的資料，季節限定菜單會換，以店內為準。</p>
             </div>
 
             <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 mb-3">
@@ -237,7 +269,7 @@ export default function IkejiriGourmetPage() {
             <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都目黑區東山3-1-9 クレデウス第2ビル M2F</p>
-              <p className="text-xs text-stone-600 ib ib-train">東急田園都市線「池尻大橋站」東口 徒步2分（澀谷站搭1站）</p>
+              <p className="text-xs text-stone-600 ib ib-train">東急田園都市線「池尻大橋站」東口 徒步2分（澀谷站搭1站・約3分・¥140）</p>
               <p className="text-xs text-stone-600 ib ib-clock">11:30〜15:00／17:30〜20:00（L.O.各到結束）・週二公休（國定假日也休）</p>
               <p className="text-xs text-stone-600 ib ib-yen">烏龍麵¥690〜¥1,200・午餐約¥1,000〜¥1,500・晚餐約¥2,000〜¥2,500・無小菜費</p>
               <p className="text-xs text-stone-600">💳 付款：信用卡（VISA・Master・JCB・AMEX・Diners）・Suica等交通IC卡・PayPay・支付寶・微信支付</p>

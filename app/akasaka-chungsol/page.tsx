@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/akasaka-chungsol";
 const OG_IMAGE = "/akasaka-chungsol/chungsol-1.jpg";
 
 export const metadata: Metadata = {
-  title: "青松・Nurunji 赤坂｜24小時韓國料理＆深夜烤肉✅實吃",
+  title: "赤坂24小時韓國料理｜青松・Nurunji價錢與訂位✅實吃",
   description:
-    "赤坂站徒步2〜3分的韓國料理2間：24小時營業、小菜免費續的青松（百名店2026），和同棟1樓、平日開到清晨5點的Nurunji（週末午餐¥705起・可用PayPay）。",
+    "赤坂站徒步3分的青松（チョンソル）24小時營業、全年無休，小菜免費續，午餐拌飯¥1,100起。同棟1樓的Nurunji平日開到清晨5點（未滿20歲不能進店）。附菜單、付款與訂位方式。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "青松・Nurunji 赤坂｜24小時韓國料理＆深夜烤肉",
-    description: "赤坂站走2〜3分鐘。半夜、清晨都開著的韓國料理2間🇰🇷",
+    title: "赤坂24小時韓國料理｜青松・Nurunji價錢與訂位✅實吃",
+    description: "青松24小時營業・小菜免費續，Nurunji平日開到清晨5點🇰🇷",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "青松・Nurunji 赤坂｜24小時韓國料理＆深夜烤肉",
-    description: "赤坂站走2〜3分鐘的深夜韓國料理2間🇰🇷",
+    title: "赤坂24小時韓國料理｜青松・Nurunji價錢與訂位✅實吃",
+    description: "青松24小時營業・小菜免費續，Nurunji平日開到清晨5點🇰🇷",
     images: [OG_IMAGE],
   },
 };
@@ -49,14 +49,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "青松・Nurunji 赤坂｜24小時韓國料理＆深夜烤肉2間【實際造訪】",
-  description: "赤坂的韓國料理2間：24小時營業的青松（チョンソル）和平日開到清晨5點的Nurunji。菜單與價錢、午餐、付款方式、交通。",
+  headline: "赤坂24小時韓國料理｜青松・Nurunji價錢與訂位✅實吃",
+  description: "赤坂站徒步3分的青松（チョンソル）24小時營業、全年無休，小菜免費續，午餐拌飯¥1,100起。同棟1樓的Nurunji平日開到清晨5點（未滿20歲不能進店）。附菜單、付款與訂位方式。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-11-12T00:00:00+09:00",
-  dateModified: "2026-12-20T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -140,8 +140,12 @@ const faqItems = [
     a: "平日（週一〜五）17:00開到隔天清晨5:00（最後點餐5:00），週末11:30〜23:00（最後點餐22:30），不定休。半夜也能吃烤肉；24點〜4點入店還有2小時喝到飽¥2,500→¥2,000的優惠券（ホットペッパー，預約和點餐時出示）。",
   },
   {
+    q: "帶小孩可以去嗎？",
+    a: "青松可以帶小孩。Nurunji在Hot Pepper上公告未滿20歲不能進店，就算有大人陪同也不行，帶小孩請選青松。",
+  },
+  {
     q: "Nurunji的價錢多少？可以用PayPay嗎？",
-    a: "ホットペッパー寫的預算是晚餐約¥2,001〜3,000、套餐¥4,500起。週末午餐¥705〜1,225（附白飯和6道小菜）。晚上的烤五花肉2人份起點，網路上的單點價格是舊資料、和實際不一樣，請以店內菜單為準。可刷卡（VISA・Master・AMEX・Diners・JCB），QR碼支付只能用PayPay，不能用交通IC卡等電子錢包。",
+    a: "ホットペッパー寫的預算是晚餐約¥2,001〜3,000、套餐¥4,500起。週末午餐¥705〜1,225（附白飯和6道小菜・2020年的舊價格，現在可能更貴）。晚上的烤五花肉2人份起點，網路上的單點價格是舊資料、和實際不一樣，請以店內菜單為準。可刷卡（VISA・Master・AMEX・Diners・JCB），QR碼支付只能用PayPay，不能用交通IC卡等電子錢包。",
   },
 ];
 
@@ -177,9 +181,41 @@ export default function AkasakaChungsolPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          青松・Nurunji 赤坂<br />24小時韓國料理＆深夜烤肉2間🇰🇷
+          赤坂24小時韓國料理｜<br />青松・Nurunji 2間🇰🇷
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-20</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">半夜或清晨肚子餓，<strong>赤坂的青松</strong>24小時都開，同一棟還有深夜烤肉Nurunji👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕐 青松</span>
+              <span className="text-right">本館24小時・全年無休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍱 青松午餐</span>
+              <span className="text-right">拌飯¥1,100・定食¥1,210起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥓 青松晚餐</span>
+              <span className="text-right">¥3,000〜4,000</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🌙 Nurunji</span>
+              <span className="text-right">平日17:00〜清晨5:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🔞 Nurunji</span>
+              <span className="text-right">未滿20歲不能進店</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 從澀谷</span>
+              <span className="text-right">轉1次車 約11分・¥180</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ Hot Pepper的資訊（2026年12月查詢）。青松的料理價格是2024年11月更新，以店內菜單為準。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -209,7 +245,7 @@ export default function AkasakaChungsolPage() {
               <tbody>
                 <tr className="border-t border-stone-100"><td className="p-2 font-bold">營業時間</td><td className="p-2">本館24小時・全年無休</td><td className="p-2">平日17:00〜清晨5:00／週末11:30〜23:00</td></tr>
                 <tr className="border-t border-stone-100"><td className="p-2 font-bold">午餐</td><td className="p-2">每天</td><td className="p-2">只有週末 11:30〜15:00</td></tr>
-                <tr className="border-t border-stone-100"><td className="p-2 font-bold">午餐價格</td><td className="p-2">拌飯¥1,100・定食¥1,210〜1,430</td><td className="p-2">辛拉麵¥705・拌飯¥810〜燉排骨¥1,225</td></tr>
+                <tr className="border-t border-stone-100"><td className="p-2 font-bold">午餐價格</td><td className="p-2">拌飯¥1,100・定食¥1,210〜1,430</td><td className="p-2">約¥705〜1,225（2020年的舊價格）</td></tr>
                 <tr className="border-t border-stone-100"><td className="p-2 font-bold">付款</td><td className="p-2">信用卡（不能QR碼）</td><td className="p-2">信用卡・PayPay</td></tr>
                 <tr className="border-t border-stone-100"><td className="p-2 font-bold">適合</td><td className="p-2">清晨・一個人吃湯和定食</td><td className="p-2">深夜和朋友吃烤肉、喝酒</td></tr>
               </tbody>
@@ -358,7 +394,7 @@ export default function AkasakaChungsolPage() {
             </div>
 
             <div className="flex flex-wrap gap-2 mb-4">
-              {["🌙 平日開到清晨5點", "🍱 週末午餐¥705起", "🦀 醬油醃蟹", "📱 可用PayPay", "💳 可刷卡", "🚃 赤坂站徒步2分"].map((t) => (
+              {["🌙 平日開到清晨5點", "🍱 週末有午餐", "🦀 醬油醃蟹", "📱 可用PayPay", "💳 可刷卡", "🚃 赤坂站徒步2分"].map((t) => (
                 <span key={t} className="text-xs bg-red-50 text-red-700 border border-red-200 px-3 py-1 rounded-full">{t}</span>
               ))}
             </div>
@@ -381,7 +417,7 @@ export default function AkasakaChungsolPage() {
                 部隊鍋＋三層肉等7道 <strong>¥6,600</strong>／8道 <strong>¥7,700</strong>（含稅，週一〜五・假日前一天）。喝到飽有真露、Chamisul、馬格利等韓國酒
               </p>
               <p className="text-[11px] text-stone-500 leading-relaxed mt-2 pt-2 border-t border-amber-200">
-                ※ 午餐價格為ホットペッパー的資料（未標示是否含稅），套餐為2025年12月的資料。晚上的單點價格網路上是舊資料、和實際不一樣，所以這裡不列，請看店內菜單。
+                ※ 午餐價格為ホットペッパー2020年7月更新的舊資料（未標示是否含稅），現在可能更貴，套餐為2025年12月的資料。晚上的單點價格網路上是舊資料、和實際不一樣，所以這裡不列，請看店內菜單。
               </p>
             </div>
 
@@ -389,12 +425,13 @@ export default function AkasakaChungsolPage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都港區赤坂2-13-8 赤坂ロイヤルプラザ 1樓（和青松同一棟）</p>
               <p className="text-xs text-stone-600 ib ib-train">赤坂站（千代田線）2號出口徒步2分・溜池山王站徒步5分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">週一〜五 17:00〜隔天5:00／週六日 11:30〜23:00（LO 22:30）・不定休</p>
+              <p className="text-xs text-stone-600 ib ib-clock">週一〜五 17:00〜隔天5:00／週六日 11:30〜23:00（LO 22:30）・不定休（官網寫平日11:00也有午餐，和Hot Pepper不同，出發前請確認）</p>
               <p className="text-xs text-stone-600 ib ib-yen">晚餐約¥2,001〜3,000・套餐¥4,500起</p>
               <p className="text-xs text-stone-600">💳 可刷卡（VISA・Master・AMEX・Diners・JCB）・QR碼只能用PayPay・不能用電子錢包</p>
               <p className="text-xs text-stone-600">📅 可在ホットペッパー網路預約（當天21點前）・20人以上可包場</p>
               <p className="text-xs text-stone-600">🌐 官網有中文頁面，但沒有查到中文・英文菜單</p>
-              <p className="text-xs text-stone-600">🚭 全席禁菸・37席（2樓沙發席）・可帶小孩・有Wi-Fi</p>
+              <p className="text-xs text-stone-600">🚭 全席禁菸・37席（2樓沙發席）・有Wi-Fi</p>
+              <p className="text-xs text-stone-600">🔞 <strong>未滿20歲不能進店</strong>（有大人陪同也不行・Hot Pepper公告）</p>
               <p className="text-xs text-stone-600">⏱️ 停留時間目安：吃烤肉約1.5〜2小時（套餐2小時制）</p>
             </div>
 
@@ -422,7 +459,7 @@ export default function AkasakaChungsolPage() {
             <li>✅ 烤五花肉等烤肉<strong>2人起點</strong>，一個人去的話選午餐定食或湯</li>
             <li>✅ 青松<strong>不能用電子支付</strong>（Nurunji可用PayPay），記得帶信用卡或現金💳</li>
             <li>✅ 週末晚上很容易客滿，<strong>晚餐先在ホットペッパー預約</strong>比較保險</li>
-            <li>✅ 青松客滿的話，<strong>同一棟1樓的Nurunji</strong>也可以；但Nurunji<strong>平日17點才開</strong>，清晨5點後就只剩青松</li>
+            <li>✅ 青松客滿的話，<strong>同一棟1樓的Nurunji</strong>也可以；但Nurunji<strong>平日17點才開、未滿20歲不能進店</strong>，清晨5點後就只剩青松</li>
           </ul>
         </section>
 

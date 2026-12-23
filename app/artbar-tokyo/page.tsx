@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/artbar-tokyo";
 const OG_IMAGE = "/artbar-tokyo/artbar-1.jpg";
 
 export const metadata: Metadata = {
-  title: "東京畫畫體驗｜Artbar Tokyo・喝酒作畫✅實訪",
+  title: "東京畫畫體驗｜Artbar Tokyo¥4,620起・飲料喝到飽✅",
   description:
-    "一邊喝紅酒一邊畫畫的Paint & Sip藝術體驗。臨摹梵谷・莫內名畫，初學者也OK、手ぶら參加。原宿・代官山・銀座・橫濱多間分店，附交通・料金・預約方式。",
+    "Artbar Tokyo畫畫體驗¥4,620起，約2小時，飲料喝到飽、點心和畫具都包含，空手就能去。東京有原宿・代官山・銀座3間，明治神宮前站徒步5分。官網有英文，附各店交通。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "東京畫畫體驗推薦｜Artbar Tokyo・喝酒作畫的大人藝術體驗",
-    description: "一邊喝紅酒一邊畫畫的Paint & Sip體驗，初學者也OK・手ぶら參加。原宿・代官山・銀座分店，附料金・預約。",
+    title: "東京畫畫體驗｜Artbar Tokyo¥4,620起・飲料喝到飽✅",
+    description: "¥4,620起・約2小時・飲料喝到飽。不會畫畫也能完成一幅🎨",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "東京畫畫體驗推薦｜Artbar Tokyo・喝酒作畫的藝術體驗",
-    description: "一邊喝紅酒一邊畫畫！初學者也OK的Paint & Sip體驗🎨",
+    title: "東京畫畫體驗｜Artbar Tokyo¥4,620起・飲料喝到飽✅",
+    description: "¥4,620起・約2小時・飲料喝到飽。不會畫畫也能完成一幅🎨",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "東京畫畫體驗推薦｜Artbar Tokyo・喝酒作畫的大人藝術體驗【實際造訪】",
-  description: "東京必去體驗景點「Artbar Tokyo」。一邊喝紅酒一邊畫畫的Paint & Sip藝術體驗，初學者也OK。",
+  headline: "東京畫畫體驗｜Artbar Tokyo¥4,620起・飲料喝到飽✅",
+  description: "Artbar Tokyo畫畫體驗¥4,620起，約2小時，飲料喝到飽、點心和畫具都包含，空手就能去。東京有原宿・代官山・銀座3間，明治神宮前站徒步5分。官網有英文，附各店交通。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-07-21T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -77,7 +77,7 @@ const relatedLinks = [
 ];
 
 const faqs = [
-  { q: "完全不會畫畫也可以參加嗎？", a: "可以。課程會跟著講師一步一步臨摹梵谷、莫內等名畫，初學者也能完成一幅帶回家。畫具與圍裙店家都準備好，空手（手ぶら）就能參加。" },
+  { q: "完全不會畫畫也可以參加嗎？", a: "可以。課程會跟著講師一步一步臨摹梵谷、莫內等名畫，初學者也能完成一幅帶回家。畫具與圍裙店家都準備好，空手（空手）就能參加。" },
   { q: "要先預約嗎？有哪幾間分店？", a: "採預約制，建議先在官網挑好日期與當天的畫作主題。東京有原宿、代官山、銀座，橫濱也有分店，可以選離飯店（酒店）最近的一間。" },
 ];
 
@@ -109,9 +109,41 @@ export default function ArtbarTokyoPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          東京畫畫體驗推薦｜Artbar Tokyo<br />喝酒作畫的大人藝術體驗🎨
+          東京畫畫體驗推薦｜<br />Artbar Tokyo ¥4,620起🎨
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-07-21</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">在東京想做點不一樣的，可以去<strong>Artbar Tokyo</strong>邊喝邊畫👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💴 費用</span>
+              <span className="text-right">¥4,620起（依課程不同）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">⏱️ 時間</span>
+              <span className="text-right">約2小時</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍷 包含</span>
+              <span className="text-right">飲料喝到飽・點心・畫具</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📍 原宿店</span>
+              <span className="text-right">明治神宮前站 徒步5分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📍 代官山店</span>
+              <span className="text-right">代官山站 徒步5分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📍 銀座店</span>
+              <span className="text-right">銀座一丁目站 徒步1分</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 官網資訊（2026年12月查詢）。官網有英文頁面，可以先看日期和主題再預約。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -120,7 +152,7 @@ export default function ArtbarTokyoPage() {
             <strong>Artbar Tokyo</strong>是日本第一間「<strong>Paint &amp; Sip</strong>（喝一杯・畫一幅）」藝術體驗工作室，2016年開業至今已有超過10萬人造訪🎨 概念很簡單——<strong>一手拿著紅酒、一手拿著畫筆</strong>，在現役藝術家的帶領下，輕鬆完成一幅屬於自己的作品。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            當天的主題每天不同，可以臨摹<strong>梵谷、莫內、畢卡索</strong>等名畫，也有潑墨風、寵物普普藝術等有趣課程。完全<strong>初學者也OK、手ぶら（空手）就能參加</strong>，畫具、飲料、小點心全部包含在內，完成的作品還能直接帶回家✨ 是很適合排進東京行程的獨特體驗。
+            當天的主題每天不同，可以臨摹<strong>梵谷、莫內、畢卡索</strong>等名畫，也有潑墨風、寵物普普藝術等有趣課程。完全<strong>初學者也OK、空手（空手）就能參加</strong>，畫具、飲料、小點心全部包含在內，完成的作品還能直接帶回家✨ 是很適合排進東京行程的獨特體驗。
           </p>
         </section>
 
@@ -159,12 +191,12 @@ export default function ArtbarTokyoPage() {
             <div className="bg-green-50 border border-green-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-green-700 mb-1">✨ 推薦給旅客的理由</p>
               <p className="text-sm text-stone-600 leading-relaxed">
-                畫具・紅酒・無酒精飲料・小點心<strong>全部包含</strong>，手ぶら就能參加，對旅客超友善🍷 每天主題不同，臨摹世界名畫的成就感十足，完成的畫作能直接<strong>帶回家當旅行紀念</strong>。就算不太會日文，靠著老師的示範也能輕鬆跟上，是東京少見、很好拍又很好玩的體驗行程📸
+                畫具・紅酒・無酒精飲料・小點心<strong>全部包含</strong>，空手就能參加，對旅客超友善🍷 每天主題不同，臨摹世界名畫的成就感十足，完成的畫作能直接<strong>帶回家當旅行紀念</strong>。就算不太會日文，靠著老師的示範也能輕鬆跟上，是東京少見、很好拍又很好玩的體驗行程📸
               </p>
             </div>
 
             <div className="flex flex-wrap gap-2 mb-4">
-              {["🍷 喝酒作畫Paint & Sip", "🎨 初學者也OK", "🖐️ 手ぶら參加", "🖼️ 作品帶回家", "📸 IG拍照熱點"].map((t) => (
+              {["🍷 喝酒作畫Paint & Sip", "🎨 初學者也OK", "🖐️ 空手參加", "🖼️ 作品帶回家", "📸 IG拍照熱點"].map((t) => (
                 <span key={t} className="text-xs bg-green-50 text-green-700 border border-green-200 px-3 py-1 rounded-full">{t}</span>
               ))}
             </div>
@@ -184,8 +216,8 @@ export default function ArtbarTokyoPage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都渋谷區神宮前5-30-2 Takaraビル201（原宿・貓街店）</p>
               <MapButton name="Artbar Tokyo" address="東京都渋谷區神宮前5-30-2 Takaraビル201（原宿・貓街店）" />
-              <p className="text-xs text-stone-600">🏬 另有代官山・銀座・橫濱元町・大阪等分店</p>
-              <p className="text-xs text-stone-600 ib ib-train">JR「原宿」駅／「渋谷」駅 徒歩約10分</p>
+              <p className="text-xs text-stone-600">🏬 代官山店：代官山站徒步5分／銀座店：銀座一丁目站徒步1分／橫濱元町店：元町・中華街站徒步3分／大阪也有梅田・難波等分店</p>
+              <p className="text-xs text-stone-600 ib ib-train">東京Metro「明治神宮前」站 徒步約5分／「澀谷」站 徒步約7分</p>
               <p className="text-xs text-stone-600 ib ib-clock">一場約2小時（依課程時段，詳見官網）</p>
               <p className="text-xs text-stone-600 ib ib-yen">約¥4,620〜（畫具・飲料・點心全含・依課程而異）</p>
             </div>

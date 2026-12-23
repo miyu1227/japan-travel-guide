@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/daikanyama-cafe";
 const OG_IMAGE = "/daikanyama-cafe/princi-1.jpg";
 
 export const metadata: Metadata = {
-  title: "代官山咖啡廳4選｜義式烘焙・甜點・可頌・自家烘焙✅實訪",
+  title: "代官山咖啡廳・甜點推薦4選｜PRINCI早上7點開✅實訪",
   description:
-    "代官山咖啡廳4選：米蘭義式烘焙「PRINCI」、星級甜點「DOLCE TACUBO」、可頌專門店「Doré」、自家烘焙「DUCT COFFEE LAB」。附交通・菜單・價格。",
+    "代官山咖啡廳與甜點4選：PRINCI 7:00開門、Doré可頌¥675起、DOLCE TACUBO外帶泡芙、有插座和Wi-Fi的DUCT COFFEE LAB。澀谷搭1站3分・¥140，附營業時間與價格。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "代官山咖啡廳推薦4選｜義式烘焙・高級甜點・法式可頌・自家烘焙",
-    description: "米蘭義式烘焙PRINCI・星級甜點DOLCE TACUBO・法式可頌Doré・自家烘焙DUCT COFFEE LAB。代官山必去4間人氣咖啡廳。",
+    title: "代官山咖啡廳・甜點推薦4選｜PRINCI早上7點開✅實訪",
+    description: "澀谷搭1站3分。麵包・可頌・泡芙・可以久坐的咖啡店4間☕",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "代官山咖啡廳推薦4選｜義式烘焙・高級甜點・法式可頌・自家烘焙",
-    description: "代官山必去4間人氣咖啡廳！米蘭義式烘焙・星級甜點・法式可頌・自家烘焙咖啡☕",
+    title: "代官山咖啡廳・甜點推薦4選｜PRINCI早上7點開✅實訪",
+    description: "澀谷搭1站3分。麵包・可頌・泡芙・可以久坐的咖啡店4間☕",
     images: [OG_IMAGE],
   },
 };
@@ -49,14 +49,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "代官山咖啡廳推薦4選｜東京必去義式烘焙・高級甜點・法式可頌・自家烘焙【實際造訪】",
-  description: "代官山必去咖啡廳：米蘭PRINCI代官山T-SITE、頂級甜點DOLCE TACUBO代官山、法式可頌專門店Doré by Charles-Henry、自家烘焙DUCT COFFEE LAB。",
+  headline: "代官山咖啡廳・甜點推薦4選｜PRINCI早上7點開✅實訪",
+  description: "代官山咖啡廳與甜點4選：PRINCI 7:00開門、Doré可頌¥675起、DOLCE TACUBO外帶泡芙、有插座和Wi-Fi的DUCT COFFEE LAB。澀谷搭1站3分・¥140，附營業時間與價格。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-03T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -91,12 +91,12 @@ const relatedLinks = [
 ];
 
 const faqItems = [
-  { q: "四間可以排在同一天嗎？", a: "可以。四間都在代官山駅徒步2〜5分的範圍內，走路就能串起來。" },
+  { q: "四間可以排在同一天嗎？", a: "可以。四間都在代官山站徒步2〜5分的範圍內，走路就能串起來。" },
   { q: "Doré 可以訂位嗎？", a: "不接受訂位，內用座位只有約10席。9:00開門，想內用建議一開門就去，或改成外帶。" },
-  { q: "從澀谷怎麼過去？", a: "東急東橫線搭1站就到代官山，非常近。" },
+  { q: "從澀谷怎麼過去？", a: "東急東橫線搭1站約3分、¥140就到代官山，非常近。從新宿轉1次車約22分。" },
   { q: "有早餐時段嗎？", a: "PRINCI 代官山T-SITE 7:00就開門，麵包¥300起，很適合當代官山散步的第一站。" },
   { q: "想坐下來休息、用電腦的話選哪間？", a: "DUCT COFFEE LAB。約30個座位、有插座與免費Wi-Fi，是四間裡最能久坐的。PRINCI有座位但人多，DOLCE TACUBO是外帶專門，Doré只有約10席。" },
-  { q: "可以順路走到中目黑嗎？", a: "可以。DUCT COFFEE LAB 距中目黑駅徒步約8分，代官山逛完接著往中目黑很順，能把兩區串成一條咖啡路線。" },
+  { q: "可以順路走到中目黑嗎？", a: "可以。DUCT COFFEE LAB 距中目黑站徒步約8分，代官山逛完接著往中目黑很順，能把兩區串成一條咖啡路線。" },
 ];
 
 export default function DaikanyamaCafePage() {
@@ -125,9 +125,41 @@ export default function DaikanyamaCafePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          代官山咖啡廳推薦4選｜東京必去<br />義式烘焙・甜點・可頌・自家烘焙☕
+          代官山咖啡廳推薦4選｜<br />麵包・可頌・甜點☕
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-03</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>代官山咖啡廳</strong>怎麼選？4間都從車站走得到，早餐到下午茶都有👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥐 PRINCI</span>
+              <span className="text-right">7:00〜20:00・早餐首選</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥐 Doré</span>
+              <span className="text-right">9:00〜19:00・可頌¥675起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🧁 DOLCE TACUBO</span>
+              <span className="text-right">11:00〜19:00・只有外帶</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🔌 DUCT COFFEE</span>
+              <span className="text-right">10:00〜19:30・有插座Wi-Fi</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 從澀谷</span>
+              <span className="text-right">東急東橫線 1站3分・¥140</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎍 Doré年末年始</span>
+              <span className="text-right">只休1/1（隔壁塔店的公告）</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 時間是各店官網・設施網站的資訊（2026年12月查詢）。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -218,7 +250,7 @@ export default function DaikanyamaCafePage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都澀谷區猿樂町17-5 代官山T-SITE內</p>
               <MapButton name="PRINCI 代官山T-SITE" address="東京都澀谷區猿樂町17-5 代官山T-SITE內" />
-              <p className="text-xs text-stone-600 ib ib-train">東急東橫線「代官山」駅 徒歩約5分</p>
+              <p className="text-xs text-stone-600 ib ib-train">東急東橫線「代官山」站 徒步約5分</p>
               <p className="text-xs text-stone-600 ib ib-clock">7:00〜20:00</p>
               <p className="text-xs text-stone-600 ib ib-yen">麵包 ¥300〜／套餐 ¥1,500〜</p>
               <p className="text-xs text-stone-600">📞 03-6455-2470</p>
@@ -275,9 +307,9 @@ export default function DaikanyamaCafePage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都澀谷區惠比壽西2-15-9 Cellaza代官山1F</p>
               <MapButton name="DOLCE TACUBO 代官山" address="東京都澀谷區惠比壽西2-15-9 Cellaza代官山1F" />
-              <p className="text-xs text-stone-600 ib ib-train">東急東橫線「代官山」駅 徒歩約5分</p>
+              <p className="text-xs text-stone-600 ib ib-train">東急東橫線「代官山」站 徒步約5分</p>
               <p className="text-xs text-stone-600 ib ib-clock">11:00〜19:00（不定休）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">費南雪 ¥350／泡芙 ¥550〜／布丁 ¥680〜</p>
+              <p className="text-xs text-stone-600 ib ib-yen">費南雪約¥500／泡芙約¥800（虎之門店訂購頁的價格，以店頭為準）</p>
               <p className="text-xs text-stone-600">📞 03-6416-3940</p>
             </div>
 
@@ -339,9 +371,9 @@ export default function DaikanyamaCafePage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都澀谷區惠比壽西1-35-14（Charles-Henry隔壁）</p>
               <MapButton name="Doré by Charles-Henry" address="東京都澀谷區惠比壽西1-35-14（Charles-Henry隔壁）" />
-              <p className="text-xs text-stone-600 ib ib-train">東急東橫線「代官山」駅 徒歩約2分</p>
+              <p className="text-xs text-stone-600 ib ib-train">東急東橫線「代官山」站 徒步約2分</p>
               <p className="text-xs text-stone-600 ib ib-clock">9:00〜19:00</p>
-              <p className="text-xs text-stone-600 ib ib-yen">可頌類約¥400〜、Bostock ¥790、Croque Madame ¥1,230（價格以店頭為準）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">原味可頌¥675・檸檬蛋白霜¥770・開心果覆盆子¥890、Bostock ¥790、Croque Madame ¥1,230（價格以店頭為準）</p>
               <p className="text-xs text-stone-600">🪑 內用約10席（不接受訂位）</p>
             </div>
 
@@ -419,7 +451,7 @@ export default function DaikanyamaCafePage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都澀谷區惠比壽西1-33-18 コート代官山101</p>
               <MapButton name="DUCT COFFEE LAB" address="東京都澀谷區惠比壽西1-33-18 コート代官山101" />
-              <p className="text-xs text-stone-600 ib ib-train">東急東橫線「代官山」駅 徒步約5分（「中目黑」駅約8分／「惠比壽」駅約15分）</p>
+              <p className="text-xs text-stone-600 ib ib-train">東急東橫線「代官山」站 徒步約5分（「中目黑」站約8分／「惠比壽」站約15分）</p>
               <p className="text-xs text-stone-600 ib ib-clock">10:00〜19:30（L.O. 19:00）・不定休</p>
               <p className="text-xs text-stone-600 ib ib-yen">飲品約 ¥400〜¥660／甜點約 ¥460〜¥500</p>
               <p className="text-xs text-stone-600">📞 03-6455-1204</p>
@@ -428,7 +460,7 @@ export default function DaikanyamaCafePage() {
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
               <span className="text-sm shrink-0">💡</span>
-              <p className="text-xs text-stone-600">距<strong>中目黑駅只要8分鐘</strong>，很適合當作「代官山逛完往中目黑」路線的中繼站</p>
+              <p className="text-xs text-stone-600">距<strong>中目黑站只要8分鐘</strong>，很適合當作「代官山逛完往中目黑」路線的中繼站</p>
             </div>
 
             <div className="flex flex-wrap items-center gap-4">

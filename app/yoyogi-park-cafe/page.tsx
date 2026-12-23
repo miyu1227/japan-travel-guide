@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/yoyogi-park-cafe";
 const OG_IMAGE = "/yoyogi-park-cafe/nephew-1.jpg";
 
 export const metadata: Metadata = {
-  title: "VERVE＆nephew＆Beasty Coffee｜代代木公園咖啡廳3選✅實訪",
+  title: "代代木公園咖啡廳3選｜VERVE COFFEE・nephew✅實訪",
   description:
-    "代代木公園站徒步2〜5分的3間。VERVE 7:00開門、狗狗可進店；nephew手作蛋糕¥600；amadana的Beasty Coffee店內有烘豆機。後2間只收電子支付。",
+    "代代木公園站徒步2〜5分的咖啡廳3選：VERVE COFFEE 7:00開門、狗狗可進店；nephew手作蛋糕¥600；Beasty Coffee有烘豆機。後2間不收現金，附營業時間與怎麼去。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "代代木公園咖啡廳3選｜VERVE COFFEE＆nephew＆Beasty Coffee",
-    description: "代代木公園站徒步2〜5分。狗狗可進店的加州咖啡VERVE、蛋糕擺滿吧台的nephew，和amadana開的Beasty Coffee。",
+    title: "代代木公園咖啡廳3選｜VERVE COFFEE・nephew✅實訪",
+    description: "代代木公園站徒步2〜5分・早上7點就開。帶狗、蛋糕、手沖3選☕",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "VERVE＆nephew＆Beasty Coffee｜代代木公園咖啡廳3選",
-    description: "代代木公園站徒步2〜5分・早上就開的3間咖啡廳☕",
+    title: "代代木公園咖啡廳3選｜VERVE COFFEE・nephew✅實訪",
+    description: "代代木公園站徒步2〜5分・早上7點就開。帶狗、蛋糕、手沖3選☕",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "代代木公園咖啡廳3選｜VERVE COFFEE ROASTERS＆nephew＆Beasty Coffee【實際造訪】",
-  description: "代代木公園站旁的VERVE COFFEE ROASTERS YOYOGI PARK、nephew與Beasty Coffee cafe laboratory。交通、營業時間、付款方式、寵物、甜點價格與座位。",
+  headline: "代代木公園咖啡廳3選｜VERVE COFFEE・nephew✅實訪",
+  description: "代代木公園站徒步2〜5分的咖啡廳3選：VERVE COFFEE 7:00開門、狗狗可進店；nephew手作蛋糕¥600；Beasty Coffee有烘豆機。後2間不收現金，附營業時間與怎麼去。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-10-16T00:00:00+09:00",
-  dateModified: "2026-12-20T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -102,7 +102,7 @@ const faqItems = [
   },
   {
     q: "VERVE COFFEE 代代木公園店怎麼去？",
-    a: "東京Metro千代田線「代々木公園」駅3號出口徒步約3分；小田急線「代々木八幡」駅北口徒步約6分。從代代木公園的參宮橋門・西門走過來也是約3分。地址：東京都澀谷區代々木5-66-5 アルベリ代々木公園1F。",
+    a: "東京Metro千代田線「代々木公園」站3號出口徒步約3分；小田急線「代々木八幡」站北口徒步約6分。從代代木公園的參宮橋門・西門走過來也是約3分。地址：東京都澀谷區代々木5-66-5 アルベリ代々木公園1F。",
   },
   {
     q: "可以帶狗嗎？",
@@ -110,7 +110,7 @@ const faqItems = [
   },
   {
     q: "幾點開？有公休日嗎？",
-    a: "官方網站寫的是每天7:00〜21:00（Everyday）。早上7點就開，逛代代木公園前先來一杯剛好。",
+    a: "官方網站寫的是每天7:00〜21:00（Everyday），也有網站寫到20:00或20:30，晚上去請先確認。早上7點就開，逛代代木公園前先來一杯剛好。",
   },
   {
     q: "可以刷卡嗎？有Wi-Fi和插座嗎？",
@@ -142,7 +142,7 @@ const faqItems = [
   },
   {
     q: "Beasty Coffee 怎麼去？幾點開？",
-    a: "地址：東京都澀谷區富ヶ谷1-19-3。千代田線「代々木公園」駅2號出口徒步約5分；小田急線「代々木八幡」駅徒步約5分；JR原宿站徒步約15分。官網和Instagram寫的營業時間是9:00〜18:00（最後點餐17:30）。",
+    a: "地址：東京都澀谷區富ヶ谷1-19-3。千代田線「代々木公園」站2號出口徒步約5分；小田急線「代々木八幡」站徒步約5分；JR原宿站徒步約15分。官網和Instagram寫的營業時間是9:00〜18:00（最後點餐17:30）。",
   },
   {
     q: "Beasty Coffee 可以付現金嗎？",
@@ -176,9 +176,41 @@ export default function YoyogiParkCafePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          代代木公園咖啡廳3選<br />VERVE COFFEE・nephew・Beasty Coffee，早上就開的公園旁咖啡☕
+          代代木公園咖啡廳3選｜<br />VERVE・nephew☕
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-20</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>代代木公園</strong>散步前後喝一杯，3間都在車站走2〜5分的地方👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🐕 VERVE COFFEE</span>
+              <span className="text-right">早上7:00開・狗狗可進店</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍰 nephew</span>
+              <span className="text-right">8:00〜17:00／19:00〜24:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">☕ Beasty Coffee</span>
+              <span className="text-right">9:00〜18:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💳 付款</span>
+              <span className="text-right">nephew・Beasty不收現金</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 從表參道</span>
+              <span className="text-right">千代田線 約3分・¥180</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 從新宿</span>
+              <span className="text-right">轉1次車 約15分・¥330</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ Beasty是官網（2026年12月）、nephew是店門口看板的時間。VERVE的打烊時間各網站寫20:00〜21:00不一，也有網站寫nephew週一公休，出發前請看Instagram。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -274,8 +306,8 @@ export default function YoyogiParkCafePage() {
             <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都澀谷區代々木5-66-5 アルベリ代々木公園1F</p>
-              <p className="text-xs text-stone-600 ib ib-train">千代田線「代々木公園」駅3號出口 徒步約3分／小田急線「代々木八幡」駅北口 徒步約6分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">7:00〜21:00（官網標示每天營業）</p>
+              <p className="text-xs text-stone-600 ib ib-train">千代田線「代々木公園」站3號出口 徒步約3分／小田急線「代々木八幡」站北口 徒步約6分</p>
+              <p className="text-xs text-stone-600 ib ib-clock">7:00〜21:00（官網標示每天營業・也有網站寫到20:00或20:30）</p>
               <p className="text-xs text-stone-600 ib ib-yen">磅蛋糕一片¥880（店內標示）</p>
               <p className="text-xs text-stone-600">💳 現金・信用卡・電子錢包・QR碼支付（PayPay等）</p>
               <p className="text-xs text-stone-600">🐕 狗狗店內・露台都OK／全席禁菸</p>
@@ -464,7 +496,7 @@ export default function YoyogiParkCafePage() {
             <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都澀谷區富ヶ谷1-19-3</p>
-              <p className="text-xs text-stone-600 ib ib-train">千代田線「代々木公園」駅2號出口 徒步約5分／小田急線「代々木八幡」駅 徒步約5分／JR「原宿」駅 徒步約15分</p>
+              <p className="text-xs text-stone-600 ib ib-train">千代田線「代々木公園」站2號出口 徒步約5分／小田急線「代々木八幡」站 徒步約5分／JR「原宿」站 徒步約15分</p>
               <p className="text-xs text-stone-600 ib ib-clock">9:00〜18:00（最後點餐17:30・官網標示）</p>
               <p className="text-xs text-stone-600 ib ib-yen">手沖咖啡¥600、可可蛋塔¥450（2024年採訪時）</p>
               <p className="text-xs text-stone-600">💳 <strong>完全無現金：只收電子支付，不收現金</strong></p>
@@ -513,7 +545,7 @@ export default function YoyogiParkCafePage() {
           <ul className="space-y-2 text-sm text-stone-600">
             <li>✅ <strong>早上7點開門</strong>，可以當作代代木公園散步的第一站</li>
             <li>✅ 店在公園的<strong>參宮橋門・西門</strong>這一側，不是原宿站那一側——從原宿過來的話要穿過整個公園</li>
-            <li>✅ 搭千代田線坐到「<strong>代々木公園</strong>」駅最近；小田急線的「代々木八幡」駅也走得到</li>
+            <li>✅ 搭千代田線坐到「<strong>代々木公園</strong>」站最近；小田急線的「代々木八幡」站也走得到</li>
             <li>✅ 帶狗旅行的人很少找得到<strong>店內也能進</strong>的咖啡廳，這裡是少數之一🐕</li>
             <li>✅ 想用電腦的話記得坐 VERVE 的<strong>店內</strong>，插座只有店內有，而且<strong>沒有Wi-Fi</strong></li>
             <li>✅ nephew 和 Beasty Coffee 都<strong>不收現金</strong>，出門前確認手機支付或信用卡能用📱</li>

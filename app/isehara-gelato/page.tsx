@@ -12,9 +12,9 @@ const PAGE_URL = "https://www.japantrippicks.com/isehara-gelato";
 const OG_IMAGE = "/isehara-gelato/meguri-1.jpg";
 
 export const metadata: Metadata = {
-  title: "伊勢原義式冰淇淋｜石田牧場めぐり・牧場直送✅實訪",
+  title: "伊勢原石田牧場義式冰淇淋｜¥360起・交通・公休日✅實訪",
   description:
-    "神奈川伊勢原必吃義式冰淇淋「石田牧場のジェラート屋 めぐり」！從牧場直送的新鮮牛奶製作的人氣ジェラート，CP值超高的隱藏甜點名店。附交通方式・推薦口味・價格。台灣・香港旅客必看！",
+    "伊勢原的牧場直營冰淇淋「石田牧場のジェラート屋 めぐり」：迷你¥360、單球¥450。10:30〜17:00、週一二公休，12/28〜1/5休息。新宿搭小田急線54分，再搭計程車約10分。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "伊勢原義式冰淇淋推薦｜石田牧場めぐり・神奈川人氣甜點",
-    description: "神奈川伊勢原必吃！牧場直送牛奶的人氣義式冰淇淋。附交通・推薦口味・價格。",
+    title: "伊勢原石田牧場義式冰淇淋｜¥360起・交通・公休日✅實訪",
+    description: "牧場直營的牛奶冰淇淋¥360起。新宿搭小田急線54分🍦",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "伊勢原義式冰淇淋推薦｜石田牧場めぐり",
-    description: "神奈川伊勢原必吃！牧場直送的人氣ジェラート🍦",
+    title: "伊勢原石田牧場義式冰淇淋｜¥360起・交通・公休日✅實訪",
+    description: "牧場直營的牛奶冰淇淋¥360起。新宿搭小田急線54分🍦",
     images: [OG_IMAGE],
   },
 };
@@ -47,14 +47,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "伊勢原義式冰淇淋推薦｜石田牧場めぐり・神奈川人氣甜點【實際造訪】",
-  description: "神奈川伊勢原必吃義式冰淇淋「石田牧場のジェラート屋 めぐり」。牧場直送的人氣ジェラート。",
+  headline: "伊勢原石田牧場義式冰淇淋｜¥360起・交通・公休日✅實訪",
+  description: "伊勢原的牧場直營冰淇淋「石田牧場のジェラート屋 めぐり」：迷你¥360、單球¥450。10:30〜17:00、週一二公休，12/28〜1/5休息。新宿搭小田急線54分，再搭計程車約10分。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-07-21T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -63,14 +63,14 @@ const breadcrumbJsonLd = {
   "@type": "BreadcrumbList",
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "首頁", item: "https://www.japantrippicks.com" },
-    { "@type": "ListItem", position: 2, name: "伊勢原ジェラート推薦", item: PAGE_URL },
+    { "@type": "ListItem", position: 2, name: "伊勢原冰淇淋推薦", item: PAGE_URL },
   ],
 };
 
 const photos = ["/isehara-gelato/meguri-1.jpg", "/isehara-gelato/meguri-2.jpg", "/isehara-gelato/meguri-3.jpg"];
 
 const relatedLinks = [
-  { href: "/daikanyama-cafe", label: "☕ 代官山咖啡廳推薦2選｜東京必去義式烘焙＆高級甜點", desc: "米蘭PRINCI＆星級甜點DOLCE TACUBO" },
+  { href: "/daikanyama-cafe", label: "☕ 代官山咖啡廳推薦4選｜義式烘焙・甜點・可頌", desc: "米蘭PRINCI＆星級甜點DOLCE TACUBO" },
   { href: "/nakameguro-cafe", label: "☕ 中目黑咖啡廳推薦｜星巴克臻選東京烘焙工坊", desc: "隈研吾建築・目黑川賞櫻聖地" },
   { href: "/hakone", label: "🚃 箱根一日遊推薦｜從東京搭浪漫特快出發", desc: "美術館・足湯・神社・甜點" },
 ];
@@ -86,7 +86,7 @@ export default function IseharaGelatoPage() {
         <div className="max-w-2xl xl:max-w-[920px] mx-auto px-4 h-14 flex items-center gap-3">
           <Link href="/" className="text-stone-500 hover:text-stone-800 text-sm">← 返回</Link>
           <span className="text-stone-300">|</span>
-          <span className="text-sm font-semibold text-stone-700 truncate">伊勢原ジェラート推薦</span>
+          <span className="text-sm font-semibold text-stone-700 truncate">伊勢原冰淇淋推薦</span>
         </div>
       </header>
 
@@ -94,30 +94,62 @@ export default function IseharaGelatoPage() {
 
         {/* Badge */}
         <div className="mb-4 flex items-center gap-2 flex-wrap">
-          <span className="bg-pink-100 text-pink-700 border border-pink-300 text-xs font-semibold px-3 py-1 rounded-full">🍦 ジェラート</span>
+          <span className="bg-pink-100 text-pink-700 border border-pink-300 text-xs font-semibold px-3 py-1 rounded-full">🍦 冰淇淋</span>
           <span className="bg-blue-50 text-blue-600 border border-blue-200 text-xs font-semibold px-3 py-1 rounded-full">📍 神奈川・伊勢原</span>
           <span className="bg-green-50 text-green-600 border border-green-200 text-xs font-semibold px-3 py-1 rounded-full">✅ 實際造訪</span>
         </div>
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          伊勢原義式冰淇淋推薦｜<br />石田牧場めぐり・神奈川人氣甜點🍦
+          伊勢原義式冰淇淋｜<br />石田牧場めぐり¥360起🍦
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-07-21</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>伊勢原的石田牧場</strong>直營冰淇淋店，用自家牧場的牛奶做👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍦 價格</span>
+              <span className="text-right">迷你¥360・單球¥450・雙球¥630</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕥 時間</span>
+              <span className="text-right">10:30〜17:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📅 公休</span>
+              <span className="text-right">週一・二（遇假日營業）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎍 年末年始</span>
+              <span className="text-right">12/28〜1/5休息</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 從新宿</span>
+              <span className="text-right">小田急線 約54分・¥610</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚕 從伊勢原站</span>
+              <span className="text-right">開車約10分</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 官網資訊（2026年12月查詢）。年末年始的休息日是官網月曆上的日期。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
-          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">從東京出發約1小時！隱藏版牧場ジェラート名店</h2>
+          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">新宿出發約1小時！牧場直營的義式冰淇淋</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
-            <strong>伊勢原</strong>位於神奈川縣中部，從新宿搭小田急線約60分就能抵達🚃 是一個被大山環繞、保留豐富自然的小城鎮，當地人常來這裡享受悠閒散步和美食。
+            <strong>伊勢原</strong>位於神奈川縣中部，從新宿搭小田急線約54分（¥610）就能抵達🚃 是一個被大山環繞、保留豐富自然的小城鎮，當地人常來這裡享受悠閒散步和美食。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            這次推薦（推介）的<strong>「石田牧場のジェラート屋 めぐり」</strong>是當地人氣No.1的<strong>義式冰淇淋（雪糕）專門店</strong>🍦 直接設在牧場旁邊，使用每天現擠的<strong>新鮮牛奶</strong>製作的ジェラート，濃郁香醇、CP值超高。是來神奈川旅遊絕對不能錯過的隱藏甜點（甜品）名店✨
+            這次推薦（推介）的<strong>「石田牧場のジェラート屋 めぐり」</strong>是當地人氣No.1的<strong>義式冰淇淋（雪糕）專門店</strong>🍦 由當地3代經營的石田牧場直營，冰淇淋<strong>100%使用自家牧場的牛奶</strong>，濃郁香醇、CP值超高。是來神奈川旅遊絕對不能錯過的隱藏甜點（甜品）名店✨
           </p>
         </section>
 
         {/* Shop */}
-        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">神奈川ジェラート推薦（持續更新中）</h2>
+        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">神奈川冰淇淋推薦（持續更新中）</h2>
 
         <section className="bg-white rounded-3xl border border-stone-100 shadow-sm overflow-hidden mb-8 card-split">
           <div className="photo-strip">
@@ -145,13 +177,13 @@ export default function IseharaGelatoPage() {
             </div>
 
             <p className="text-sm text-stone-600 leading-relaxed mb-3">
-              神奈川伊勢原<strong>石田牧場</strong>直營的義式冰淇淋專門店🐄 使用每天從旁邊牧場現擠的<strong>低溫殺菌生牛奶</strong>製作，從牛奶到成品全程自家把關。店內常時備有<strong>10種以上</strong>口味，依季節變換，每次造訪都有新發現。
+              神奈川伊勢原<strong>石田牧場</strong>直營的義式冰淇淋專門店🐄 <strong>100%使用石田牧場的牛奶</strong>製作，從牛奶到成品全程自家把關。店內常時備有<strong>10種以上</strong>口味，依季節變換，每次造訪都有新發現。
             </p>
 
             <div className="bg-pink-50 border border-pink-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-pink-600 mb-1">✨ 推薦給旅客的理由</p>
               <p className="text-sm text-stone-600 leading-relaxed">
-                <strong>從牧場到杯子只要幾步路</strong>的超新鮮ジェラート，這種體驗在城市裡絕對吃不到！招牌的<strong>「ミルク（牛乳）」</strong>口味，能完整品嚐到牛奶的甘甜與濃郁🥛 還有用當地水果做的季節限定口味、抹茶、巧克力等。迷你¥360、單球¥450起就能品嚐，CP值爆表💰
+                用<strong>自家牧場的牛奶</strong>做的冰淇淋，這種新鮮在城市裡很難吃到！招牌的<strong>「ミルク（牛乳）」</strong>口味，能完整品嚐到牛奶的甘甜與濃郁🥛 還有用當地水果做的季節限定口味、抹茶、巧克力等。迷你¥360、單球¥450起就能品嚐，CP值爆表💰
               </p>
             </div>
 
@@ -174,12 +206,12 @@ export default function IseharaGelatoPage() {
 
             <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
-              <p className="text-xs text-stone-600 ib ib-pin">神奈川縣伊勢原市小稻葉2330</p>
-              <MapButton name="石田牧場のジェラート屋 めぐり" address="神奈川縣伊勢原市小稻葉2330" />
-              <p className="text-xs text-stone-600 ib ib-train">小田急線「伊勢原」駅搭計程車（的士）約15分／開車約20分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">11:00〜17:00（週一・週二公休／冬季變動）</p>
+              <p className="text-xs text-stone-600 ib ib-pin">神奈川縣伊勢原市上谷777</p>
+              <MapButton name="石田牧場のジェラート屋 めぐり" address="神奈川縣伊勢原市上谷777" />
+              <p className="text-xs text-stone-600 ib ib-train">小田急線「伊勢原」站搭計程車（的士）約10分／神奈中巴士「大田小學校」站下車徒步約15分</p>
+              <p className="text-xs text-stone-600 ib ib-clock">10:30〜17:00（週一・週二公休，遇假日營業／12/28〜1/5休息）</p>
               <p className="text-xs text-stone-600 ib ib-yen">迷你 ¥360／單球 ¥450／雙球 ¥630／三球 ¥750</p>
-              <p className="text-xs text-stone-600">🅿️ 免費停車場有</p>
+              <p className="text-xs text-stone-600">🅿️ 有停車場（14台）</p>
             </div>
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
@@ -230,7 +262,7 @@ export default function IseharaGelatoPage() {
             <div className="flex gap-3">
               <span className="text-pink-400 font-black text-sm shrink-0">▸</span>
               <div>
-                <p className="text-sm font-bold text-stone-700">箱根（電車約30分）</p>
+                <p className="text-sm font-bold text-stone-700">箱根方向（到小田原電車約32〜35分・¥390）</p>
                 <p className="text-xs text-stone-500 leading-relaxed">從伊勢原搭小田急線到箱根方向串連，可安排箱根一日遊。</p>
               </div>
             </div>
@@ -251,7 +283,7 @@ export default function IseharaGelatoPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 從新宿要怎麼去？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                從<strong>新宿駅</strong>搭小田急線（急行或快速急行）約1小時到「伊勢原」駅。單程約¥700。<strong>浪漫特快「Romancecar」</strong>約50分，比較快但需要指定席票。
+                從<strong>新宿站</strong>搭小田急線快速急行約54分到「伊勢原」站，不用轉車，單程¥610。
               </p>
             </div>
             <div>
@@ -269,7 +301,7 @@ export default function IseharaGelatoPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 需要租車嗎？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                伊勢原駅有<strong>公車（巴士）</strong>可到各景點，不強制需要租車。但如果想深入牧場、農場多處遊覽，租車會更彈性。伊勢原駅有Times Car等租車服務。
+                伊勢原站有<strong>公車（巴士）</strong>可到各景點，不強制需要租車。但如果想深入牧場、農場多處遊覽，租車會更彈性。伊勢原站有Times Car等租車服務。
               </p>
             </div>
           </div>
@@ -279,19 +311,19 @@ export default function IseharaGelatoPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">伊勢原旅行小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 從新宿搭小田急線到伊勢原約<strong>60分鐘</strong>，當天來回剛剛好</li>
+            <li>✅ 從新宿搭小田急線到伊勢原約<strong>54分鐘</strong>，當天來回剛剛好</li>
             <li>✅ 從伊勢原站到牧場較遠，建議<strong>計程車或自駕</strong>🚗</li>
             <li>✅ 同日可順遊<strong>大山阿夫利神社</strong>（搭纜車賞景）</li>
             <li>✅ 平日比較不擠，假日中午過後人會變多</li>
-            <li>✅ 冬季營業時間可能調整，出發前查Instagram確認</li>
+            <li>✅ <strong>週一・二公休</strong>，12/28〜1/5也休息，出發前看一下官網月曆</li>
           </ul>
         </section>
 
         {/* ぽやぴよ */}
         <div className="bg-white rounded-3xl border border-yellow-200 shadow-sm p-6 mb-10">
           <p className="text-sm text-stone-600 leading-relaxed mb-4">
-            從新鮮牛奶到杯子裡只要幾步路——這就是只有牧場直營才能體驗的滋味✨<br />
-            來神奈川旅遊，絕對要把這間隱藏版ジェラート名店排進行程！
+            自家牧場的牛奶直接做成冰淇淋——這就是牧場直營才有的滋味✨<br />
+            來神奈川旅遊，絕對要把這間隱藏版冰淇淋名店排進行程！
           </p>
           <div className="flex items-start gap-3 bg-yellow-50 border border-yellow-200 rounded-2xl p-4">
             <div className="text-3xl shrink-0">🐥</div>

@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/gakugeidaigaku-cafe";
 const OG_IMAGE = "/gakugeidaigaku-cafe/bubbles-1.jpg";
 
 export const metadata: Metadata = {
-  title: "學藝大學咖啡廳推薦｜Bubbles Chill✅實訪",
+  title: "學藝大學咖啡廳推薦｜Bubbles Chill早上8點開✅實訪",
   description:
-    "學藝大學站徒步4分的極簡咖啡廳「Bubbles Chill」。招牌是酪梨鮮蝦開放式吐司與精品咖啡，早上8點就開門。附交通・營業時間・價位。",
+    "學藝大學站徒步4分的Bubbles Chill：早上8點開門，招牌是酪梨鮮蝦開放式吐司與精品咖啡，約¥1,000〜2,000。澀谷搭東急東橫線6〜8分・¥180，附平日與週末營業時間。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "學藝大學咖啡廳推薦｜Bubbles Chill・酪梨鮮蝦開放式吐司",
-    description: "東急東橫線上的隱藏咖啡廳！酪梨鮮蝦開放式吐司與精品咖啡，早上8點開門。",
+    title: "學藝大學咖啡廳推薦｜Bubbles Chill早上8點開✅實訪",
+    description: "澀谷搭車6〜8分。早上8點開門，酪梨鮮蝦開放式吐司與精品咖啡☕",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "學藝大學咖啡廳推薦｜Bubbles Chill",
-    description: "酪梨鮮蝦開放式吐司與精品咖啡，東急東橫線上的極簡咖啡廳☕",
+    title: "學藝大學咖啡廳推薦｜Bubbles Chill早上8點開✅實訪",
+    description: "澀谷搭車6〜8分。早上8點開門，酪梨鮮蝦開放式吐司與精品咖啡☕",
     images: [OG_IMAGE],
   },
 };
@@ -49,14 +49,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "學藝大學咖啡廳推薦｜Bubbles Chill・酪梨鮮蝦開放式吐司與精品咖啡【實際造訪】",
-  description: "學藝大學必去咖啡廳「Bubbles Chill」完整介紹。酪梨鮮蝦開放式吐司、精品咖啡，早上8點開門的極簡空間。",
+  headline: "學藝大學咖啡廳推薦｜Bubbles Chill早上8點開✅實訪",
+  description: "學藝大學站徒步4分的Bubbles Chill：早上8點開門，招牌是酪梨鮮蝦開放式吐司與精品咖啡，約¥1,000〜2,000。澀谷搭東急東橫線6〜8分・¥180，附平日與週末營業時間。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-09-03T00:00:00+09:00",
-  dateModified: "2026-09-03T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -76,16 +76,16 @@ const photos = [
 
 const relatedLinks = [
   { href: "/nakameguro-cafe", label: "☕ 中目黑咖啡廳推薦2選｜星巴克臻選・世界冠軍拉花", desc: "隈研吾建築・拉花世界冠軍的STREAMER" },
-  { href: "/daikanyama-cafe", label: "☕ 代官山咖啡廳推薦3選｜義式烘焙・高級甜點・法式可頌", desc: "PRINCI・DOLCE TACUBO・Doré" },
+  { href: "/daikanyama-cafe", label: "☕ 代官山咖啡廳推薦4選｜麵包・可頌・甜點", desc: "PRINCI・DOLCE TACUBO・Doré" },
   { href: "/ikejiri-cafe", label: "🍓 池尻大橋咖啡廳推薦｜UN LIVRE・法式甜點名店", desc: "當季水果蛋糕＆寵物友善露台座位" },
 ];
 
 const faqItems = [
-  { q: "從澀谷過去要多久？", a: "東急東橫線從澀谷搭急行到「學藝大學」駅約6〜7分鐘（各停約10分鐘），出站後徒步約4分。是很好插進東京行程的一站。" },
-  { q: "早餐時段可以去嗎？", a: "可以。平日早上8點、週末早上9點就開門，是這一帶少見的早開咖啡廳。想安靜吃早餐的話，平日開店後的時段最舒服。" },
+  { q: "從澀谷過去要多久？", a: "東急東橫線從澀谷搭急行到「學藝大學」站約6〜7分鐘（各停約8分鐘・¥180），出站後徒步約4分。是很好插進東京行程的一站。" },
+  { q: "早餐時段可以去嗎？", a: "可以。每天早上8點就開門，是這一帶少見的早開咖啡廳。想安靜吃早餐的話，平日開店後的時段最舒服。" },
   { q: "一個人大概要花多少？", a: "整體預算約¥1,000〜¥2,000。開放式吐司約¥900起，再加一杯咖啡差不多就是這個範圍。" },
   { q: "有什麼必點的？", a: "開放式吐司（オープンサンド）。我們點了酪梨鮮蝦與鮮蝦奶油起司兩種，麵包烤得酥脆、料鋪得很滿，配上蒔蘿與粉紅胡椒，賣相和味道都很好。" },
-  { q: "晚上也有營業嗎？", a: "有，平日到22點、週末到23點，晚上也供應酒精飲料。白天是咖啡廳、晚上轉成小酒館的用法。營業時間可能調整，出發前建議先看官方IG。" },
+  { q: "晚上也有營業嗎？", a: "週五・週六開到22點，晚上也供應酒精飲料。週一〜四到18:30、週日到18:00就結束。營業時間可能調整，出發前建議先看官方IG。" },
 ];
 
 export default function GakugeidaigakuCafePage() {
@@ -114,9 +114,41 @@ export default function GakugeidaigakuCafePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          學藝大學咖啡廳推薦｜Bubbles Chill<br />酪梨鮮蝦開放式吐司・早餐咖啡☕
+          學藝大學咖啡廳推薦｜<br />Bubbles Chill早上8點開☕
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-03</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">想在<strong>學藝大學</strong>吃早餐，車站走4分的Bubbles Chill早上8點就開👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕗 週一〜四</span>
+              <span className="text-right">8:00〜18:30</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍸 週五・六</span>
+              <span className="text-right">8:00〜22:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📅 週日</span>
+              <span className="text-right">8:00〜18:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥑 必點</span>
+              <span className="text-right">酪梨鮮蝦開放式吐司</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💴 預算</span>
+              <span className="text-right">約¥1,000〜2,000</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 從澀谷</span>
+              <span className="text-right">東急東橫線 6〜8分・¥180</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 時間是店家官方Threads的資訊（2026年12月查詢），出發前請再看一次。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -184,7 +216,7 @@ export default function GakugeidaigakuCafePage() {
               <ul className="text-xs text-stone-600 space-y-1.5">
                 <li><strong>早餐・早午餐</strong>：開放式吐司＋咖啡，約¥1,500〜¥2,000</li>
                 <li><strong>下午茶</strong>：咖啡或抹茶拿鐵，配起司蛋糕、法式吐司</li>
-                <li><strong>晚上</strong>：也供應酒精飲料，可以當小酒館用</li>
+                <li><strong>週五・六晚上</strong>：也供應酒精飲料，可以當小酒館用</li>
                 <li>開放式吐司約 ¥900 起（價格以店頭菜單為準）</li>
               </ul>
             </div>
@@ -193,8 +225,8 @@ export default function GakugeidaigakuCafePage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都目黑區中央町2-37-2 クーカイ・テラス学芸大学 1F</p>
               <MapButton name="Bubbles Chill" address="東京都目黑區中央町2-37-2 クーカイ・テラス学芸大学 1F" />
-              <p className="text-xs text-stone-600 ib ib-train">東急東橫線「學藝大學」駅 徒步約4分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">平日 8:00〜22:00／週末 9:00〜23:00（時間可能調整，請以官方IG為準）</p>
+              <p className="text-xs text-stone-600 ib ib-train">東急東橫線「學藝大學」站 徒步約4分</p>
+              <p className="text-xs text-stone-600 ib ib-clock">週一〜四 8:00〜18:30／週五・六 8:00〜22:00／週日 8:00〜18:00（官方Threads・時間可能調整）</p>
               <p className="text-xs text-stone-600 ib ib-yen">一人約 ¥1,000〜¥2,000</p>
               <p className="text-xs text-stone-600">📞 03-6303-1824</p>
             </div>
@@ -220,7 +252,7 @@ export default function GakugeidaigakuCafePage() {
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">學藝大學咖啡散步小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
             <li>✅ 東急東橫線<strong>急行有停</strong>學藝大學，從澀谷約6〜7分鐘</li>
-            <li>✅ 平日8點開門，很適合當作一天的第一站，吃完再往澀谷或自由之丘</li>
+            <li>✅ 每天8點開門，很適合當作一天的第一站，吃完再往澀谷或自由之丘</li>
             <li>✅ 車站兩側是長長的商店街，吃完可以順著逛麵包店與雜貨小店🛍️</li>
             <li>✅ 同一條東橫線上的<strong>中目黑・代官山</strong>都在幾站內，可以串成一日咖啡路線</li>
             <li>✅ 店面很低調，用地圖導航到「クーカイ・テラス学芸大学」比較不會迷路</li>

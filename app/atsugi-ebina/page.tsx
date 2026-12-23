@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/atsugi-ebina";
 const OG_IMAGE = "/atsugi-ebina/atsugicoffee-1.jpg";
 
 export const metadata: Metadata = {
-  title: "ATSUGI COFFEE・楊國福麻辣燙｜本厚木海老名3間✅實訪",
+  title: "本厚木・海老名美食3間｜楊國福麻辣燙・布丁咖啡✅實訪",
   description:
-    "本厚木站徒步5分的ATSUGI COFFEE（布丁¥600）、北口的楊國福麻辣燙（100g¥400）、海老名LaLaport的Aloha Table。小田急沿線3間，附營業時間與付款方式。",
+    "本厚木・海老名在新宿搭小田急線43〜47分、¥520的地方。楊國福麻辣燙100g¥400、ATSUGI COFFEE布丁¥600、LaLaport海老名的Aloha Table。附營業時間與付款方式。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "本厚木・海老名美食3間｜ATSUGI COFFEE、Aloha Table、楊國福麻辣燙",
-    description: "小田急線上、新宿出發約1小時。自家農園咖啡與布丁、夏威夷料理、秤重的麻辣燙。",
+    title: "本厚木・海老名美食3間｜楊國福麻辣燙・布丁咖啡✅實訪",
+    description: "新宿搭小田急線43〜47分。麻辣燙・硬布丁・夏威夷料理3間🍜",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "本厚木・海老名美食3間｜ATSUGI COFFEE・楊國福麻辣燙",
-    description: "自家農園咖啡與布丁、夏威夷料理、秤重的麻辣燙☕🌺🍜",
+    title: "本厚木・海老名美食3間｜楊國福麻辣燙・布丁咖啡✅實訪",
+    description: "新宿搭小田急線43〜47分。麻辣燙・硬布丁・夏威夷料理3間🍜",
     images: [OG_IMAGE],
   },
 };
@@ -49,14 +49,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "本厚木・海老名美食3間｜ATSUGI COFFEE、Aloha Table LaLaport海老名、楊國福麻辣燙 本厚木店【實際造訪】",
-  description: "小田急線本厚木・海老名的3間店。ATSUGI COFFEE 的布丁與咖啡、Aloha Table 的夏威夷料理、楊國福麻辣燙的秤重點法，附價格、營業時間與付款方式。",
+  headline: "本厚木・海老名美食3間｜楊國福麻辣燙・布丁咖啡✅實訪",
+  description: "本厚木・海老名在新宿搭小田急線43〜47分、¥520的地方。楊國福麻辣燙100g¥400、ATSUGI COFFEE布丁¥600、LaLaport海老名的Aloha Table。附營業時間與付款方式。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-10-02T00:00:00+09:00",
-  dateModified: "2026-10-02T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -88,13 +88,12 @@ const P = "/atsugi-ebina";
 
 // Aloha Table ららぽーと海老名のメニュー（グルメサイト掲載の価格）
 const alohaMenu = [
-  { zh: "Premium Loco Moco（1肉排×1蛋）", jp: "プレミアム・ロコモコ", price: "¥1,280" },
-  { zh: "威基基風 Loco Moco（2肉排×2蛋）", jp: "ワイキキスタイル プレミアム・ロコモコ", price: "¥1,980" },
-  { zh: "北岸蒜味蝦飯", jp: "ノースショア・ガーリックシュリンプ プレート", price: "¥1,580" },
-  { zh: "鮪魚酪梨 Poke 丼", jp: "マグロとアボカドのポキ丼", price: "¥1,380" },
-  { zh: "百香果奶油鬆餅", jp: "リリコイバター パンケーキ", price: "¥825" },
-  { zh: "巴西莓果碗（莓果）", jp: "アサイーボウル ベリーベリー", price: "¥1,080" },
-  { zh: "兒童 Loco Moco", jp: "キッズ・ロコモコ", price: "¥550" },
+  { zh: "Premium Loco Moco（1肉排×1蛋）", jp: "プレミアム・ロコモコ", price: "¥1,520" },
+  { zh: "威基基風 Loco Moco（2肉排×2蛋）", jp: "ワイキキスタイル プレミアム・ロコモコ", price: "¥2,070" },
+  { zh: "北岸蒜味蝦飯", jp: "ノースショア・ガーリックシュリンプ プレート", price: "¥1,700" },
+  { zh: "鮪魚酪梨 Poke 丼", jp: "マグロとアボカドのポキ丼", price: "¥1,630" },
+  { zh: "夏威夷風炸雞飯", jp: "モチコ・フライドチキン プレート", price: "¥1,520" },
+  { zh: "兒童 Loco Moco", jp: "キッズ・ロコモコ", price: "¥650" },
 ];
 
 const spots: Spot[] = [
@@ -122,7 +121,7 @@ const spots: Spot[] = [
     info: (
       <>
         <p className="text-xs text-stone-600 ib ib-pin">神奈川縣厚木市中町3-3-9 アーバンプラザ 1F</p>
-        <p className="text-xs text-stone-600 ib ib-train">小田急線「本厚木」駅 徒步約5分</p>
+        <p className="text-xs text-stone-600 ib ib-train">小田急線「本厚木」站 徒步約5分</p>
         <p className="text-xs text-stone-600 ib ib-clock">8:00〜20:00／公休：週一</p>
         <p className="text-xs text-stone-600 ib ib-yen">一人約 ¥600〜¥1,500</p>
         <p className="text-xs text-stone-600">⏱️ 建議預留約30分〜1小時</p>
@@ -161,7 +160,7 @@ const spots: Spot[] = [
         LaLaport 本身就是很好逛的商場，<strong>買完東西直接上4樓吃飯</strong>最省事。店內空間寬、桌距大，帶小孩或提著購物袋都坐得舒服；而且<strong>可以先在網路上訂位</strong>，週末不用在門口乾等。
       </>
     ),
-    tags: ["🌺 夏威夷料理", "🍳 Loco Moco ¥1,280起", "🥞 鬆餅・巴西莓果碗", "👶 有兒童餐", "🛍️ LaLaport 4樓"],
+    tags: ["🌺 夏威夷料理", "🍳 Loco Moco ¥1,520起", "🥞 鬆餅・巴西莓果碗", "👶 有兒童餐", "🛍️ LaLaport 4樓"],
     extra: (
       <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 mb-3">
         <p className="text-xs font-bold text-amber-700 mb-2">🍽️ Aloha Table 的菜單與價錢（一部分）</p>
@@ -175,15 +174,15 @@ const spots: Spot[] = [
           ))}
         </ul>
         <p className="text-[11px] text-stone-500 leading-relaxed mt-2 pt-2 border-t border-amber-200">
-          ※ 餐廳資訊網站刊載的價格，可能調整，請以店頭菜單為準。
+          ※ Hot Pepper刊載的價格（2026年12月更新），可能調整，請以店頭菜單為準。
         </p>
       </div>
     ),
     info: (
       <>
         <p className="text-xs text-stone-600 ib ib-pin">神奈川縣海老名市扇町13-1 LaLaport海老名 4F</p>
-        <p className="text-xs text-stone-600 ib ib-train">小田急線・相鐵線・JR相模線「海老名」駅 徒步約5分</p>
-        <p className="text-xs text-stone-600 ib ib-clock">平日 11:00〜21:00／週末・假日 11:00〜22:00／無休</p>
+        <p className="text-xs text-stone-600 ib ib-train">小田急線・相鐵線・JR相模線「海老名」站 徒步約5分</p>
+        <p className="text-xs text-stone-600 ib ib-clock">平日 11:00〜21:00／週末・假日 11:00〜22:00／無休（12/31 11:00〜18:00・1/1 11:00〜20:00）</p>
         <p className="text-xs text-stone-600 ib ib-yen">一人約 ¥1,300〜¥2,500</p>
         <p className="text-xs text-stone-600">📅 可訂位（官網・TableCheck）</p>
         <p className="text-xs text-stone-600">💳 官網列出可用 PayPay・樂天Pay・d払い・au PAY・メルペイ</p>
@@ -226,7 +225,7 @@ const spots: Spot[] = [
     info: (
       <>
         <p className="text-xs text-stone-600 ib ib-pin">神奈川縣厚木市中町2-1-18 TRUNK本厚木 1F</p>
-        <p className="text-xs text-stone-600 ib ib-train">小田急線「本厚木」駅 北口 徒步約3分</p>
+        <p className="text-xs text-stone-600 ib ib-train">小田急線「本厚木」站 北口 徒步約3分</p>
         <p className="text-xs text-stone-600 ib ib-clock">11:00〜21:30</p>
         <p className="text-xs text-stone-600 ib ib-yen">一人約 ¥1,000〜¥2,000（夾約300〜450g的情況）</p>
         <p className="text-xs text-stone-600">📅 不接受訂位</p>
@@ -237,7 +236,6 @@ const spots: Spot[] = [
       <>料是<strong>秤重</strong>算錢，丸子、年糕、吸了水的豆製品都很重，不知不覺就超過預算——第一次先夾少一點，看到金額再決定下次的量</>
     ),
     links: [
-      { href: "https://www.daitengen-jp.com/%E6%A5%8A%E5%9B%BD%E7%A6%8F%E9%BA%BB%E8%BE%A3%E6%B9%AF/", label: "🔗 楊國福麻辣燙（日本營運公司官網）" },
       { href: "https://tabelog.com/kanagawa/A1408/A140802/14103745/", label: "🍴 食べログ" },
       { href: "https://www.google.com/maps/search/?api=1&query=%E6%A5%8A%E5%9B%BD%E7%A6%8F%E3%83%9E%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%BF%E3%83%B3+%E6%9C%AC%E5%8E%9A%E6%9C%A8%E5%BA%97", label: "🗺️ Google 地圖" },
     ],
@@ -253,7 +251,7 @@ const relatedLinks = [
 const faqItems = [
   {
     q: "本厚木、海老名在哪裡？從東京怎麼去？",
-    a: "兩站都在神奈川縣、小田急小田原線上。從新宿搭快速急行，到海老名約45分鐘、到本厚木約50分鐘，兩站之間只隔一站快速急行、約4分鐘。去箱根或伊勢原的路上會經過，可以順路下車吃一餐。",
+    a: "兩站都在神奈川縣、小田急小田原線上。從新宿搭快速急行，到海老名約43分鐘、到本厚木約47分鐘，票價都是¥520，兩站之間只隔一站快速急行、約4分鐘。去箱根或伊勢原的路上會經過，可以順路下車吃一餐。",
   },
   {
     q: "ATSUGI COFFEE 幾點開？有什麼必點？",
@@ -273,7 +271,7 @@ const faqItems = [
   },
   {
     q: "Loco Moco（ロコモコ）是什麼？",
-    a: "夏威夷的家常料理：白飯上放漢堡排和半熟荷包蛋，淋上肉汁醬。Aloha Table 的 Premium Loco Moco 是¥1,280，肉排和蛋都加倍的威基基風是¥1,980。",
+    a: "夏威夷的家常料理：白飯上放漢堡排和半熟荷包蛋，淋上肉汁醬。Aloha Table 的 Premium Loco Moco 是¥1,520，肉排和蛋都加倍的威基基風是¥2,070（Hot Pepper・2026年12月）。",
   },
 ];
 
@@ -303,15 +301,43 @@ export default function AtsugiEbinaPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          本厚木・海老名美食3間<br />ATSUGI COFFEE・Aloha Table・楊國福麻辣燙🍮
+          本厚木・海老名美食3間｜<br />麻辣燙・布丁・夏威夷料理🍮
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-10-02</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">去箱根會經過的<strong>本厚木・海老名</strong>，中途下車就能吃到這3間👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🌶️ 楊國福麻辣燙</span>
+              <span className="text-right">100g¥400・11:00〜21:30</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍮 ATSUGI COFFEE</span>
+              <span className="text-right">布丁¥600・8:00〜20:00・週一休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍳 Aloha Table</span>
+              <span className="text-right">Loco Moco ¥1,520起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 從新宿</span>
+              <span className="text-right">小田急線 43〜47分・¥520</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎍 Aloha年末年始</span>
+              <span className="text-right">12/31到18:00・1/1到20:00</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月查詢。麻辣燙不能刷卡，食べログ寫只有PayPay和現金。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">小田急線上、去箱根會經過的兩站</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
-            <strong>本厚木</strong>和<strong>海老名</strong>都在神奈川縣、從新宿搭<strong>小田急線</strong>約45〜50分鐘的地方🚃 觀光客通常只是搭車經過，但這兩站其實是當地人週末吃飯逛街的地方：海老名有大型商場 LaLaport，本厚木站前則是餐廳密集的商店街。
+            <strong>本厚木</strong>和<strong>海老名</strong>都在神奈川縣、從新宿搭<strong>小田急線</strong>約43〜47分鐘的地方🚃 觀光客通常只是搭車經過，但這兩站其實是當地人週末吃飯逛街的地方：海老名有大型商場 LaLaport，本厚木站前則是餐廳密集的商店街。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
             這篇推薦（推介）實際去過的3間：本厚木的咖啡廳<strong>「ATSUGI COFFEE」</strong>、海老名的夏威夷料理<strong>「Aloha Table」</strong>，以及本厚木站前新開的<strong>「楊國福麻辣燙」</strong>。兩站之間只要約4分鐘，去箱根、伊勢原的路上順路下車就能吃。
@@ -335,7 +361,7 @@ export default function AtsugiEbinaPage() {
               <span className="text-red-400 font-black text-sm shrink-0">▸</span>
               <div>
                 <p className="text-sm font-bold text-stone-700">Aloha Table（海老名）→ 逛街中的午餐・晚餐</p>
-                <p className="text-xs text-stone-500 leading-relaxed">LaLaport 4樓。Loco Moco ¥1,280起，可訂位、有兒童餐</p>
+                <p className="text-xs text-stone-500 leading-relaxed">LaLaport 4樓。Loco Moco ¥1,520起，可訂位、有兒童餐</p>
               </div>
             </div>
             <div className="flex gap-3">
@@ -423,7 +449,7 @@ export default function AtsugiEbinaPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8 mt-2">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">本厚木・海老名小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 兩站都在<strong>小田急線</strong>上，新宿搭快速急行約45〜50分鐘，彼此只隔約4分鐘</li>
+            <li>✅ 兩站都在<strong>小田急線</strong>上，新宿搭快速急行約43〜47分鐘（¥520），彼此只隔約4分鐘</li>
             <li>✅ 去<strong>箱根</strong>、<strong>伊勢原</strong>的路上會經過，可以順路下車吃一餐再繼續走🚃</li>
             <li>✅ ATSUGI COFFEE <strong>週一公休</strong>；楊國福麻辣燙<strong>不能刷卡</strong>，記得帶現金</li>
             <li>✅ 想逛街選海老名（LaLaport 就在站旁），想吃在地小店選本厚木</li>

@@ -12,9 +12,9 @@ const PAGE_URL = "https://www.japantrippicks.com/sanda-soba";
 const OG_IMAGE = "/sanda-soba/soba1-1.jpg";
 
 export const metadata: Metadata = {
-  title: "神戶近郊蕎麥麵推薦｜三田「蕎麦いち」關西手打名店【實際造訪】",
+  title: "神戶近郊蕎麥麵推薦｜三田「蕎麦いち」十割蕎麥¥990起✅",
   description:
-    "兵庫三田必吃手打蕎麥麵「蕎麦いち」！神戶近郊的隱藏名店，使用嚴選國產蕎麥粉現打的職人風味。十割蕎麥・季節料理應有盡有，附交通方式・推薦菜單・價格。台灣・香港旅客必看！",
+    "神戶近郊三田的手打蕎麥麵「蕎麦いち」：古民家裡吃100%蕎麥粉的十割蕎麥，¥990起、天婦羅套餐¥2,300。大阪搭JR直達48分，三田站700m。附營業時間、公休與預約方式。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "神戶近郊蕎麥麵推薦｜三田「蕎麦いち」關西手打名店",
-    description: "兵庫三田必吃手打蕎麥！神戶近郊隱藏名店。十割蕎麥・季節料理。附交通・菜單。",
+    title: "神戶近郊蕎麥麵推薦｜三田「蕎麦いち」十割蕎麥¥990起✅",
+    description: "古民家吃十割蕎麥¥990起。大阪搭JR直達48分到三田🍃",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "神戶近郊蕎麥麵推薦｜三田「蕎麦いち」關西手打名店",
-    description: "兵庫三田必吃！手打蕎麥職人名店🍃",
+    title: "神戶近郊蕎麥麵推薦｜三田「蕎麦いち」十割蕎麥¥990起✅",
+    description: "古民家吃十割蕎麥¥990起。大阪搭JR直達48分到三田🍃",
     images: [OG_IMAGE],
   },
 };
@@ -47,14 +47,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "神戶近郊蕎麥麵推薦｜三田「蕎麦いち」關西手打名店【實際造訪】",
-  description: "兵庫三田必吃手打蕎麥麵「蕎麦いち」完整介紹。",
+  headline: "神戶近郊蕎麥麵推薦｜三田「蕎麦いち」十割蕎麥¥990起✅",
+  description: "神戶近郊三田的手打蕎麥麵「蕎麦いち」：古民家裡吃100%蕎麥粉的十割蕎麥，¥990起、天婦羅套餐¥2,300。大阪搭JR直達48分，三田站700m。附營業時間、公休與預約方式。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -84,7 +84,7 @@ const faqJsonLd = {
     "name": "神戶附近哪裡吃得到好吃的蕎麥麵？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "神戶市區的蕎麥麵店不多，本站最推的是三宮搭JR約35分、位在三田的手打名店「蕎麦いち」。用嚴選國產蕎麥粉現打，第一次吃點ざるそば（冷沾麵）最能吃出香氣。可以和有馬溫泉、三田Outlet排成同一天。"
+      "text": "神戶市區的蕎麥麵店不多，本站最推的是三宮搭電車約51分、位在三田的手打名店「蕎麦いち」。店裡是十割蕎麥，第一次吃點冷的「そばきり」（¥990）最能吃出香氣。可以和有馬溫泉、三田Outlet排成同一天。"
     }
   },
   {
@@ -116,7 +116,7 @@ const faqJsonLd = {
     "name": "從神戶要怎麼去？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "從神戶三宮搭JR神戶線→尼崎轉福知山線約35分到「三田」駅。或者從大阪梅田搭JR福知山線約50分。租車自駕約1小時，方便串連其他景點。"
+      "text": "從大阪站搭JR寶塚線（福知山線）直達約48分、¥750到「三田」站。從神戶三宮轉1次車約51分、¥880。租車自駕約1小時，方便串連其他景點。"
     }
   }
 ],
@@ -149,18 +149,50 @@ export default function SandaSobaPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          神戶近郊蕎麥麵推薦｜三田<br />「蕎麦いち」關西手打名店🍃
+          神戶近郊蕎麥麵推薦｜<br />三田「蕎麦いち」十割蕎麥🍃
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">想在<strong>神戶・大阪近郊吃手打蕎麥麵</strong>，三田的「蕎麦いち」是超過百年的古民家👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍜 十割蕎麥</span>
+              <span className="text-right">冷・熱都¥990</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍤 和み膳套餐</span>
+              <span className="text-right">¥2,300（天婦羅・生魚片・甜點）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕚 時間</span>
+              <span className="text-right">11:00〜15:00／17:00〜21:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📅 公休</span>
+              <span className="text-right">週三・每月第3個週二</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 從大阪</span>
+              <span className="text-right">JR直達 約48分・¥750</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 從神戶三宮</span>
+              <span className="text-right">轉1次車 約51分・¥880</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 官網資訊（2026年12月查詢）。最後點餐14:30和20:30。年末年始請看官網公告。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">神戶近郊的隱藏蕎麥名店——三田「蕎麦いち」</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
-            <strong>兵庫縣三田市</strong>位於神戶市北部、被自然環繞的小城市🌿 從大阪・神戶搭電車約40分鐘，是關西人氣的<strong>郊外蕎麥麵聖地</strong>。豐富的水源＆涼爽氣候，孕育出獨特的「<strong>三田蕎麥文化</strong>」。
+            <strong>兵庫縣三田市</strong>位於神戶市北部、被自然環繞的小城市🌿 從大阪・神戶搭電車約50分鐘，很適合從大阪或神戶安排<strong>半天小旅行</strong>。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            這次推薦（推介）的<strong>「蕎麦いち」</strong>是三田當地最具代表性的手打蕎麥麵名店🍜 使用<strong>嚴選國產蕎麥粉</strong>，從製粉到打麵都堅持職人手工，是來關西旅遊絕對能讓你刮目相看的隱藏寶藏✨
+            這次推薦（推介）的<strong>「蕎麦いち」</strong>是三田的手打蕎麥麵店🍜 在<strong>超過百年的古民家</strong>裡，吃得到現磨、現打、現煮的十割蕎麥，是來關西旅遊絕對能讓你刮目相看的隱藏寶藏✨
           </p>
         </section>
 
@@ -193,18 +225,18 @@ export default function SandaSobaPage() {
             </div>
 
             <p className="text-sm text-stone-600 leading-relaxed mb-3">
-              三田市的<strong>手打蕎麥麵專門店</strong>🍃 使用<strong>嚴選國產蕎麥粉</strong>，從石臼製粉到手打麵的所有過程都在店內完成。提供經典的<strong>十割蕎麥（100%蕎麥粉）</strong>和二八蕎麥，搭配自家熬製的高湯，是真正的職人之味。店內氛圍純樸又寧靜，能慢慢品嚐每一口的香氣。
+              三田市的<strong>手打蕎麥麵專門店</strong>🍃 店裡講究<strong>現磨・現打・現煮</strong>，端出來的是<strong>十割蕎麥（100%蕎麥粉）</strong>。主屋是榻榻米座位，走廊盡頭的「はなれ」是桌椅座位，可以慢慢吃。
             </p>
 
             <div className="bg-red-50 border border-red-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-red-500 mb-1">✨ 推薦給旅客的理由</p>
               <p className="text-sm text-stone-600 leading-relaxed">
-                台灣・香港少見的<strong>正宗日式手打蕎麥</strong>，香氣與口感是觀光地連鎖店比不上的職人水準🍜 招牌的<strong>「十割せいろ」</strong>能完整品嚐蕎麥的純粹滋味，<strong>「鴨南蠻」</strong>則是冬季限定的暖胃絕品。也有<strong>季節限定的蕎麥料理</strong>（春天的山菜、秋天的菇類等）。從新神戶站搭電車40分鐘就能體驗，CP值超高✨
+                台灣・香港少見的<strong>正宗日式手打蕎麥</strong>，香氣與口感是觀光地連鎖店比不上的職人水準🍜 冷的<strong>「そばきり」</strong>最能吃出蕎麥的香氣，天氣冷就點熱湯的<strong>「かけそば」</strong>，兩種都是¥990。也有螃蟹、山豬肉等<strong>季節限定的蕎麥麵</strong>✨
               </p>
             </div>
 
             <div className="flex flex-wrap gap-2 mb-4">
-              {["🍃 手打蕎麥", "🌾 國產蕎麥粉", "🎋 十割せいろ", "🦆 鴨南蠻", "🍶 純樸名店"].map((t) => (
+              {["🍃 手打蕎麥", "🎋 十割蕎麥", "🏠 百年古民家", "🍤 天婦羅套餐", "🅿️ 有停車場"].map((t) => (
                 <span key={t} className="text-xs bg-red-50 text-red-700 border border-red-200 px-3 py-1 rounded-full">{t}</span>
               ))}
             </div>
@@ -213,27 +245,27 @@ export default function SandaSobaPage() {
             <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-amber-700 mb-2">🍽️ 推薦菜單</p>
               <ul className="text-xs text-stone-600 space-y-1">
-                <li>・<strong>十割せいろ</strong> — 招牌！100%蕎麥粉的純粹滋味</li>
-                <li>・<strong>二八せいろ</strong> — 蕎麥粉8、小麥粉2，較順口</li>
-                <li>・<strong>鴨南蠻</strong> — 冬季限定，鴨肉＆熱湯的絕妙搭配</li>
-                <li>・<strong>天ぷらせいろ</strong> — 蕎麥＋現炸天婦羅，超滿足</li>
-                <li>・<strong>季節料理</strong> — 春山菜、秋菇類等</li>
+                <li>・<strong>そばきり</strong>（冷蕎麥麵） — ¥990</li>
+                <li>・<strong>かけそば</strong>（熱湯蕎麥麵） — ¥990</li>
+                <li>・<strong>大和芋のとろろ蕎麦</strong>（山藥泥・冷熱都有） — ¥1,450</li>
+                <li>・<strong>和み膳</strong>（天婦羅・生魚片・滷豬肉・蕎麥麵・甜點） — ¥2,300</li>
+                <li>・<strong>季節限定</strong>：蟹蕎麦（螃蟹）¥1,540・ぼたん蕎麦（山豬肉）¥1,700</li>
               </ul>
             </div>
 
             <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
-              <p className="text-xs text-stone-600 ib ib-pin">兵庫縣三田市（詳見官網）</p>
-              <MapButton q="蕎麦いち 三田市" />
-              <p className="text-xs text-stone-600 ib ib-train">JR寶塚線「三田」駅 開車或巴士前往</p>
-              <p className="text-xs text-stone-600 ib ib-clock">11:00〜14:30 / 17:00〜20:00（依日變動・建議查官網）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">蕎麥 ¥900〜¥1,500／套餐 ¥1,800〜</p>
-              <p className="text-xs text-stone-600">🅿️ 免費停車場有</p>
+              <p className="text-xs text-stone-600 ib ib-pin">兵庫縣三田市三田町26-3</p>
+              <MapButton q="蕎麦いち 兵庫県三田市三田町26-3" />
+              <p className="text-xs text-stone-600 ib ib-train">JR「三田」站 約700m（徒步約9分）／神鐵「三田本町」站 約600m</p>
+              <p className="text-xs text-stone-600 ib ib-clock">11:00〜15:00（最後點餐14:30）／17:00〜21:00（最後點餐20:30）・週三和每月第3個週二公休</p>
+              <p className="text-xs text-stone-600 ib ib-yen">蕎麥麵 ¥990〜¥1,700／和み膳 ¥2,300</p>
+              <p className="text-xs text-stone-600">🅿️ 有專用停車場（21台）</p>
             </div>
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
               <span className="text-sm shrink-0">💡</span>
-              <p className="text-xs text-stone-600">手打蕎麥每天限量，<strong>下午15:00前</strong>就可能售完。建議午餐時段前往最確實</p>
+              <p className="text-xs text-stone-600"><strong>週末假日的午餐不能預約</strong>；平日午餐點「和み膳」可以預約（11點或13點），晚餐每天都能預約（LINE或電話）</p>
             </div>
 
             <a
@@ -254,7 +286,7 @@ export default function SandaSobaPage() {
             蕎麥麵是日本代表性的傳統麵食，江戶時代起就是庶民的日常美食🍃 依據蕎麥粉比例分為：<strong>「二八そば」（蕎麥粉8：麵粉2）</strong>是最常見比例、<strong>「十割そば」（100%蕎麥粉）</strong>是最高級也最難製作、<strong>「更科そば」</strong>則使用精製的白色蕎麥芯製作。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            兵庫三田地區以<strong>清冽的水質＆山區氣候</strong>適合蕎麥栽培，江戶時代起就是關西的蕎麥產地之一。搭配三田產的<strong>山葵、蔥、天婦羅</strong>是最經典的吃法。日本人吃蕎麥麵時「刻意發出啜麵聲」是禮儀的一部分——代表「好吃（好食）」「感謝廚師」的意思。
+            吃冷蕎麥麵時，先不沾醬吃一口麵的香氣，再沾一點醬汁，配山葵和蔥。日本人吃蕎麥麵時「刻意發出啜麵聲」是禮儀的一部分——代表「好吃（好食）」「感謝廚師」的意思。
           </p>
         </section>
 
@@ -262,10 +294,10 @@ export default function SandaSobaPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">關於三田（Sanda）</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
-            三田市位於<strong>兵庫縣中部</strong>，離神戶市中心約30分鐘車程🌾 這裡以<strong>「三田牛」「三田米」「三田蕎麥」</strong>等優質農產聞名，也是關西人熟悉的<strong>神戶近郊小旅行目的地</strong>。
+            三田市位於<strong>兵庫縣中部</strong>，離神戶市中心約30分鐘車程🌾 這裡以<strong>「三田牛」「三田米」</strong>等優質農產聞名，也是關西人熟悉的<strong>神戶近郊小旅行目的地</strong>。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            周邊還有<strong>有馬富士公園、KOBE三田Premium Outlets（アウトレット）</strong>等景點，可以規劃半天到一天的行程。搭電車從神戶三宮到三田約35分。
+            周邊還有<strong>有馬富士公園、KOBE三田Premium Outlets（アウトレット）</strong>等景點，可以規劃半天到一天的行程。搭電車從神戶三宮到三田約51分。
           </p>
         </section>
 
@@ -276,7 +308,7 @@ export default function SandaSobaPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 神戶附近哪裡吃得到好吃的蕎麥麵？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                神戶市區的蕎麥麵店不多，本站最推的是三宮搭JR約35分、位在三田的手打名店<strong>「蕎麦いち」</strong>。用嚴選國產蕎麥粉現打，第一次吃點ざるそば（冷沾麵）最能吃出香氣。可以和有馬溫泉、三田Outlet排成同一天。
+                神戶市區的蕎麥麵店不多，本站最推的是三宮搭電車約51分、位在三田的手打名店<strong>「蕎麦いち」</strong>。店裡是十割蕎麥，第一次吃點冷的「そばきり」（¥990）最能吃出香氣。可以和有馬溫泉、三田Outlet排成同一天。
               </p>
             </div>
             <div>
@@ -300,7 +332,7 @@ export default function SandaSobaPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 從神戶要怎麼去？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                從<strong>神戶三宮</strong>搭JR神戶線→尼崎轉福知山線約35分到「三田」駅。或者從<strong>大阪梅田</strong>搭JR福知山線約50分。租車自駕約1小時，方便串連其他景點。
+                從<strong>大阪站</strong>搭JR寶塚線（福知山線）直達約48分、¥750到「三田」站。從<strong>神戶三宮</strong>轉1次車約51分、¥880。租車自駕約1小時，方便串連其他景點。
               </p>
             </div>
           </div>
@@ -310,11 +342,11 @@ export default function SandaSobaPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">三田蕎麥麵旅行小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 從<strong>大阪</strong>搭JR寶塚線到三田約<strong>40分</strong>、神戶約<strong>50分</strong>，當天來回方便</li>
-            <li>✅ 手打蕎麥<strong>每日限量</strong>，建議11:30〜13:30的早午餐時段前往</li>
+            <li>✅ 從<strong>大阪</strong>搭JR寶塚線到三田約<strong>48分</strong>、神戶三宮約<strong>51分</strong>，當天來回方便</li>
+            <li>✅ <strong>週三公休</strong>，週末午餐不能預約，建議11:00剛開店就去</li>
             <li>✅ 也可順遊<strong>有馬溫泉</strong>（三田＋有馬一日遊行程）</li>
             <li>✅ 三田牛・三田米也是當地名物，可以一併品嚐</li>
-            <li>✅ 自駕最方便，停車場有免費</li>
+            <li>✅ 店在巷子裡不好找，官網的交通頁有影片帶路</li>
           </ul>
         </section>
 
