@@ -92,7 +92,7 @@ const menu = [
 ];
 
 const relatedLinks = [
-  { href: "/ginza-apollo", label: "🍽️ THE APOLLO 銀座｜希臘料理人氣餐廳", desc: "同樣在銀座・地中海風味分享盤與烤起司" },
+  { href: "/ginza-apollo", label: "🍝 銀座Sophie at EDITION｜飯店14樓義大利料理", desc: "同樣在銀座2丁目・晚餐4道菜¥8,500起" },
   { href: "/tokyo-cafe", label: "☕ 東京咖啡廳推薦｜依區域整理的散步路線", desc: "澀谷・代官山・中目黑・清澄白河" },
   { href: "/daikanyama-cafe", label: "☕ 代官山咖啡廳推薦3選｜義式烘焙・高級甜點・法式可頌", desc: "PRINCI・DOLCE TACUBO・Doré" },
 ];

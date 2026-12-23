@@ -73,7 +73,7 @@ const nactPhotos = ["/museum/nact-1.jpg", "/museum/nact-2.jpg", "/museum/nact-3.
 const nezuPhotos = ["/museum/nezu-1.jpg", "/museum/nezu-2.jpg", "/museum/nezu-3.jpg"];
 
 const relatedLinks = [
-  { href: "/koyo", label: "🍁 東京紅葉2026｜神宮外苑銀杏並木時期與交通", desc: "金黃銀杏大道・東京秋天必去景點" },
+  { href: "/koyo", label: "🍁 東京紅葉・銀杏｜神宮外苑銀杏並木時期與交通", desc: "金黃銀杏大道・東京秋天必去景點" },
   { href: "/spot", label: "🌿 東京野餐推薦｜新宿御苑＆代代木公園", desc: "悠閒散步的人氣公園完全指南" },
   { href: "/cafe", label: "☕ 自由之丘咖啡推薦｜東京必去咖啡散步地區", desc: "貝果・義式冰淇淋・起司披薩3間人氣店" },
 ];

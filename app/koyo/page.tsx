@@ -12,9 +12,9 @@ const PAGE_URL = "https://www.japantrippicks.com/koyo";
 const OG_IMAGE = "/koyo/gaien-1.jpg";
 
 export const metadata: Metadata = {
-  title: "東京紅葉2026｜神宮外苑銀杏並木時期、交通與其他景點",
+  title: "東京紅葉・銀杏2027｜神宮外苑銀杏並木時期・點燈・交通",
   description:
-    "東京紅葉季必去景點「神宮外苑銀杏並木」。約300公尺長的金黃銀杏大道，從青山通一路延伸，是東京最具代表性的秋景之一。附交通方式・最佳觀賞期・拍照秘訣。",
+    "東京看銀杏・紅葉的最佳時期是11月下旬〜12月上旬。神宮外苑銀杏並木免費，外苑前站走3分，2026年11/21〜11/29晚上16:30〜19:30有點燈。附新宿御苑・六義園等5個地點的時期與門票。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "東京紅葉2026｜神宮外苑銀杏並木時期、交通與其他景點",
-    description: "東京紅葉必去景點「神宮外苑銀杏並木」。約300公尺的金黃銀杏隧道。附交通・觀賞期・拍照攻略。",
+    title: "東京紅葉・銀杏2027｜神宮外苑銀杏並木時期・點燈・交通",
+    description: "神宮外苑銀杏並木免費、外苑前站走3分。最佳時期、晚上點燈時間，加上新宿御苑・六義園等5個地點🍁",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "東京紅葉2026｜神宮外苑銀杏並木時期與交通",
-    description: "東京紅葉必去！金黃銀杏隧道約300公尺的人氣景點。",
+    title: "東京紅葉・銀杏2027｜神宮外苑銀杏並木時期・點燈・交通",
+    description: "神宮外苑銀杏並木免費、外苑前站走3分。最佳時期、晚上點燈時間，加上新宿御苑・六義園等5個地點🍁",
     images: [OG_IMAGE],
   },
 };
@@ -47,14 +47,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "東京紅葉2026｜神宮外苑銀杏並木的時期、交通與其他紅葉景點【實際造訪】",
-  description: "東京紅葉季必去景點「神宮外苑銀杏並木」。金黃銀杏大道・交通・觀賞期完整指南。",
+  headline: "東京紅葉・銀杏2027｜神宮外苑銀杏並木時期・點燈・交通",
+  description: "東京看銀杏・紅葉的最佳時期是11月下旬〜12月上旬。神宮外苑銀杏並木免費，外苑前站走3分，2026年11/21〜11/29晚上16:30〜19:30有點燈。附新宿御苑・六義園等5個地點的時期與門票。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -81,10 +81,10 @@ const faqJsonLd = {
   mainEntity: [
   {
     "@type": "Question",
-    "name": "東京紅葉是幾月？2026年什麼時候去最好？",
+    "name": "東京紅葉・銀杏是幾月？什麼時候去最好？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "東京的紅葉比京都晚，看頭在11月中旬〜12月上旬。神宮外苑銀杏並木通常11月中旬轉黃、11月下旬〜12月初達到高峰；六義園、小石川後樂園的楓葉也是11月下旬〜12月上旬。每年會因氣候差1〜2週，出發前查紅葉見頃情報。"
+      "text": "東京的紅葉比京都晚，最好看的是11月下旬〜12月上旬。神宮外苑銀杏並木通常11月中旬轉黃、11月下旬〜12月初達到高峰；六義園、小石川後樂園的楓葉也是11月下旬〜12月上旬。每年會因氣候差1〜2週，出發前再查一次當年的紅葉情報。"
     }
   },
   {
@@ -92,7 +92,7 @@ const faqJsonLd = {
     "name": "神宮外苑銀杏並木怎麼去？要門票嗎？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "免費、全日開放。東京メトロ銀座線「外苑前」站走約3分，大江戶線「國立競技場」站、副都心線「北參道」站也走得到。銀杏祭期間車位極難找，不建議開車。"
+      "text": "免費、全天開放。東京Metro銀座線「外苑前」站4a出口走約3分，銀座線・半藏門線・大江戶線「青山一丁目」站1號出口走約6分。11月下旬車位很難找，不建議開車。"
     }
   },
   {
@@ -108,7 +108,7 @@ const faqJsonLd = {
     "name": "銀杏會臭嗎？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "神宮外苑並木的樹全部是雄樹不會結果，基本上沒有氣味問題。"
+      "text": "會有一點。日本經濟新聞的報導說，146棵裡約7成（102棵）是會結果的雌樹。11月地上有果實時，注意不要踩到就好。"
     }
   },
   {
@@ -151,13 +151,41 @@ export default function KoyoPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          東京紅葉 2026｜神宮外苑銀杏並木的<br />時期、交通與其他紅葉景點🍁
+          東京紅葉・銀杏2027<br />神宮外苑時期・點燈・交通🍁
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>東京的銀杏・紅葉，抓11月下旬〜12月上旬最穩。</strong>2026年已經結束，2027年的點燈日期還沒公布，先用2026年的時間來排👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍂 最佳時期</span>
+              <span className="text-right">11月下旬〜12月上旬</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🌙 點燈（2026年）</span>
+              <span className="text-right">11/21〜11/29<br />16:30〜19:30左右・免費</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💴 門票</span>
+              <span className="text-right">免費・全天都能走</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚇 交通</span>
+              <span className="text-right">外苑前站4a出口走3分<br />（澀谷搭銀座線4分・¥180）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🏛️ 盡頭的繪畫館</span>
+              <span className="text-right">整修中，預定休館到<br />2027年8月底</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年的「銀杏祭（いちょう祭り）」我們沒有找到官方公告。美食攤位不是每年都確定有，出發前要再確認。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
-          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">秋天來東京，絕不能錯過的風景</h2>
+          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">東京秋天最有名的銀杏大道</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
             每到11月下旬，東京就會換上最美的秋裝🍁 這次要推薦（推介）的是東京紅葉季最具代表性的景點——<strong>神宮外苑銀杏並木</strong>。
           </p>
@@ -169,7 +197,7 @@ export default function KoyoPage() {
         <PrepBannerCompact />
 
         {/* H2 */}
-        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">東京紅葉景點・1選（持續更新中）</h2>
+        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">東京看銀杏，先去神宮外苑</h2>
 
         {/* Spot: 神宮外苑銀杏並木 */}
         <section className="bg-white rounded-3xl border border-stone-100 shadow-sm overflow-hidden mb-8 card-split">
@@ -199,14 +227,14 @@ export default function KoyoPage() {
 
             {/* 介紹 */}
             <p className="text-sm text-stone-600 leading-relaxed mb-3">
-              約146棵銀杏樹沿著青山通整齊排列，形成一條金黃色的隧道🌟 這裡是東京最具代表性的紅葉景點，也是日本最早將銀杏當作行道樹種植的地方之一。
+              從青山通的入口往繪畫館，<strong>146棵銀杏樹排成4列、約300公尺</strong>，形成一條金黃色的隧道🌟 是東京最具代表性的銀杏・紅葉景點。
             </p>
 
             {/* 推薦理由 */}
             <div className="bg-orange-50 border border-orange-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-orange-600 mb-1">✨ 推薦給旅客的理由</p>
               <p className="text-sm text-stone-600 leading-relaxed">
-                交通超方便，從地下鉄「外苑前」駅走出來馬上就能看到🚇 拍照隨手一張都像明信片，是東京秋天絕對要排進行程的景點。建議穿深色或米白色衣服，金黃銀杏會更突出📸
+                交通超方便，從地鐵「外苑前」站走約3分就到🚇 拍照隨手一張都像明信片，是東京秋天絕對要排進行程的景點。建議穿深色或米白色衣服，金黃銀杏會更突出📸
               </p>
             </div>
 
@@ -221,15 +249,15 @@ export default function KoyoPage() {
             <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都港區北青山2丁目</p>
-              <p className="text-xs text-stone-600 ib ib-train">東京メトロ銀座線「外苑前」駅 徒歩約5分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">全日開放（自由散策）</p>
+              <p className="text-xs text-stone-600 ib ib-train">東京Metro銀座線「外苑前」站4a出口 徒步約3分／「青山一丁目」站1號出口 徒步約6分</p>
+              <p className="text-xs text-stone-600 ib ib-clock">全天開放（2026年點燈：11/21〜11/29 16:30〜19:30左右）</p>
               <p className="text-xs text-stone-600 ib ib-yen">免費</p>
-              <p className="text-xs text-stone-600">🍁 最佳觀賞期：11月中旬〜12月上旬</p>
+              <p className="text-xs text-stone-600">🍁 最佳觀賞期：11月下旬〜12月上旬（11月中旬開始轉黃）</p>
             </div>
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
               <span className="text-sm shrink-0">💡</span>
-              <p className="text-xs text-stone-600">每年11月下旬會舉辦「神宮外苑いちょう祭り」，會有許多美食攤位可以一邊賞楓一邊享用</p>
+              <p className="text-xs text-stone-600">往年11月下旬會有「銀杏祭（いちょう祭り）」和美食攤位，但2026年我們沒有找到官方公告，不要當成一定有。附近的外苑前・青山一丁目有很多餐廳，不用擔心沒東西吃</p>
             </div>
 
             <div className="flex flex-wrap gap-3">
@@ -257,10 +285,10 @@ export default function KoyoPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">神宮外苑銀杏並木的歷史</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
-            神宮外苑銀杏並木誕生於<strong>1923年（大正12年）</strong>，是為了配合1926年完成的「聖德紀念繪畫館」而規劃的參道🌳 這146棵銀杏樹的樹苗，其實是從<strong>新宿御苑</strong>培育的種子開始，由日本近代造園之父<strong>折下吉延</strong>親自設計，依照「越靠近繪畫館越矮」的視覺原理排列——這也是為什麼從青山通入口看過去，銀杏隧道會呈現完美的透視感📐
+            神宮外苑銀杏並木誕生於<strong>1923年（大正12年）</strong>，是為了配合1926年完成的「聖德紀念繪畫館」而規劃的參道🌳 這146棵銀杏是用1908年從<strong>新宿御苑</strong>的銀杏採的種子培育出來的，等於全部都是同年出生的兄弟姊妹，設計的人是造園家<strong>折下吉延</strong>，依照「越靠近繪畫館越矮」的視覺原理排列——這也是為什麼從青山通入口看過去，銀杏隧道會呈現完美的透視感📐
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            並木道全長約<strong>300公尺</strong>，樹高最高約28公尺、最低約17公尺，是日本最具代表性的都市景觀之一。2018年被東京都指定為<strong>「東京都的景觀重要樹林」</strong>，並被港區列為文化財保護對象。
+            並木道全長約<strong>300公尺</strong>，樹高最高約28公尺、最低約17公尺，走在樹下抬頭看，比照片裡更有氣勢。
           </p>
         </section>
 
@@ -271,29 +299,29 @@ export default function KoyoPage() {
             <div className="flex gap-3">
               <span className="text-orange-400 font-black text-sm shrink-0">▸</span>
               <div>
-                <p className="text-sm font-bold text-stone-700">明治神宮外苑（徒歩0分）</p>
-                <p className="text-xs text-stone-500 leading-relaxed">聖德紀念繪畫館・日本最大規模的西洋畫壁畫收藏。銀杏並木的終點就是繪畫館本身。</p>
+                <p className="text-sm font-bold text-stone-700">聖德紀念繪畫館（銀杏並木的盡頭）</p>
+                <p className="text-xs text-stone-500 leading-relaxed">收藏80幅描繪明治天皇時代的大型壁畫（日本畫40幅・西洋畫40幅）。現在整修中，官方公告休館到2027年8月底（預定），2026年秋天去的人拍照時會看到外面的施工圍架。</p>
               </div>
             </div>
             <div className="flex gap-3">
               <span className="text-orange-400 font-black text-sm shrink-0">▸</span>
               <div>
-                <p className="text-sm font-bold text-stone-700">表參道（徒歩約10分）</p>
+                <p className="text-sm font-bold text-stone-700">表參道（徒步約10分）</p>
                 <p className="text-xs text-stone-500 leading-relaxed">東京最時尚的街道之一，秋天連結賞銀杏＋購物＆美食超順路。</p>
               </div>
             </div>
             <div className="flex gap-3">
               <span className="text-orange-400 font-black text-sm shrink-0">▸</span>
               <div>
-                <p className="text-sm font-bold text-stone-700">青山靈園（徒歩約8分）</p>
+                <p className="text-sm font-bold text-stone-700">青山靈園（徒步約8分）</p>
                 <p className="text-xs text-stone-500 leading-relaxed">春天是東京隱藏版賞櫻名所，秋天也有紅葉。與外苑銀杏形成鮮明對比。</p>
               </div>
             </div>
             <div className="flex gap-3">
               <span className="text-orange-400 font-black text-sm shrink-0">▸</span>
               <div>
-                <p className="text-sm font-bold text-stone-700">明治神宮（電車約5分）</p>
-                <p className="text-xs text-stone-500 leading-relaxed">從青山一丁目搭銀座線到原宿轉JR或步行到明治神宮，都心中的森林參拜路線也很有秋意。</p>
+                <p className="text-sm font-bold text-stone-700">明治神宮（表參道站轉千代田線）</p>
+                <p className="text-xs text-stone-500 leading-relaxed">從外苑前搭銀座線1站到表參道，轉千代田線1站到「明治神宮前〈原宿〉」。可以把銀杏大道和森林裡的參拜排在同一天。</p>
               </div>
             </div>
           </div>
@@ -306,11 +334,12 @@ export default function KoyoPage() {
             如果時間允許，除了神宮外苑銀杏並木，東京其實還有很多值得一去的紅葉名所：
           </p>
           <div className="space-y-2 text-sm text-stone-600">
-            <p>🍁 <strong>六義園</strong>（駒込・11月下旬〜12月上旬）— 江戶時代大名庭園的紅葉夜間點燈超夢幻</p>
-            <p>🍁 <strong>昭和記念公園</strong>（立川・11月上旬〜下旬）— 東京最大級的紅葉隧道，本站也有詳細介紹</p>
+            <p>🍁 <strong>六義園</strong>（駒込・11月下旬〜12月上旬）— 白天門票¥300。2026年的夜間特別觀賞是11/25〜12/6，18:00〜20:30，要另外買票（預售¥1,000・當天¥1,200）</p>
+            <p>🍁 <strong>昭和紀念公園</strong>（立川・11月上旬〜下旬）— 兩條銀杏大道和日本庭園，也有晚上點燈。看<Link href="/showa-kinen-koyo" className="text-blue-600 underline underline-offset-2">我們11/14實訪的黃葉程度</Link></p>
             <p>🍁 <strong>高尾山</strong>（八王子・11月中旬〜下旬）— 東京近郊登山＋賞楓一次體驗</p>
-            <p>🍁 <strong>新宿御苑</strong>（新宿・11月中旬〜12月上旬）— 門票¥500的都心紅葉聖地</p>
-            <p>🍁 <strong>小石川後樂園</strong>（水道橋・11月下旬〜12月上旬）— 江戶回遊式庭園代表</p>
+            <p>🍁 <strong>新宿御苑</strong>（新宿・11月中旬〜12月上旬）— 門票¥500，銀杏和楓葉都看得到。11/1〜11/15的菊花展期間沒有休園日，其他時間週一公休</p>
+            <p>🍁 <strong>小石川後樂園</strong>（水道橋・11月下旬〜12月上旬）— 門票¥300的江戶大名庭園</p>
+            <p>🍁 <strong>大田黑公園</strong>（荻窪・11月下旬〜12月初）— 白天免費，還能餵錦鯉。看<Link href="/otaguro-park" className="text-blue-600 underline underline-offset-2">大田黑公園的實訪</Link></p>
           </div>
         </section>
 
@@ -319,15 +348,15 @@ export default function KoyoPage() {
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-hatena">東京紅葉 常見問題</h2>
           <div className="space-y-4">
             <div>
-              <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 東京紅葉是幾月？2026年什麼時候去最好？</h3>
+              <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 東京紅葉・銀杏是幾月？什麼時候去最好？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                東京的紅葉比京都晚，看頭在<strong>11月中旬〜12月上旬</strong>。神宮外苑銀杏並木通常11月中旬轉黃、11月下旬〜12月初達到高峰；六義園、小石川後樂園的楓葉也是11月下旬〜12月上旬。每年會因氣候差1〜2週，出發前查「紅葉見頃情報」。神宮外苑的いちょう祭り例年也在這段期間舉辦，2026年日程以官網公告為準。
+                東京的紅葉比京都晚，最好看的是<strong>11月下旬〜12月上旬</strong>。神宮外苑銀杏並木通常11月中旬轉黃、11月下旬〜12月初達到高峰；六義園、小石川後樂園的楓葉也是11月下旬〜12月上旬。每年會因氣候差1〜2週，出發前再查一次當年的紅葉情報。
               </p>
             </div>
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 神宮外苑銀杏並木怎麼去？要門票嗎？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                <strong>免費、全日開放</strong>。東京メトロ銀座線「外苑前」站走約3分，大江戶線「國立競技場」站、副都心線「北參道」站也走得到。
+                <strong>免費、全天開放</strong>。東京Metro銀座線「外苑前」站4a出口走約3分，「青山一丁目」站1號出口走約6分。從澀谷搭銀座線4分鐘（¥180），從東京站轉1次車約15分鐘。
               </p>
             </div>
             <div>
@@ -337,21 +366,21 @@ export default function KoyoPage() {
               </p>
             </div>
             <div>
-              <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 紅葉的最佳觀賞期會變動嗎？</h3>
+              <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 神宮外苑銀杏的點燈是幾點？明年也有嗎？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                會。神宮外苑銀杏並木通常<strong>11月中旬開始轉黃、11月下旬〜12月上旬達到高峰</strong>，但每年因氣候而有1〜2週的差異。出發前建議在「日本紅葉情報」「ウェザーニュース紅葉見頃」等網站確認。
+                2026年是<strong>11月21日〜11月29日，每天16:30〜19:30左右</strong>，由東京都舉辦、免費。2025年也在11月下旬（11/22〜11/30）有點燈。2027年的日期還沒公布，2026年是11月中旬才發表的，出發前再確認一次。
               </p>
             </div>
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 銀杏會臭嗎？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                銀杏果實掉落時會有特殊氣味，但神宮外苑並木的樹全部都是<strong>雄樹</strong>，不會結果，所以基本上沒有這個問題✨ 可以安心賞景拍照。
+                會有一點。日本經濟新聞的報導說，146棵裡<strong>約7成（102棵）是會結果的雌樹</strong>，果實掉在地上踩破會有味道。走路時看一下腳邊，不要踩到就好。
               </p>
             </div>
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 附近有停車場嗎？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                銀杏祭期間人潮爆多、車位很難找。強烈推薦搭乘<strong>東京メトロ</strong>：銀座線「外苑前」駅、大江戶線「国立競技場」駅、副都心線「北参道」駅任何一個都能徒歩到達。
+                11月下旬人很多、車位很難找，建議搭<strong>東京Metro</strong>到「外苑前」站或「青山一丁目」站。
               </p>
             </div>
             <div>
@@ -363,7 +392,7 @@ export default function KoyoPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 東京近郊還有哪裡可以賞紅葉？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                想離開都心的話，<strong>昭和記念公園</strong>（立川・11月上旬〜下旬）是東京最大級的紅葉隧道，<strong>高尾山</strong>（八王子・11月中旬〜下旬）可以登山＋賞楓一次體驗。留在都心的話，<strong>新宿御苑</strong>（11月中旬〜12月上旬）門票大人¥500，<strong>小石川後樂園</strong>（水道橋・11月下旬〜12月上旬）是江戶回遊式庭園的代表。
+                想離開都心的話，<strong>昭和紀念公園</strong>（立川・11月上旬〜下旬）有兩條銀杏大道，<strong>高尾山</strong>（八王子・11月中旬〜下旬）可以登山＋賞楓一次體驗。留在都心的話，<strong>新宿御苑</strong>（11月中旬〜12月上旬）門票大人¥500，<strong>小石川後樂園</strong>（水道橋・11月下旬〜12月上旬）門票¥300，是江戶時代的大名庭園。
               </p>
             </div>
           </div>
@@ -373,7 +402,7 @@ export default function KoyoPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">賞銀杏小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 最佳觀賞期是11月中旬〜12月上旬，建議出發前查詢「紅葉情報」確認狀況</li>
+            <li>✅ 最佳觀賞期是11月下旬〜12月上旬，出發前先查當年的紅葉情報</li>
             <li>✅ 清晨或平日人少，拍照會更順利📸</li>
             <li>✅ 從青山通入口往內看，是最經典的拍攝角度</li>
             <li>✅ 附近的明治神宮外苑・表參道也很推薦順路散步</li>

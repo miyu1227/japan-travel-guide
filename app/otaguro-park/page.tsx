@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/otaguro-park";
 const OG_IMAGE = "/otaguro-park/otaguro-1.jpg";
 
 export const metadata: Metadata = {
-  title: "大田黑公園｜荻窪可餵錦鯉的免費日本庭園✅實訪",
+  title: "大田黑公園（大田黒公園）｜免費餵錦鯉・紅葉時期✅實訪",
   description:
-    "荻窪站走10分、免費入園的迴遊式日本庭園「大田黑公園」。園內有賣錦鯉飼料一份¥100，淺溪裡的鯉魚近到看得見鱗片。附開園時間・休園日・交通與紅葉時期。",
+    "荻窪的免費日本庭園「大田黑公園」。荻窪站走10分、9:00〜17:00、週三公休，園內錦鯉飼料一份¥100。附紅葉時期、2026年夜間點燈的日期與票價（¥300）、交通與年末年始休園日。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "大田黑公園｜荻窪可餵錦鯉的免費日本庭園",
-    description: "荻窪站走10分、免費入園的迴遊式日本庭園。飼料一份¥100，錦鯉就游在腳邊的淺溪裡，秋天還有百年銀杏與紅葉🍁",
+    title: "大田黑公園（大田黒公園）｜免費餵錦鯉・紅葉時期✅實訪",
+    description: "荻窪站走10分、白天免費入園。錦鯉飼料一份¥100，附紅葉時期、夜間點燈票價與公休日🐟",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "大田黑公園｜荻窪可餵錦鯉的免費日本庭園",
-    description: "荻窪站走10分・免費入園。飼料一份¥100，錦鯉游在腳邊的淺溪🐟",
+    title: "大田黑公園（大田黒公園）｜免費餵錦鯉・紅葉時期✅實訪",
+    description: "荻窪站走10分、白天免費入園。錦鯉飼料一份¥100，附紅葉時期、夜間點燈票價與公休日🐟",
     images: [OG_IMAGE],
   },
 };
@@ -49,15 +49,15 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "大田黑公園（大田黒公園）｜荻窪可以餵錦鯉的免費日本庭園【實際造訪】",
+  headline: "大田黑公園（大田黒公園）｜免費餵錦鯉・紅葉時期✅實訪",
   description:
-    "東京杉並區荻窪的迴遊式日本庭園「大田黑公園」。免費入園，園內販售錦鯉飼料（一份¥100），秋天有樹齡百年的銀杏並木與紅葉。附開園時間・休園日・交通。",
+    "荻窪的免費日本庭園「大田黑公園」。荻窪站走10分、9:00〜17:00、週三公休，園內錦鯉飼料一份¥100。附紅葉時期、2026年夜間點燈的日期與票價（¥300）、交通與年末年始休園日。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-09-17T00:00:00+09:00",
-  dateModified: "2026-09-17T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -77,7 +77,7 @@ const photos = [
 ];
 
 const relatedLinks = [
-  { href: "/koyo", label: "🍁 東京紅葉2026｜神宮外苑銀杏並木時期與交通", desc: "金黃銀杏大道・東京秋天必去景點" },
+  { href: "/koyo", label: "🍁 東京紅葉・銀杏｜神宮外苑銀杏並木時期與交通", desc: "金黃銀杏大道・東京秋天必去景點" },
   { href: "/showa-kinen-park", label: "🌳 昭和紀念公園｜東京近郊的超大公園", desc: "腹地大到可以走一整天" },
   { href: "/tokyo-spot", label: "🗼 東京景點推薦10選｜地標・公園・美術館", desc: "實際走過的東京景點依類型整理" },
 ];
@@ -85,11 +85,11 @@ const relatedLinks = [
 const faqItems = [
   {
     q: "大田黑公園要門票嗎？",
-    a: "不用，入園免費。是杉並區經營的區立庭園，隔壁的角川庭園與荻外莊公園（合稱「荻窪三庭園」）也都在走路可到的範圍。",
+    a: "白天入園免費（秋天的夜間點燈要另外買票，2026年是一般¥300）。是杉並區經營的區立庭園，隔壁的角川庭園與荻外莊公園（合稱「荻窪三庭園」）也都在走路可到的範圍。",
   },
   {
     q: "怎麼去？從車站要走多久？",
-    a: "從JR中央線・總武線或東京Metro丸之內線的「荻窪」駅走路約10分鐘。荻窪在新宿搭JR中央線快速約11分鐘就到，當作半天的小行程剛剛好。園內沒有停車場。",
+    a: "從JR中央線・總武線或東京Metro丸之內線的「荻窪」站走路約10分鐘。從新宿搭JR中央線快速約10分鐘（¥210）就到荻窪，當作半天的小行程剛剛好。園內沒有停車場。",
   },
   {
     q: "開幾點？公休日是哪天？",
@@ -105,7 +105,7 @@ const faqItems = [
   },
   {
     q: "什麼季節去最漂亮？",
-    a: "秋天。園內有樹齡超過100年的銀杏並木與楓樹，是東京有名的賞紅葉庭園之一，通常在11月下旬〜12月初最美。不過綠意時期的苔蘚與楓葉新綠也很好看，夏天樹蔭下涼快得多。",
+    a: "秋天。園內有樹齡超過100年的銀杏並木與楓樹，是東京有名的賞紅葉庭園之一，通常在11月下旬〜12月初最美。2026年的夜間點燈是11月27日〜12月6日，週五・六17:00〜21:00、其他天17:00〜20:00，一般¥300、中小學生¥100（白天的開園時間結束後先清場，17:00再開）。不過綠意時期的苔蘚與楓葉新綠也很好看，夏天樹蔭下涼快得多。",
   },
   {
     q: "裡面的西式建築是什麼？",
@@ -139,15 +139,47 @@ export default function OtaguroParkPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          大田黑公園（大田黒公園）<br />荻窪・可以餵錦鯉的免費日本庭園🐟
+          大田黑公園（大田黒公園）<br />免費餵錦鯉・紅葉時期🐟
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-17</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>大田黑公園白天免費，每週三公休。</strong>想看紅葉就選11月下旬〜12月初，那段時間晚上還有要另外買票的點燈👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 交通</span>
+              <span className="text-right">荻窪站走10分<br />（新宿搭JR約10分・¥210）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕘 開園</span>
+              <span className="text-right">9:00〜17:00<br />（最後入園16:30）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📅 休園</span>
+              <span className="text-right">每週三・12/29〜1/1</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💴 門票</span>
+              <span className="text-right">免費（錦鯉飼料一份¥100）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍁 紅葉</span>
+              <span className="text-right">11月下旬〜12月初</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🌙 夜間點燈</span>
+              <span className="text-right">2026年是11/27〜12/6<br />一般¥300・中小學生¥100</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 飼料價格是實訪時的價格。2027年的點燈日期還沒公布，2026年的資料給你抓時間用。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">從新宿20分鐘，走進一座免費的日本庭園</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
-            講到東京的日本庭園，大家想到的多半是新宿御苑或六義園——但要<strong>不用門票、人又少</strong>的，其實在<strong>荻窪</strong>🌳 從新宿搭JR中央線快速約11分鐘到荻窪，再走10分鐘，就是<strong>大田黑公園（大田黒公園／Otaguro Park）</strong>。
+            講到東京的日本庭園，大家想到的多半是新宿御苑或六義園——但要<strong>不用門票、人又少</strong>的，其實在<strong>荻窪</strong>🌳 從新宿搭JR中央線快速約10分鐘到荻窪，再走10分鐘，就是<strong>大田黑公園（大田黒公園／Otaguro Park）</strong>。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
             這裡原本是日本草創期的音樂評論家<strong>大田黑元雄</strong>的宅邸，1981年由杉並區整建成<strong>迴遊式日本庭園</strong>對外開放。而且——<strong>園內有賣錦鯉的飼料，一份¥100</strong>🐟 在東京，能光明正大餵鯉魚的地方其實不多，這裡的水路又淺又近，撒下去馬上就是一片橘紅色擠過來。
@@ -248,9 +280,9 @@ export default function OtaguroParkPage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都杉並區荻窪3-33-12（〒167-0051）</p>
               <MapButton name="大田黑公園（大田黒公園）" address="東京都杉並區荻窪3-33-12（〒167-0051）" />
-              <p className="text-xs text-stone-600 ib ib-train">JR中央線・總武線／東京Metro丸之內線「荻窪」駅 徒步約10分（新宿搭JR中央線快速約11分到荻窪）</p>
+              <p className="text-xs text-stone-600 ib ib-train">JR中央線・總武線／東京Metro丸之內線「荻窪」站 徒步約10分（新宿搭JR中央線快速約10分・¥210）</p>
               <p className="text-xs text-stone-600 ib ib-clock">9:00〜17:00（最後入園16:30）／公休：每週三・年末年始12/29〜1/1</p>
-              <p className="text-xs text-stone-600 ib ib-yen">入園免費</p>
+              <p className="text-xs text-stone-600 ib ib-yen">白天入園免費（秋天的夜間點燈另外收費）</p>
               <p className="text-xs text-stone-600">🐟 園內販售錦鯉飼料 一份¥100（實訪時）｜🚗 沒有停車場・飲料建議在荻窪站先買好</p>
               <p className="text-xs text-stone-600">📞 03-3398-5814（管理事務室）</p>
             </div>
@@ -334,7 +366,7 @@ export default function OtaguroParkPage() {
             <li>✅ 最後入園是<strong>16:30</strong>，比想像中早，別排在一天的最後一站</li>
             <li>✅ 餵魚的飼料是<strong>一份¥100</strong>，記得身上帶<strong>零錢</strong>；飲料建議在荻窪站先買好🥤</li>
             <li>✅ 進紀念館內部要<strong>穿襪子</strong>，夏天穿涼鞋記得多帶一雙</li>
-            <li>✅ 想看紅葉的話抓<strong>11月下旬〜12月初</strong>；想避開人潮、看綠蔭與苔蘚就選夏天的平日</li>
+            <li>✅ 想看紅葉的話抓<strong>11月下旬〜12月初</strong>，夜間點燈也在這段時間；想避開人潮、看綠蔭與苔蘚就選夏天的平日</li>
           </ul>
         </section>
 

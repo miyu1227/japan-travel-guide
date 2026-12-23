@@ -12,9 +12,9 @@ const PAGE_URL = "https://www.japantrippicks.com/kansai-ramen";
 const OG_IMAGE = "/kansai-ramen/tsujita-2.jpg";
 
 export const metadata: Metadata = {
-  title: "大阪沾麵推薦｜つじ田肥後橋濃厚魚介沾麵✅實吃",
+  title: "大阪沾麵（沾面）推薦｜つじ田菜單・價格・交通✅實吃",
   description:
-    "大阪沾麵（沾面）推薦：肥後橋名店「つじ田」的濃厚豚骨魚介沾麵，一碗¥1,050、11:00〜22:00營業、肥後橋站8號出口1分。附酢橘與黑七味的三段吃法、菜單價格、排隊時段與交通，實際吃過整理。",
+    "大阪沾麵推薦：肥後橋「つじ田」的濃厚豚骨魚介沾麵¥1,050。西梅田搭1站、肥後橋站走1分，平日11:00〜22:00。附年末年始休息日、三段吃法、不用排的時段，以及大阪其他4間分店。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "大阪沾麵推薦｜つじ田肥後橋濃厚魚介沾麵",
-    description: "大阪沾麵名店つじ田肥後橋店：濃厚豚骨魚介沾麵¥1,050，酢橘與黑七味三段吃法。附菜單、營業時間、交通。",
+    title: "大阪沾麵（沾面）推薦｜つじ田菜單・價格・交通✅實吃",
+    description: "大阪沾麵名店つじ田：濃厚沾麵¥1,050、西梅田搭1站。附菜單、年末年始時間與心齋橋分店🍜",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "大阪沾麵推薦｜つじ田肥後橋濃厚魚介沾麵",
-    description: "大阪沾麵名店つじ田，¥1,050的濃厚豚骨魚介沾麵，酢橘與黑七味三段吃法🍜",
+    title: "大阪沾麵（沾面）推薦｜つじ田菜單・價格・交通✅實吃",
+    description: "大阪沾麵名店つじ田：濃厚沾麵¥1,050、西梅田搭1站。附菜單、年末年始時間與心齋橋分店🍜",
     images: [OG_IMAGE],
   },
 };
@@ -47,14 +47,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "大阪沾麵推薦｜つじ田肥後橋濃厚魚介沾麵【實際吃過】",
-  description: "大阪沾麵推薦。肥後橋名店つじ田的濃厚豚骨魚介沾麵完整介紹：菜單價格、營業時間、交通、酢橘與黑七味的三段吃法，另整理關西拉麵的地域特色。",
+  headline: "大阪沾麵（沾面）推薦｜つじ田菜單・價格・交通✅實吃",
+  description: "大阪沾麵推薦：肥後橋「つじ田」的濃厚豚骨魚介沾麵¥1,050。西梅田搭1站、肥後橋站走1分，平日11:00〜22:00。附年末年始休息日、三段吃法、不用排的時段，以及大阪其他4間分店。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-31T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -98,7 +98,7 @@ const shops = [
     basicInfo: {
       address: "大阪市西區江戶堀1-10-1（〒550-0002）",
       access: "Osaka Metro 四橋線「肥後橋」站8號出口 徒步1分／京阪中之島線「渡邊橋」站 徒步約4分",
-      hours: "平日 11:00〜22:00／週六日・假日 11:00〜21:30（無固定公休）",
+      hours: "平日 11:00〜22:00／週六日・假日 11:00〜21:30（12/31・1/1休息）",
       price: "濃厚沾麵 ¥1,050・特製（加叉燒味玉）¥1,320・麵大盛 +¥150・特盛 +¥250",
       order: "入口的食券機先買餐券再入座，有圖片不用會日文。建議帶現金",
     },
@@ -117,7 +117,7 @@ const faqs = [
   },
   {
     q: "つじ田肥後橋店的營業時間和交通？",
-    a: "平日11:00〜22:00、週六日・假日11:00〜21:30，沒有固定公休。Osaka Metro四橋線「肥後橋」站8號出口走1分鐘就到，從梅田搭四橋線2站、從難波3站。",
+    a: "平日11:00〜22:00、週六日・假日11:00〜21:30。Osaka Metro四橋線「肥後橋」站8號出口走1分鐘就到，從西梅田搭四橋線1站（約2分）、從難波3站（約4分），都是¥190。2026〜2027年的年末年始：12/30只到15:00、12/31和1/1休息、1/2從11:00開始營業。",
   },
   {
     q: "沾麵怎麼吃才對？",
@@ -125,7 +125,7 @@ const faqs = [
   },
   {
     q: "大阪還有哪些沾麵推薦？",
-    a: "本站只寫實際吃過的店，目前大阪的沾麵先推這一間。大阪的拉麵・沾麵名店集中在梅田、難波、福島一帶，之後吃過會陸續追加到這篇。",
+    a: "我們實際吃過的是つじ田肥後橋店。つじ田在大阪還有4間：心齋橋店（中央區南船場3-9-5，平日11:00〜24:00、六日・假日10:00〜22:00）、LaLaport EXPOCITY店、LaLaport門真店、LaLaport堺店。住難波・心齋橋的人去心齋橋店比較近，晚上也開得比較晚。",
   },
 ];
 
@@ -137,7 +137,7 @@ const kansaiStyles = [
   },
   {
     name: "京都：濃厚醬油系",
-    desc: "京都拉麵意外地重口味，以背脂醬油、雞白湯（濃厚どろどろ系）為代表，跟「京都=清淡」的印象完全相反。",
+    desc: "京都拉麵意外地重口味，以背脂醬油、雞白湯（濃厚どろどろ系）為代表，跟「京都＝清淡」的印象完全相反。",
   },
   {
     name: "和歌山：中華そば",
@@ -151,7 +151,7 @@ const kansaiStyles = [
 
 const relatedLinks = [
   { href: "/ramen", label: "🍜 東京必吃拉麵推薦7選｜排隊名店・柚子鹽・家系", desc: "三軒茶屋無招牌名店・台場豚骨・六本木柚子鹽" },
-  { href: "/osaka-gourmet", label: "🍻 大阪鐵板燒・居酒屋推薦｜梅田出發10分的在地2店", desc: "鉄板屋な。＆酒場ビリー" },
+  { href: "/osaka-gourmet", label: "🍻 梅田居酒屋・大阪鐵板燒推薦｜晚餐吃這2間", desc: "鉄板屋な。＆酒場ビリー" },
   { href: "/steak-zen", label: "🥩 神戶牛推薦｜ステーキハウスZEN 三宮店", desc: "A5鐵板燒名店・主廚現煎" },
 ];
 
@@ -191,9 +191,37 @@ export default function KansaiRamenArticle() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          大阪沾麵推薦｜肥後橋つじ田的<br />濃厚豚骨魚介沾麵🍜
+          大阪沾麵（沾面）推薦｜つじ田<br />菜單・價格・怎麼去🍜
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07（價格為2026年9月時點）</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23（價格為2026年9月時點）</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>在大阪想吃沾麵，去肥後橋的つじ田。</strong>濃厚的豚骨魚介沾醬配粗麵，梅田過去只要1站👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💴 價格</span>
+              <span className="text-right">濃厚沾麵 ¥1,050</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚇 交通</span>
+              <span className="text-right">肥後橋站8號出口走1分<br />（西梅田搭1站・2分）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕘 營業</span>
+              <span className="text-right">平日 11:00〜22:00<br />六日・假日 11:00〜21:30</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎍 年末年始</span>
+              <span className="text-right">12/30到15:00<br />12/31・1/1休息，1/2開始營業</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">⏰ 不用排</span>
+              <span className="text-right">平日13:30以後・晚餐時段</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 營業時間與年末年始是つじ田官網的公告。價格是2026年9月的價格，官網沒有列出，以店內食券機為準。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -205,7 +233,7 @@ export default function KansaiRamenArticle() {
             這篇寫給<strong>想在大阪吃一碗像樣的沾麵</strong>的台灣・香港旅人。<strong>你會知道</strong>：肥後橋名店<strong>「つじ田」</strong>的菜單與價格（濃厚沾麵¥1,050）、營業時間、從梅田・難波怎麼去、什麼時段不用排，以及店家指定的酢橘・黑七味三段吃法。
           </p>
           <p className="text-xs text-stone-500 leading-relaxed">
-            本站只寫實際吃過的店。大阪的沾麵目前先推這一間，之後吃過的店會陸續追加（<strong>持續更新中</strong>）。
+            「沾麵」在菜單上寫成<strong>つけ麺</strong>，也有人寫「沾面」，都是同一種。住<strong>心齋橋・難波</strong>的人，つじ田的<strong>心齋橋店</strong>更近，平日開到24:00。
           </p>
           <div className="mt-3 bg-amber-50 border border-amber-100 rounded-xl px-4 py-3">
             <p className="text-xs text-stone-600">
@@ -320,8 +348,8 @@ export default function KansaiRamenArticle() {
         <section className="bg-white rounded-2xl border border-stone-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-walk">從梅田・難波怎麼去？什麼時段不用排？</h2>
           <ul className="space-y-2 text-sm text-stone-600 mb-3">
-            <li>🚇 <strong>從梅田</strong>：Osaka Metro 四橋線「西梅田」站→「肥後橋」站，2站約3分，8號出口走1分</li>
-            <li>🚇 <strong>從難波</strong>：四橋線「難波」站→「肥後橋」站，3站約5分</li>
+            <li>🚇 <strong>從梅田</strong>：Osaka Metro 四橋線「西梅田」站→「肥後橋」站，<strong>1站約2分</strong>（¥190），8號出口走1分</li>
+            <li>🚇 <strong>從難波</strong>：四橋線「難波」站→「肥後橋」站，3站約4分（¥190）</li>
             <li>🚶 <strong>從中之島・大阪市立科學館</strong>：走路約5〜8分，可以排在中之島散步的午餐</li>
           </ul>
           <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 text-xs text-stone-600 leading-relaxed space-y-1">
@@ -353,7 +381,7 @@ export default function KansaiRamenArticle() {
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">大阪吃沾麵・拉麵小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
             <li>✅ 多數店採<strong>食券機（售票機）</strong>，先買餐券再入座，有圖片的機器不會日文也能點</li>
-            <li>✅ 肥後橋・本町一帶是商辦區，<strong>週末部分店家會公休</strong>（つじ田沒有固定公休），出發前建議查官網</li>
+            <li>✅ 肥後橋・本町一帶是商辦區，<strong>週末部分店家會公休</strong>（つじ田六日・假日也有開），出發前建議查官網</li>
             <li>✅ 沾麵的麵是冰鎮過的，<strong>想吃熱的可以選「あつもり」</strong>（熱盛，麵過熱水），冬天很多人這樣點</li>
             <li>✅ 想一次吃多間的話，大阪梅田・難波周邊拉麵店密度最高</li>
             <li>✅ 老店不少只收現金，建議隨身帶日幣（日圓）紙鈔</li>

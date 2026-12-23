@@ -152,7 +152,7 @@ const faqItems = [
 const relatedLinks = [
   { href: "/shin-okubo", label: "🇰🇷 新大久保美食推薦｜韓國料理・咖啡・甜點", desc: "想吃更多韓國料理，就去東京的韓國城" },
   { href: "/tokyo-yakiniku", label: "🥩 東京燒肉推薦", desc: "比起韓式烤五花，想吃日式燒肉的話" },
-  { href: "/ginza-apollo", label: "🍽️ THE APOLLO 銀座｜希臘・義大利料理", desc: "從赤坂搭銀座線幾站就到的異國料理" },
+  { href: "/ginza-apollo", label: "🍝 銀座Sophie at EDITION｜飯店14樓義大利料理", desc: "晚餐4道菜¥8,500起・菜單與訂位" },
 ];
 
 export default function AkasakaChungsolPage() {

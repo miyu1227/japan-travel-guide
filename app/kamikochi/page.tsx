@@ -18,9 +18,9 @@ const PAGE_URL = "https://www.japantrippicks.com/kamikochi";
 const OG_IMAGE = "/kamikochi/cover.jpg";
 
 export const metadata: Metadata = {
-  title: "上高地攻略2026｜交通、開山期間、散策路線與奧飛騨溫泉",
+  title: "上高地2027｜開山日期・交通票價・散策路線・奧飛騨溫泉",
   description:
-    "日本上高地怎麼去？2026年開山4/17〜11/15，全年禁止私家車。從高山搭巴士約90分（¥3,100）、松本約1.5小時、新宿直達巴士約4.8小時、名古屋夜行巴士¥8,800。附河童橋・大正池散策路線、四季景色、新穂高纜車與奧飛騨溫泉，實際造訪整理。",
+    "日本上高地2027年預定4/17開放（冬天封山）。從高山搭巴士約90分・¥3,100，松本約1.5小時，新宿直達約4小時47分。附私家車管制、河童橋散策3路線、行程排法，以及冬天也能去的新穂高纜車。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -33,8 +33,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "上高地攻略2026｜交通、開山期間、散策路線與奧飛騨溫泉",
-    description: "上高地開山4/17〜11/15、禁止私家車。高山・松本・新宿・名古屋出發的交通與票價、河童橋散策路線、新穂高纜車與奧飛騨溫泉。",
+    title: "上高地2027｜開山日期・交通票價・散策路線・奧飛騨溫泉",
+    description: "上高地2027年預定4/17開放。高山・松本・新宿・名古屋怎麼去、河童橋散策路線、新穂高纜車🏔️",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -44,8 +44,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "上高地攻略2026｜交通、開山期間、散策路線",
-    description: "上高地開山4/17〜11/15。高山・松本・新宿・名古屋怎麼去、河童橋散策、奧飛騨溫泉🏔️",
+    title: "上高地2027｜開山日期・交通票價・散策路線・奧飛騨溫泉",
+    description: "上高地2027年預定4/17開放。高山・松本・新宿・名古屋怎麼去、河童橋散策路線、新穂高纜車🏔️",
     images: [OG_IMAGE],
   },
 };
@@ -53,14 +53,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "上高地攻略2026｜交通、開山期間、散策路線與奧飛騨溫泉【實際造訪】",
-  description: "日本上高地完整攻略：2026年開山期間、從高山・松本・新宿・名古屋的交通與票價、私家車管制、河童橋・大正池散策路線、四季景色，加上新穂高纜車、平湯大瀑布與奧飛騨溫泉飯店。",
+  headline: "上高地2027｜開山日期・交通票價・散策路線・奧飛騨溫泉",
+  description: "日本上高地2027年預定4/17開放（冬天封山）。從高山搭巴士約90分・¥3,100，松本約1.5小時，新宿直達約4小時47分。附私家車管制、河童橋散策3路線、行程排法，以及冬天也能去的新穂高纜車。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -81,12 +81,12 @@ const kappaPhotos = ["/kamikochi/kappa-1.jpg", "/kamikochi/kappa-2.jpg", "/kamik
 const relatedLinks = [
   { href: "/hakone", label: "🚃 箱根一日遊推薦｜從東京搭浪漫特快出發", desc: "美術館・足湯・神社・甜點" },
   { href: "/hokkaido", label: "🗾 札幌・北海道自由行必去7選", desc: "札幌・小樽・富良野一次玩遍" },
-  { href: "/koyo", label: "🍁 東京紅葉2026｜神宮外苑銀杏並木時期與交通", desc: "金黃銀杏大道・東京秋天必去景點" },
+  { href: "/koyo", label: "🍁 東京紅葉・銀杏｜神宮外苑銀杏並木時期與交通", desc: "金黃銀杏大道・東京秋天必去景點" },
 ];
 
 const faqs = [
   { q: "上高地在日本哪裡？從東京、大阪怎麼去最順？", a: "上高地在長野縣松本市，靠近岐阜縣高山。從東京走松本：新宿搭特急あずさ約2.5小時到松本，再轉電車＋巴士約1.5小時；或搭新宿直達巴士約4小時47分。從大阪・名古屋走高山：名古屋搭特急ひだ約2.5小時到高山，再搭巴士約90分（¥3,100）；名古屋也有夜行直達巴士（¥8,800）。" },
-  { q: "上高地2026年幾月開放？", a: "2026年4月17日開山、11月15日閉山，冬季（11/16〜4/16）全面封閉無法進入。最舒服的是6月新綠、7〜8月避暑、10月上旬〜中旬紅葉；4月下旬黃金週與10月紅葉季人最多。" },
+  { q: "上高地2027年幾月開放？冬天可以去嗎？", a: "通往上高地的道路預定在2027年4月17日7:00解除冬季封閉，2026年也是4月17日開山、11月15日閉山。冬天（11/16〜4月中旬）巴士、飯店、餐廳全部停止，沒有冬山裝備的人不能進去。最舒服的是6月新綠、7〜8月避暑、10月上旬〜中旬紅葉；4月下旬黃金週與10月紅葉季人最多。" },
   { q: "上高地可以開車進去嗎？", a: "不行。上高地全年禁止私家車，要在長野側的「沢渡」或岐阜側的「平湯・あかんだな」停車場，轉乘接駁巴士（沢渡¥1,600、平湯¥1,500，來回省¥200）或計程車。停車一天¥600〜800。" },
   { q: "上高地要停留多久？當天來回可以嗎？", a: "可以。河童橋周邊加大正池或明神池的散步，3〜4小時就很充實。從高山或松本出發都能當天來回。想拍清晨沒人的河童橋，或加新穂高纜車、奧飛騨溫泉，就在平湯或新平湯住一晚。" },
   { q: "幾月去最好？", a: "6月新綠與殘雪的對比最美、人也比黃金週少；10月上旬〜中旬是紅葉。夏天比松本市區低5〜10°C是避暑聖地。新穂高纜車全年營業，冬天想看雪山可以改去那裡。" },
@@ -126,15 +126,47 @@ export default function KamikochiPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          上高地攻略 2026｜交通、開山期間、<br />散策路線與奧飛騨溫泉🏔️
+          上高地2027｜開山日期・交通<br />散策路線・奧飛騨溫泉🏔️
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07（交通票價為2026年度）</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23（交通票價為2026年度）</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>上高地現在冬季封山，2027年預定4月17日重新開放。</strong>冬天想看北阿爾卑斯山的雪景，可以改搭全年營業的新穂高纜車👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📅 開放期間</span>
+              <span className="text-right">4月17日（預定）<br />〜11月15日前後</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚌 高山出發</span>
+              <span className="text-right">約90分・¥3,100<br />（在平湯溫泉換車）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 松本出發</span>
+              <span className="text-right">約1.5小時（電車＋巴士）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚌 新宿直達</span>
+              <span className="text-right">約4小時47分（要預約）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚗 私家車</span>
+              <span className="text-right">全年禁止，要換接駁巴士</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">⛄ 冬天</span>
+              <span className="text-right">改去新穂高纜車<br />往返¥3,800</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 4/17是道路預定解除冬季封閉的日期（7:00），會看除雪狀況調整。票價是2026年度，2027年度的時刻與票價通常在開山前才公布。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">日本上高地：海拔1,500m的阿爾卑斯山入口</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
-            <strong>上高地</strong>位於長野縣松本市，海拔1,500公尺的高原度假勝地，被譽為<strong>「日本阿爾卑斯山」</strong>的入口🏔️ 是日本<strong>「特別名勝」＆「特別天然紀念物」</strong>雙重指定的珍貴自然景觀，每年吸引約120萬遊客造訪。<strong>2026年開放期間是4月17日〜11月15日</strong>，全年禁止私家車進入，只能搭巴士或計程車。
+            <strong>上高地</strong>位於長野縣松本市，海拔1,500公尺的高原度假勝地，被譽為<strong>「日本阿爾卑斯山」</strong>的入口🏔️ 是日本<strong>「特別名勝」＆「特別天然紀念物」</strong>雙重指定的珍貴自然景觀，每年吸引約120萬遊客造訪。<strong>2027年預定4月17日開放</strong>（2026年是4月17日〜11月15日），全年禁止私家車進入，只能搭巴士或計程車。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
             這篇寫給<strong>第一次去上高地</strong>的台灣・香港旅人。<strong>你會知道</strong>：從高山・松本・新宿・名古屋各要多久、多少錢，河童橋出發的3條散策路線，幾月去最美，以及隔壁岐阜縣<strong>奧飛騨溫泉鄉</strong>的3個景點（平湯大瀑布、新穂高纜車、翡翠綠溫泉飯店）怎麼串成2〜3天✨
@@ -252,7 +284,7 @@ export default function KamikochiPage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">岐阜縣高山市奧飛騨溫泉鄉平湯</p>
               <MapButton q="平湯大滝" />
-              <p className="text-xs text-stone-600 ib ib-train">從高山駅搭巴士約52分→「大滝口／露營場」下車徒步20分</p>
+              <p className="text-xs text-stone-600 ib ib-train">從高山站搭巴士約52分→「大滝口／露營場」下車徒步20分</p>
               <p className="text-xs text-stone-600 ib ib-clock">全日開放（步道有時段限制）</p>
               <p className="text-xs text-stone-600 ib ib-yen">免費</p>
             </div>
@@ -283,7 +315,7 @@ export default function KamikochiPage() {
             </div>
 
             <p className="text-sm text-stone-600 leading-relaxed mb-3">
-              位於奧飛騨溫泉鄉新平湯溫泉區的人氣溫泉飯店♨️ 最大特色是<strong>「鶯之湯」</strong>——從3億6千萬年前地層湧出的超深層水溫泉，會隨著時間變成<strong>翡翠綠色</strong>，是日本國內唯一的綠色源泉！館內有12種不同風格的溫泉可泡。
+              位於奧飛騨溫泉鄉新平湯溫泉區的人氣溫泉飯店♨️ 最大特色是<strong>「鶯之湯」</strong>——從3億6千萬年前地層湧出的超深層水溫泉，會隨著時間變成<strong>翡翠綠色</strong>，是日本國內唯一的綠色源泉！館內有好幾種不同風格的浴場，可以慢慢泡。
             </p>
 
             <div className="bg-green-50 border border-green-100 rounded-xl px-4 py-3 mb-3">
@@ -303,8 +335,8 @@ export default function KamikochiPage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">岐阜縣高山市奧飛騨溫泉鄉新平湯溫泉</p>
               <MapButton q="奥飛騨ガーデンホテル焼岳" />
-              <p className="text-xs text-stone-600 ib ib-train">高山駅搭巴士約60分（新穂高纜車方向・「ガーデンホテル焼岳前」下車）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">一泊二食 ¥20,900〜（含早晚餐・不含溫泉稅）</p>
+              <p className="text-xs text-stone-600 ib ib-train">高山站搭巴士約60分（新穂高纜車方向・「ガーデンホテル焼岳前」下車）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">一泊二食 ¥20,900〜（含早晚餐・不含溫泉稅）／不住宿只泡湯 ¥900（12:00〜22:00，最後受理21:00）</p>
               <p className="text-xs text-stone-600">🛏️ 全85間（和室68・洋室17）</p>
             </div>
 
@@ -354,7 +386,7 @@ export default function KamikochiPage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">岐阜縣高山市奧飛騨溫泉鄉新穂高溫泉</p>
               <MapButton q="新穂高ロープウェイ" />
-              <p className="text-xs text-stone-600 ib ib-train">高山駅搭巴士約90分→「新穂高纜車」下車</p>
+              <p className="text-xs text-stone-600 ib ib-train">高山站搭巴士約90分→「新穂高纜車」下車</p>
               <p className="text-xs text-stone-600 ib ib-clock">全年營業（每30分鐘一班）</p>
               <p className="text-xs text-stone-600 ib ib-yen">往返大人 ¥3,800（網路購票有優惠）</p>
             </div>
@@ -435,15 +467,15 @@ export default function KamikochiPage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">長野縣松本市安曇 上高地</p>
               <MapButton q="河童橋 上高地" />
-              <p className="text-xs text-stone-600 ib ib-train">上高地巴士總站 徒歩約5分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">全日開放（上高地僅開放4/17〜11/15）</p>
+              <p className="text-xs text-stone-600 ib ib-train">上高地巴士總站 徒步約5分</p>
+              <p className="text-xs text-stone-600 ib ib-clock">全天開放（只限上高地開放期間，約4/17〜11/15）</p>
               <p className="text-xs text-stone-600 ib ib-yen">免費</p>
-              <p className="text-xs text-stone-600">🍂 最佳季節：春（4〜5月）・夏（7〜8月）・秋（10月紅葉）</p>
+              <p className="text-xs text-stone-600">🍂 最佳季節：春（4月下旬〜6月）・夏（7〜8月）・秋（10月紅葉）</p>
             </div>
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
               <span className="text-sm shrink-0">💡</span>
-              <p className="text-xs text-stone-600">上高地為自然保護區，冬季（11/16〜4/16）全面封山，請提前確認開放時間</p>
+              <p className="text-xs text-stone-600">上高地為自然保護區，冬季（11/16〜4月中旬）封山，請提前確認開放時間</p>
             </div>
 
             <a href="https://www.kamikochi.or.jp/learn/spots/1319/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2">
@@ -514,10 +546,10 @@ export default function KamikochiPage() {
         <section className="bg-white rounded-2xl border border-stone-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">🌸 上高地四季景色</h2>
           <div className="space-y-2 text-sm text-stone-600">
-            <p><strong>🌱 春（4月下旬〜6月）</strong>：開山祭（4/27）後萬物復甦，山頂殘雪與新綠的對比超美。4月下旬到黃金週是第一波熱門期。</p>
+            <p><strong>🌱 春（4月下旬〜6月）</strong>：4月下旬開山祭之後萬物復甦，山頂殘雪與新綠的對比超美。4月下旬到黃金週是第一波熱門期。</p>
             <p><strong>☀️ 夏（7〜8月）</strong>：比松本市區低5〜10°C，是日本人的<strong>避暑聖地</strong>。7月中旬〜暑假期間人最多。</p>
             <p><strong>🍁 秋（9月下旬〜10月）</strong>：紅葉季節！10月上旬〜中旬是最佳時期，黃金色的落葉松林超夢幻。</p>
-            <p><strong>❄️ 冬（11/16〜4/16）</strong>：全面封山，無法進入。</p>
+            <p><strong>❄️ 冬（11/16〜4月中旬）</strong>：封山，巴士也停駛。想看雪山就去全年營業的<strong>新穂高纜車</strong>。</p>
           </div>
         </section>
 
@@ -525,7 +557,7 @@ export default function KamikochiPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">上高地＆奧飛騨旅行小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 上高地為自然保護區，<strong>2026年4/17〜11/15</strong>才開放，冬季封山</li>
+            <li>✅ 上高地為自然保護區，<strong>2027年預定4/17</strong>才開放，冬季封山</li>
             <li>✅ 上高地全年禁止私家車，需在沢渡或平湯<strong>轉乘接駁巴士</strong>（¥1,500〜1,600）或計程車（的士）</li>
             <li>✅ 建議安排<strong>2〜3天行程</strong>，在奧飛騨溫泉住一晚最完美♨️</li>
             <li>✅ 山上氣溫比松本市區低5〜10°C，即使夏天也要帶<strong>薄外套</strong>🧥</li>

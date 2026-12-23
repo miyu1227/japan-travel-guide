@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/showa-kinen-koyo";
 const OG_IMAGE = "/showa-kinen-koyo/koyo-1.jpg";
 
 export const metadata: Metadata = {
-  title: "昭和紀念公園銀杏紅葉2026｜點燈時間・最佳時期✅實訪",
+  title: "昭和紀念公園銀杏紅葉2027｜最佳時期・點燈時間✅實訪",
   description:
-    "昭和紀念公園2026秋夜點燈10/29〜11/29，每天16:30〜20:30，銀杏並木只要入園費¥450。西立川站徒步2分，附11/14實訪的黃葉程度與人潮。",
+    "昭和紀念公園的銀杏幾月最美？噴水池11月上旬〜中旬、銀杏大道11月中旬〜下旬。附2026年點燈實績（10/29〜11/29、16:30〜20:30）、門票¥450、日本庭園夜楓票價與西立川站交通，11/14實訪。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "昭和紀念公園銀杏紅葉2026｜點燈時間・最佳時期",
-    description: "噴水池兩側106棵銀杏排成金黃色的牆，傍晚16:30開始點燈。門票、點燈時間、日本庭園夜楓票價與交通一次整理。",
+    title: "昭和紀念公園銀杏紅葉2027｜最佳時期・點燈時間✅實訪",
+    description: "銀杏的最佳時期、點燈時間、門票¥450與日本庭園夜楓票價。附11/14實訪的黃葉程度🍁",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "昭和紀念公園銀杏紅葉2026｜點燈時間・最佳時期",
-    description: "東京立川的金黃銀杏，傍晚點燈超好拍🍁",
+    title: "昭和紀念公園銀杏紅葉2027｜最佳時期・點燈時間✅實訪",
+    description: "銀杏的最佳時期、點燈時間、門票¥450與日本庭園夜楓票價。附11/14實訪的黃葉程度🍁",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "昭和紀念公園銀杏紅葉2026｜點燈時間・最佳時期【實際造訪】",
-  description: "國營昭和紀念公園2026年秋天的銀杏與紅葉。噴水池銀杏並木與自然樹形銀杏大道、日本庭園的夜楓、秋夜點燈的時間與票價，以及11月14日實際造訪的黃葉程度與人潮。",
+  headline: "昭和紀念公園銀杏紅葉2027｜最佳時期・點燈時間✅實訪",
+  description: "昭和紀念公園的銀杏幾月最美？噴水池11月上旬〜中旬、銀杏大道11月中旬〜下旬。附2026年點燈實績（10/29〜11/29、16:30〜20:30）、門票¥450、日本庭園夜楓票價與西立川站交通，11/14實訪。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-11-17T00:00:00+09:00",
-  dateModified: "2026-11-17T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -64,7 +64,7 @@ const breadcrumbJsonLd = {
   "@type": "BreadcrumbList",
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "首頁", item: "https://www.japantrippicks.com" },
-    { "@type": "ListItem", position: 2, name: "昭和紀念公園銀杏紅葉2026", item: PAGE_URL },
+    { "@type": "ListItem", position: 2, name: "昭和紀念公園銀杏紅葉", item: PAGE_URL },
   ],
 };
 
@@ -86,14 +86,14 @@ const spots = [
 
 const relatedLinks = [
   { href: "/showa-kinen-park", label: "🌿 昭和紀念公園門票¥450｜立川景點・四季花海", desc: "門票、休園日、租自行車與四季花期都在這篇" },
-  { href: "/koyo", label: "🍁 東京紅葉2026｜神宮外苑銀杏並木", desc: "都心的銀杏大道，跟昭和紀念公園比一比" },
+  { href: "/koyo", label: "🍁 東京紅葉・銀杏｜神宮外苑銀杏並木時期與交通", desc: "都心的銀杏大道，跟昭和紀念公園比一比" },
   { href: "/kyu-furukawa-garden", label: "🌹 舊古河庭園｜洋館與玫瑰・入園¥150", desc: "康德設計的洋館、玫瑰園與日本庭園，也是東京秋天散步的好去處" },
 ];
 
 const faqItems = [
   {
-    q: "昭和紀念公園的銀杏・紅葉2026什麼時候最好看？",
-    a: "官方的參考時期是：噴水池銀杏並木11月上旬〜中旬、自然樹形銀杏大道11月中旬〜下旬、日本庭園的楓葉11月上旬〜下旬，噴水池那邊會先黃。日本產經新聞11月14日報導銀杏已經到了最佳觀賞期，可以看到23日左右。我們11月14日去的時候，噴水池銀杏並木大部分已經轉黃，但還有幾棵帶著黃綠色。",
+    q: "昭和紀念公園的銀杏・紅葉什麼時候最好看？",
+    a: "官方的參考時期是：噴水池銀杏並木11月上旬〜中旬、自然樹形銀杏大道11月中旬〜下旬、日本庭園的楓葉11月上旬〜下旬，噴水池那邊會先黃。2026年的情況是：日本產經新聞11月14日報導銀杏已經到了最佳觀賞期，可以看到23日左右；我們11月14日去的時候，噴水池銀杏並木大部分已經轉黃，但還有幾棵帶著黃綠色。",
   },
   {
     q: "昭和紀念公園值得去嗎？跟神宮外苑銀杏並木比呢？",
@@ -101,11 +101,11 @@ const faqItems = [
   },
   {
     q: "秋夜點燈是幾點？要另外付錢嗎？",
-    a: "2026年10月29日〜11月29日，每天16:30〜20:30點燈（最後入園20:30、21:00閉園）。點燈地點是自然樹形銀杏大道、噴水池銀杏並木和日本庭園。兩條銀杏只要付入園費（大人¥450、65歲以上¥210、中學生以下免費）就能看；日本庭園16:30以後要另外買「日本庭園點燈觀賞券」。",
+    a: "2027年的時間還沒公布。2026年是10月29日〜11月29日，每天16:30〜20:30點燈（最後入園20:30、21:00閉園）。點燈地點是自然樹形銀杏大道、噴水池銀杏並木和日本庭園。兩條銀杏只要付入園費（大人¥450、65歲以上¥210、中學生以下免費）就能看；日本庭園16:30以後要另外買「日本庭園點燈觀賞券」。",
   },
   {
     q: "日本庭園的夜楓點燈票多少錢？",
-    a: "網路事前購買大人・65歲以上¥1,200、中小學生¥600；當天在園內窗口買是大人・65歲以上¥1,300、中小學生¥700（16:00〜20:00，只收現金）。也有含入園費的套票，事前購買大人¥1,600、65歲以上¥1,410。白天看日本庭園只要入園費，但要在16:00前先出園一次。",
+    a: "2026年的票價：網路事前購買大人・65歲以上¥1,200、中小學生¥600；當天在園內窗口買是大人・65歲以上¥1,300、中小學生¥700（16:00〜20:00，只收現金）。也有含入園費的套票，事前購買大人¥1,600、65歲以上¥1,410。白天看日本庭園只要入園費，但要在16:00前先出園一次。",
   },
   {
     q: "昭和紀念公園怎麼去？晚上要從哪個門進去？",
@@ -121,7 +121,7 @@ const faqItems = [
   },
   {
     q: "園內有秋天限定的美食嗎？",
-    a: "點燈期間有，官方公布的有交流廣場餐廳的楓葉霜淇淋（15:30〜）、銀杏茶屋的蘑菇披薩和熱紅酒、湖畔餐廳小賣店的秋季豬肉味噌湯、溪流廣場餐廳的大學芋霜淇淋等，都賣到20:30。",
+    a: "點燈期間有。2026年官方公布的有交流廣場餐廳的楓葉霜淇淋（15:30〜）、銀杏茶屋的蘑菇披薩和熱紅酒、湖畔餐廳小賣店的秋季豬肉味噌湯、溪流廣場餐廳的大學芋霜淇淋等，都賣到20:30。",
   },
 ];
 
@@ -136,7 +136,7 @@ export default function ShowaKinenKoyoPage() {
         <div className="max-w-2xl xl:max-w-[920px] mx-auto px-4 h-14 flex items-center gap-3">
           <Link href="/" className="text-stone-500 hover:text-stone-800 text-sm">← 返回</Link>
           <span className="text-stone-300">|</span>
-          <span className="text-sm font-semibold text-stone-700 truncate">昭和紀念公園銀杏紅葉2026</span>
+          <span className="text-sm font-semibold text-stone-700 truncate">昭和紀念公園銀杏紅葉</span>
         </div>
       </header>
 
@@ -151,9 +151,41 @@ export default function ShowaKinenKoyoPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          昭和紀念公園銀杏紅葉2026｜點燈時間<br />最佳時期・門票・晚上怎麼逛🍁
+          昭和紀念公園銀杏紅葉2027<br />最佳時期・點燈・門票🍁
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-11-17</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>2026年的點燈已經在11/29結束。</strong>2027年的日期還沒公布，先用2026年的時間來排行程最準👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍂 噴水池銀杏</span>
+              <span className="text-right">11月上旬〜中旬</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍂 銀杏大道</span>
+              <span className="text-right">11月中旬〜下旬</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍁 日本庭園楓葉</span>
+              <span className="text-right">11月上旬〜下旬</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🌙 點燈（2026年）</span>
+              <span className="text-right">10/29〜11/29<br />16:30〜20:30</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💴 門票</span>
+              <span className="text-right">大人¥450・中學生以下免費</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 交通</span>
+              <span className="text-right">西立川站走2分<br />（新宿出發約35〜45分・¥530）</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 時期是官方的參考時期。日本庭園晚上要另外買票，2026年事前¥1,200。冬天〜夏天想去的人，請看<Link href="/showa-kinen-park" className="text-blue-600 underline underline-offset-2">昭和紀念公園的四季花海</Link>。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -162,7 +194,7 @@ export default function ShowaKinenKoyoPage() {
             東京立川的<strong>國營昭和紀念公園（Showa Kinen Park／Showa Kinen Koen）</strong>，是東京近郊的<strong>賞楓推薦（推介）好去處</strong>🍂 秋天最有名的是兩條<strong>銀杏並木</strong>：一條在入口的<strong>噴水池兩側</strong>，一條是不修剪、讓樹自然長開的<strong>銀杏大道</strong>，再加上日本庭園約300棵楓樹的<strong>夜楓</strong>。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            2026年的<strong>黃葉・紅葉祭＆秋夜點燈</strong>是<strong>10月29日〜11月29日</strong>，每天<strong>16:30〜20:30點燈（亮燈）</strong>，看銀杏只要付<strong>入園費大人¥450</strong>。我們在<strong>11月14日（週六）</strong>傍晚去了噴水池銀杏並木，把黃葉程度、人潮、點燈時間和票價整理成這篇。
+            2026年的<strong>黃葉・紅葉祭＆秋夜點燈</strong>是<strong>10月29日〜11月29日</strong>（已經結束），每天<strong>16:30〜20:30點燈（亮燈）</strong>，看銀杏只要付<strong>入園費大人¥450</strong>。我們在<strong>11月14日（週六）</strong>傍晚去了噴水池銀杏並木，把黃葉程度、人潮、點燈時間和票價整理成這篇。
           </p>
         </section>
 
@@ -237,7 +269,7 @@ export default function ShowaKinenKoyoPage() {
             </div>
 
             <div className="flex flex-wrap gap-2 mb-4">
-              {["🍁 10/29〜11/29 點燈", "🌙 16:30〜20:30", "🍂 銀杏204棵", "💴 入園¥450", "🚃 西立川站徒步2分"].map((t) => (
+              {["🍁 2026年點燈10/29〜11/29", "🌙 16:30〜20:30", "🍂 銀杏204棵", "💴 入園¥450", "🚃 西立川站徒步2分"].map((t) => (
                 <span key={t} className="text-xs bg-orange-50 text-orange-700 border border-orange-200 px-3 py-1 rounded-full">{t}</span>
               ))}
             </div>
@@ -246,9 +278,9 @@ export default function ShowaKinenKoyoPage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都立川市綠町3173</p>
               <p className="text-xs text-stone-600 ib ib-train">JR青梅線「西立川」站公園口 徒步約2分（西立川口）／JR中央線「立川」站北口 徒步約18分（立川口）</p>
-              <p className="text-xs text-stone-600 ib ib-clock">點燈期間 收費區9:30〜21:00（點燈16:30〜20:30，16:30以後只開西立川口・立川口）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">2026年點燈期間 收費區9:30〜21:00（點燈16:30〜20:30，16:30以後只開西立川口・立川口）</p>
               <p className="text-xs text-stone-600 ib ib-yen">入園 大人¥450／65歲以上¥210／中學生以下免費（當天可再入園）</p>
-              <p className="text-xs text-stone-600">🏯 日本庭園夜楓點燈票：事前¥1,200（中小學生¥600）／當天窗口¥1,300（¥700・只收現金）</p>
+              <p className="text-xs text-stone-600">🏯 日本庭園夜楓點燈票（2026年）：事前¥1,200（中小學生¥600）／當天窗口¥1,300（¥700・只收現金）</p>
               <p className="text-xs text-stone-600">💳 入園費、停車費與部分餐廳可用電子支付；晚上的園內巴士只能電子支付</p>
               <p className="text-xs text-stone-600">⏱️ 建議預留約2小時（白天看黃葉＋傍晚看點燈）</p>
               <p className="text-xs text-stone-600">🅿️ 普通車¥900／天（晚上只能用立川口・西立川口停車場）</p>
@@ -279,7 +311,7 @@ export default function ShowaKinenKoyoPage() {
         {/* 夜のグルメ */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">晚上的秋季限定美食（必食）🍠</h2>
-          <p className="text-sm text-stone-600 leading-relaxed mb-2">點燈期間，園內的餐廳和小賣店會賣秋天限定的餐點（官方公布，都賣到20:30）：</p>
+          <p className="text-sm text-stone-600 leading-relaxed mb-2">點燈期間，園內的餐廳和小賣店會賣秋天限定的餐點。這是2026年官方公布的內容（都賣到20:30），明年可能會換：</p>
           <ul className="space-y-1.5 text-sm text-stone-600">
             <li>🍦 <strong>楓葉霜淇淋</strong>：交流廣場餐廳，15:30〜</li>
             <li>🍷 <strong>熱紅酒・蘑菇披薩</strong>：銀杏茶屋</li>
@@ -293,7 +325,7 @@ export default function ShowaKinenKoyoPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">昭和紀念公園賞楓小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 2026年銀杏的最佳觀賞期是<strong>11月中旬〜23日左右</strong>，點燈到<strong>11月29日</strong></li>
+            <li>✅ 2026年銀杏的最佳觀賞期是<strong>11月中旬〜23日左右</strong>，2027年就先抓<strong>11月中旬</strong>，10月再確認官網的點燈日期</li>
             <li>✅ 想看自然樹形銀杏大道就從<strong>西立川口</strong>進（西立川站走2分）</li>
             <li>✅ 兩條銀杏的點燈<strong>只要入園費</strong>，日本庭園晚上才要另外買票</li>
             <li>✅ 日本庭園的當天窗口票<strong>只收現金</strong>，先準備好零錢💴</li>
@@ -307,7 +339,7 @@ export default function ShowaKinenKoyoPage() {
           <p className="text-sm text-stone-600 leading-relaxed mb-4">
             噴水池兩邊排滿金黃色的銀杏，燈一亮，整條水池都閃閃發光✨<br />
             從新宿搭電車不到1小時，就能看到這麼大片的秋天。<br />
-            11月底前來立川，白天看黃葉、晚上看點燈，一次享受兩種風景🍁
+            11月來立川，白天看黃葉、晚上看點燈，一次享受兩種風景🍁
           </p>
           <div className="flex items-start gap-3 bg-yellow-50 border border-yellow-200 rounded-2xl p-4">
             <div className="text-3xl shrink-0">🐥</div>

@@ -8,15 +8,14 @@ import RelatedArticles from "../components/RelatedArticles";
 import FaqSection from "../components/FaqSection";
 import { photoStyle } from "@/lib/photoDims";
 
-import MapButton from "../components/MapButton";
 import MapListCard from "../components/MapListCard";
 const PAGE_URL = "https://www.japantrippicks.com/ginza-apollo";
-const OG_IMAGE = "/ginza-apollo/apollo-1.jpg";
+const OG_IMAGE = "/ginza-apollo/sophie-1.jpg";
 
 export const metadata: Metadata = {
-  title: "THE APOLLO 銀座＆Sophie｜希臘・義大利料理✅實訪",
+  title: "THE APOLLO 銀座已閉店｜同區推薦Sophie義大利料理",
   description:
-    "銀座Nouvo 11樓的希臘料理「THE APOLLO」，和東京EDITION銀座14樓的義大利料理「Sophie」。晚餐5道菜¥10,500起，附交通・菜單・價格。",
+    "銀座的希臘料理THE APOLLO已在2026年10月31日結束營業，新店還沒公布。想在銀座吃一頓好的，可以看東京EDITION銀座14樓的義大利料理Sophie：晚餐4道菜¥8,500起，附菜單、營業時間與訂位。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,19 +28,19 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "THE APOLLO 銀座＆Sophie at EDITION｜希臘・義大利料理2選",
-    description: "銀座的希臘料理THE APOLLO，和飯店14樓的義大利料理Sophie。附交通・菜單・價格。",
+    title: "THE APOLLO 銀座已閉店｜同區推薦Sophie義大利料理",
+    description: "THE APOLLO銀座店在2026/10/31結束營業。同樣在銀座的Sophie：晚餐¥8,500起，附菜單與訂位🍝",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
     alternateLocale: ["zh_HK"],
     siteName: "Japan Trip Picks",
-    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "銀座美食推薦・THE APOLLO希臘料理" }],
+    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "Sophie at EDITION 的布拉塔起司（burrata）配番茄與芝麻葉" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "THE APOLLO 銀座＆Sophie｜希臘・義大利料理2選",
-    description: "銀座的希臘料理分享盤，和東京EDITION銀座的義大利晚餐套餐🍝",
+    title: "THE APOLLO 銀座已閉店｜同區推薦Sophie義大利料理",
+    description: "THE APOLLO銀座店在2026/10/31結束營業。同樣在銀座的Sophie：晚餐¥8,500起，附菜單與訂位🍝",
     images: [OG_IMAGE],
   },
 };
@@ -49,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "THE APOLLO 銀座＆Sophie at EDITION｜希臘・義大利料理2選【實際造訪】",
-  description: "銀座的希臘料理「THE APOLLO」與東京EDITION銀座14樓的義大利料理「Sophie at EDITION」。",
+  headline: "THE APOLLO 銀座已閉店｜同區推薦Sophie義大利料理",
+  description: "銀座的希臘料理THE APOLLO已在2026年10月31日結束營業，新店還沒公布。想在銀座吃一頓好的，可以看東京EDITION銀座14樓的義大利料理Sophie：晚餐4道菜¥8,500起，附菜單、營業時間與訂位。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-10-16T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -97,13 +96,11 @@ const relatedLinks = [
 ];
 
 const faqs = [
-  { q: "需要訂位嗎？", a: "是話題餐廳，晚餐時段建議先訂位。店在銀座Nouvo的11樓，從銀座站走過去就到。" },
-  { q: "適合幾個人去？", a: "菜色以地中海風的分享盤為主，2〜4人一起點最好分。招牌的起司（芝士）料理幾乎每桌都會點。" },
-  { q: "預算大概要抓多少？", a: "午餐約¥3,000起、晚餐約¥8,000起，套餐¥15,000起。想用比較輕的預算吃到同一間店的味道，午餐時段最划算。" },
-  { q: "從銀座站走幾分鐘？幾點營業？", a: "東京Metro銀座線・丸之內線・日比谷線「銀座」駅徒歩約2分，店在銀座Nouvo的11樓。營業11:00〜22:00（會依時期變動），晚餐時段強烈建議先訂位。" },
-  { q: "Sophie at EDITION 是什麼樣的餐廳？", a: "東京EDITION銀座（東京エディション銀座）飯店14樓的義大利料理餐廳，以都會風的Trattoria為概念，招牌是自家製義大利麵。2026年6月3日重新開幕，主廚是來自義大利普利亞（Puglia）的Marco Violano。" },
+  { q: "THE APOLLO 銀座還有開嗎？", a: "沒有了。官網公告，因為所在的大樓要改裝，銀座店在2026年10月31日（六）結束營業。現在去銀座Nouvo的11樓也吃不到。" },
+  { q: "THE APOLLO 會重新開店嗎？", a: "官網說希望早日重新開店，但時間和地點都還沒公布（2026年12月確認）。決定之後會在官網和Instagram公告。" },
+  { q: "Sophie at EDITION 是什麼樣的餐廳？", a: "東京EDITION銀座飯店14樓的義大利料理餐廳，以都會風的Trattoria為概念，招牌是自家製義大利麵。2026年6月3日重新開幕，主廚是來自義大利普利亞（Puglia）的Marco Violano。" },
   { q: "Sophie 的價格多少？要訂位嗎？", a: "官方公布的晚餐套餐：4道菜¥8,500起、5道菜¥10,500起（含稅與服務費），午餐3道菜¥5,500起。可以在TableCheck線上訂位，晚餐建議先訂。另外也有早餐、下午茶和咖啡吧時段。" },
-  { q: "Sophie at EDITION 怎麼去？", a: "地址是東京都中央區銀座2-8-13（東京EDITION銀座14F）。有樂町線「銀座一丁目」駅約190公尺、「銀座」駅約290公尺，走路都在5分鐘以內。" },
+  { q: "Sophie at EDITION 怎麼去？", a: "地址是東京都中央區銀座2-8-13（東京EDITION銀座14F）。有樂町線「銀座一丁目」站約190公尺、「銀座」站約290公尺，走路都在5分鐘以內。" },
 ];
 
 export default function GinzaApolloPage() {
@@ -132,118 +129,53 @@ export default function GinzaApolloPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          THE APOLLO 銀座＆Sophie at EDITION<br />銀座的希臘料理・義大利料理2選🍽️
+          THE APOLLO 銀座已閉店｜<br />改去Sophie｜菜單・價格🍝
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-10-16</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>THE APOLLO 銀座店在2026年10月31日結束營業了。</strong>官網說因為大樓改裝，想早點重新開店，但新店的時間和地點還沒公布。同樣在銀座，可以改去Sophie👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍝 Sophie</span>
+              <span className="text-right">東京EDITION銀座14樓<br />義大利料理</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚇 交通</span>
+              <span className="text-right">銀座一丁目站走約190公尺<br />銀座站走約290公尺</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💴 晚餐</span>
+              <span className="text-right">4道菜¥8,500／5道菜¥10,500</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥂 午餐</span>
+              <span className="text-right">3道菜¥5,500起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕘 時間</span>
+              <span className="text-right">午餐12:00〜15:00<br />晚餐17:30〜22:00</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ Sophie的價格含稅・服務費（2026年12月確認TableCheck與官網）。年末年始的菜單和時段會不同，訂位時請確認。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
-          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">在銀座感受地中海陽光！話題希臘料理</h2>
+          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">THE APOLLO 結束了，銀座晚餐改去哪？</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
-            來東京旅遊，<strong>銀座</strong>是不可錯過的高級美食區🏙️ 從米其林星級壽司、和牛鐵板燒到世界各國料理應有盡有。
+            來自澳洲雪梨的希臘料理<strong>「THE APOLLO」</strong>，2016年春天在銀座開店，陪了大家10年，在<strong>2026年10月31日結束營業</strong>。如果你的行程表裡還寫著它，記得先換掉。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            這次推薦（推介）的<strong>「THE APOLLO」</strong>是來自<strong>澳洲雪梨的人氣希臘料理餐廳</strong>，2016年春天進駐銀座🇬🇷 位於銀座Nouvo大樓11樓的時尚空間，提供地中海風味的<strong>分享盤式料理</strong>，是銀座最具話題的多人聚餐勝地✨
-          </p>
-          <p className="text-sm text-stone-600 leading-relaxed mt-2">
-            另一間是<strong>東京EDITION銀座</strong>飯店14樓的義大利料理<strong>「Sophie at EDITION」</strong>🍝 可以安安靜靜吃一套晚餐套餐，適合紀念日或想好好吃一頓的晚上。
+            同樣在銀座，我們實際去吃過的還有<strong>東京EDITION銀座</strong>飯店（酒店）14樓的義大利料理<strong>「Sophie at EDITION」</strong>🍝 可以安安靜靜吃一套晚餐，適合紀念日或想好好吃一頓的晚上。
           </p>
         </section>
 
         <PrepBannerCompact />
 
         {/* Shop */}
-        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">銀座美食推薦・2選（持續更新中）</h2>
-
-        <section className="bg-white rounded-3xl border border-stone-100 shadow-sm overflow-hidden mb-8 card-split">
-          <div className="photo-strip">
-            {photos.map((src, i) => (
-              <div key={i} className="relative bg-stone-100" style={photoStyle(src)}>
-                <Image
-                  src={src}
-                  alt="THE APOLLO 銀座 - 銀座美食推薦"
-                  fill
-                  sizes="33vw"
-                  className="object-cover"
-                  {...(i === 0 ? { priority: true } : {})}
-                />
-              </div>
-            ))}
-          </div>
-
-          <div className="p-5">
-            <div className="flex items-center gap-3 mb-3">
-              <div className="w-8 h-8 rounded-full bg-red-500 text-white flex items-center justify-center text-sm font-black shrink-0">1</div>
-              <div>
-                <h3 className="text-base font-black text-stone-800">THE APOLLO 銀座</h3>
-                <span className="text-xs text-stone-400">Modern Greek Restaurant</span>
-              </div>
-            </div>
-
-            <p className="text-sm text-stone-600 leading-relaxed mb-3">
-              來自澳洲雪梨的<strong>現代希臘料理餐廳</strong>，2016年春季在銀座開幕。位於<strong>銀座Nouvo 11樓</strong>，從窗外可以俯瞰銀座街景🏙️ 餐廳走時尚摩登路線，白色為基調搭配開放式廚房，氛圍輕鬆又有質感。
-            </p>
-
-            <div className="bg-red-50 border border-red-100 rounded-xl px-4 py-3 mb-3">
-              <p className="text-xs font-bold text-red-500 mb-1">✨ 推薦給旅客的理由</p>
-              <p className="text-sm text-stone-600 leading-relaxed">
-                招牌的<strong>「Saganaki Cheese」</strong>（烤起司（芝士）淋蜂蜜）是必點🧀 烤得金黃酥脆的起司搭配蜂蜜與奧勒岡，鹹甜交融超級療癒。其他像<strong>烤龍蝦、和牛菲力</strong>、希臘風味沙拉等都是分享盤式料理，<strong>2〜4人聚餐</strong>最划算。在銀座難得能吃到正宗希臘料理，氛圍也超適合約會💕
-              </p>
-            </div>
-
-            <div className="flex flex-wrap gap-2 mb-4">
-              {["🇬🇷 希臘料理", "🧀 招牌烤起司", "🍷 分享盤式", "💕 約會推薦", "🏙️ 11樓景觀"].map((t) => (
-                <span key={t} className="text-xs bg-red-50 text-red-700 border border-red-200 px-3 py-1 rounded-full">{t}</span>
-              ))}
-            </div>
-
-            {/* 推薦菜單 */}
-            <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 mb-3">
-              <p className="text-xs font-bold text-amber-700 mb-2">🍽️ 必點菜單</p>
-              <ul className="text-xs text-stone-600 space-y-1">
-                <li>・<strong>Saganaki Cheese</strong>（烤起司淋蜂蜜）—— 人氣No.1招牌</li>
-                <li>・<strong>烤龍蝦</strong>—— 主菜推薦，份量十足</li>
-                <li>・<strong>和牛菲力</strong>—— 用希臘風味烹調的高級和牛</li>
-                <li>・<strong>希臘沙拉</strong>—— 經典菲達起司配橄欖</li>
-                <li>・<strong>Pita麵包＆沾醬拼盤</strong></li>
-              </ul>
-            </div>
-
-            <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
-              <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
-              <p className="text-xs text-stone-600 ib ib-pin">東京都中央區銀座5-2-1 銀座Nouvo 11F</p>
-              <MapButton name="THE APOLLO 銀座" address="東京都中央區銀座5-2-1 銀座Nouvo 11F" />
-              <p className="text-xs text-stone-600 ib ib-train">東京メトロ銀座線・丸之內線・日比谷線「銀座」駅 徒歩約2分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">11:00〜22:00（時期變動）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">午餐 ¥3,000〜／晚餐 ¥8,000〜／套餐 ¥15,000〜</p>
-              <p className="text-xs text-stone-600">📞 03-3572-4200（建議預約）</p>
-            </div>
-
-            <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
-              <span className="text-sm shrink-0">💡</span>
-              <p className="text-xs text-stone-600">分享盤料理建議2〜4人前往，可以點各種料理一起品嚐！晚餐強烈建議提前預約</p>
-            </div>
-
-            <div className="flex flex-wrap gap-3">
-              <a
-                href="https://theapollo.jp/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2"
-              >
-                🔗 官方網站
-              </a>
-              <a
-                href="https://www.instagram.com/theapolloginza/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2"
-              >
-                📷 Instagram
-              </a>
-            </div>
-          </div>
-        </section>
+        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">銀座美食推薦（推介）：Sophie at EDITION</h2>
 
         {/* Sophie at EDITION */}
         <section className="bg-white rounded-3xl border border-stone-100 shadow-sm overflow-hidden mb-8 card-split">
@@ -255,7 +187,7 @@ export default function GinzaApolloPage() {
                   const photo = sophiePhotos[i];
                   return (
                     <div key={photo.src} className="relative bg-stone-100" style={photoStyle(photo.src)}>
-                      <Image src={photo.src} alt={photo.alt} fill sizes="(min-width: 640px) 460px, 50vw" className="object-cover" />
+                      <Image src={photo.src} alt={photo.alt} fill priority={i === sophieRows[0][0]} sizes="(min-width: 640px) 460px, 50vw" className="object-cover" />
                     </div>
                   );
                 })}
@@ -265,15 +197,15 @@ export default function GinzaApolloPage() {
 
           <div className="p-5">
             <div className="flex items-center gap-3 mb-3">
-              <div className="w-8 h-8 rounded-full bg-red-500 text-white flex items-center justify-center text-sm font-black shrink-0">2</div>
+              <div className="w-8 h-8 rounded-full bg-red-500 text-white flex items-center justify-center text-sm font-black shrink-0">1</div>
               <div>
                 <h3 className="text-base font-black text-stone-800">Sophie at EDITION（東京EDITION銀座）</h3>
-                <span className="text-xs text-stone-400">ソフィー アット エディション・Italian Trattoria</span>
+                <span className="text-xs text-stone-400">Italian Trattoria</span>
               </div>
             </div>
 
             <p className="text-sm text-stone-600 leading-relaxed mb-3">
-              位在<strong>東京EDITION銀座</strong>（東京エディション銀座）飯店<strong>14樓</strong>的義大利料理餐廳。以都會風的<strong>Trattoria（義式小餐館）</strong>為概念，招牌是<strong>自家製義大利麵</strong>，用日本與義大利的食材做傳統義大利菜🇮🇹 2026年6月3日重新開幕，主廚是來自義大利南部普利亞（Puglia）的 Marco Violano。
+              位在<strong>東京EDITION銀座</strong>飯店<strong>14樓</strong>的義大利料理餐廳。以都會風的<strong>Trattoria（義式小餐館）</strong>為概念，招牌是<strong>自家製義大利麵</strong>，用日本與義大利的食材做傳統義大利菜🇮🇹 2026年6月3日重新開幕，主廚是來自義大利南部普利亞（Puglia）的 Marco Violano。
             </p>
             <p className="text-sm text-stone-600 leading-relaxed mb-3">
               店內是淺木色的大圓桌配<strong>淺綠色的椅子</strong>，桌上點著蠟燭、插著粉紅色的花，燈光偏暗很有氣氛。早餐、午餐、下午茶到晚餐都有營業，一整天都能來。
@@ -301,14 +233,14 @@ export default function GinzaApolloPage() {
                 <li>・單點例：培根蛋汁麵（Carbonara）¥2,800、檸檬酒巴巴蛋糕 ¥2,000</li>
               </ul>
               <p className="text-[11px] text-stone-500 leading-relaxed mt-2 pt-2 border-t border-amber-200">
-                ※ 套餐內容會隨季節更換。TableCheck 上也有秋季5道菜套餐（¥10,500）和加葡萄酒搭配的方案。
+                ※ 套餐內容會隨季節更換。TableCheck 上現在是冬季菜單：4道菜¥8,500、5道菜¥10,500、5道菜加一杯氣泡酒¥11,500、5道菜加4種葡萄酒¥23,000。
               </p>
             </div>
 
             <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都中央區銀座2-8-13 東京EDITION銀座 14F</p>
-              <p className="text-xs text-stone-600 ib ib-train">有樂町線「銀座一丁目」駅 約190m／「銀座」駅 約290m（徒步5分以內）</p>
+              <p className="text-xs text-stone-600 ib ib-train">有樂町線「銀座一丁目」站 約190m／「銀座」站 約290m（徒步5分以內）</p>
               <p className="text-xs text-stone-600 ib ib-clock">早餐 7:00〜10:30／午餐 12:00〜15:00／下午茶 12:00〜17:00／晚餐 17:30〜22:00（L.O. 21:00）</p>
               <p className="text-xs text-stone-600 ib ib-yen">晚餐 ¥8,500〜／午餐 ¥5,500〜</p>
               <p className="text-xs text-stone-600">📅 可在 TableCheck 線上訂位（晚餐建議先訂）</p>
@@ -317,7 +249,7 @@ export default function GinzaApolloPage() {
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
               <span className="text-sm shrink-0">💡</span>
-              <p className="text-xs text-stone-600">想用比較輕的預算體驗，可以選<strong>午餐套餐</strong>或<strong>下午茶</strong>。TableCheck 上9月1日〜11月16日有和義大利品牌 Valextra 合作的下午茶（¥7,500起）</p>
+              <p className="text-xs text-stone-600">想用比較輕的預算體驗，可以選<strong>午餐套餐</strong>或<strong>下午茶</strong>（12:00〜17:00，L.O. 15:00）。季節主題會換，要訂的時候看 TableCheck 最準</p>
             </div>
 
             <div className="flex flex-wrap gap-3">
@@ -349,30 +281,85 @@ export default function GinzaApolloPage() {
           </div>
         </section>
 
+        <section className="bg-white rounded-3xl border border-stone-100 shadow-sm overflow-hidden mb-8 card-split">
+          <div className="photo-strip">
+            {photos.map((src, i) => (
+              <div key={i} className="relative bg-stone-100" style={photoStyle(src)}>
+                <Image
+                  src={src}
+                  alt="THE APOLLO 銀座（已結束營業）的希臘料理"
+                  fill
+                  sizes="33vw"
+                  className="object-cover"
+                />
+              </div>
+            ))}
+          </div>
+
+          <div className="p-5">
+            <div className="flex items-center gap-3 mb-3">
+              <div className="w-8 h-8 rounded-full bg-stone-400 text-white flex items-center justify-center text-sm font-black shrink-0">2</div>
+              <div>
+                <h3 className="text-base font-black text-stone-800">THE APOLLO 銀座（已結束營業）</h3>
+                <span className="text-xs text-stone-400">Modern Greek Restaurant</span>
+              </div>
+            </div>
+
+            <p className="text-sm text-stone-600 leading-relaxed mb-3">
+              來自澳洲雪梨的<strong>現代希臘料理餐廳</strong>，2016年春天到2026年10月31日在銀座Nouvo的11樓營業。招牌是<strong>烤起司（芝士）淋蜂蜜（Saganaki Cheese）</strong>，照片是我們當時吃的。
+            </p>
+
+            <div className="bg-red-50 border border-red-100 rounded-xl px-4 py-3 mb-3">
+              <p className="text-xs font-bold text-red-500 mb-1">📢 官網公告（2026年12月確認）</p>
+              <p className="text-sm text-stone-600 leading-relaxed">
+                因為所在的大樓改裝，銀座店在<strong>2026年10月31日（六）結束營業</strong>。希望早日重新開店，時間和地點決定後會在官網和Instagram公告。
+              </p>
+            </div>
+
+            <div className="flex flex-wrap gap-3">
+              <a
+                href="https://theapollo.jp/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2"
+              >
+                🔗 官方網站
+              </a>
+              <a
+                href="https://www.instagram.com/theapolloginza/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2"
+              >
+                📷 Instagram
+              </a>
+            </div>
+          </div>
+        </section>
+
         {/* 旅遊小建議 */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">銀座美食小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ THE APOLLO 是<strong>分享盤式料理</strong>，2人以上前往最划算</li>
-            <li>✅ 晚餐熱門時段（19:00〜21:00）建議<strong>提前1〜2週預約</strong></li>
-            <li>✅ <strong>午餐套餐</strong>CP值較高，¥3,000左右就能體驗</li>
+            <li>✅ 晚餐建議<strong>先在TableCheck訂位</strong>，週末和紀念日更要早一點</li>
+            <li>✅ 想省一點就選<strong>午餐套餐</strong>，3道菜¥5,500起</li>
             <li>✅ 服裝建議smart casual（餐廳氛圍較高級）</li>
-            <li>✅ <strong>Sophie</strong>想吃得輕鬆一點就選午餐或下午茶，晚餐套餐從¥8,500起🍝</li>
-            <li>✅ 銀座站徒步2分，吃完可以順遊GINZA SIX、和光等百貨🛍️</li>
+            <li>✅ 一天都有營業，也可以只去<strong>下午茶</strong>（12:00〜17:00，L.O. 15:00）🍰</li>
+            <li>✅ 離銀座站走路5分以內，吃完可以順遊GINZA SIX、和光等百貨🛍️</li>
           </ul>
         </section>
 
         {/* ぽやぴよ */}
         <div className="bg-white rounded-3xl border border-yellow-200 shadow-sm p-6 mb-10">
           <p className="text-sm text-stone-600 leading-relaxed mb-4">
-            在銀座難得能吃到正宗希臘料理，氛圍時尚又有質感✨<br />
-            多人分享選THE APOLLO，兩個人好好吃一套晚餐就選Sophie 🍷
+            THE APOLLO 結束營業真的很可惜，等它重新開店🥹<br />
+            在那之前，想在銀座兩個人好好吃一套晚餐，就選Sophie 🍷
           </p>
           <div className="flex items-start gap-3 bg-yellow-50 border border-yellow-200 rounded-2xl p-4">
             <div className="text-3xl shrink-0">🐥</div>
             <div>
               <p className="text-sm font-semibold text-stone-700 mb-0.5">ぽやぴよ的話</p>
-              <p className="text-sm text-stone-600">「招牌烤起司淋蜂蜜真的會上癮，鹹甜交融的滋味太棒了🧀」</p>
+              <p className="text-sm text-stone-600">「提拉米蘇上面插著EDITION的巧克力片，記得先拍再吃🍫」</p>
             </div>
           </div>
         </div>
