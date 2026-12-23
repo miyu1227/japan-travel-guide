@@ -16,9 +16,9 @@ const PAGE_URL = "https://www.japantrippicks.com/katsunuma";
 const OG_IMAGE = "/katsunuma/cover.jpg";
 
 export const metadata: Metadata = {
-  title: "山梨勝沼一泊二日｜酒莊品酒・採桃・石和溫泉🍇",
+  title: "山梨勝沼酒莊2天1夜｜新宿出發・品酒¥3,000・採桃✅實訪",
   description:
-    "搭中央線到「勝沼ぶどう郷」，走進日本葡萄酒的故鄉山梨勝沼。銀月食堂・シャトー・メルシャン酒莊品酒・石和溫泉住宿・採桃體驗完整記錄。附交通・預約資訊。",
+    "山梨勝沼怎麼玩？新宿搭特急約1小時40分〜2小時・¥3,110。Château Mercian酒莊品酒導覽¥3,000、葡萄之丘試飲¥2,200、採桃¥1,760、石和溫泉住一晚，附交通與季節。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -31,8 +31,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "山梨勝沼一泊二日｜葡萄鄉美食＆シャトー・メルシャン酒莊＆石和溫泉住宿＆採桃體驗",
-    description: "東京近郊！勝沼葡萄鄉一泊二日。銀月食堂・Château Mercian・石和溫泉ホテル甲子園・採桃・信玄餅・鳥もつ煮完整指南。",
+    title: "山梨勝沼酒莊2天1夜｜新宿出發・品酒¥3,000・採桃✅實訪",
+    description: "新宿搭特急約1小時40分〜2小時。酒莊品酒・採桃・石和溫泉2天1夜🍇",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -42,8 +42,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "山梨勝沼一日遊｜葡萄鄉美食＆酒莊之旅",
-    description: "東京近郊葡萄酒故鄉！在地食堂＆シャトー・メルシャン酒莊品酒導覽🍇🍷",
+    title: "山梨勝沼酒莊2天1夜｜新宿出發・品酒¥3,000・採桃✅實訪",
+    description: "新宿搭特急約1小時40分〜2小時。酒莊品酒・採桃・石和溫泉2天1夜🍇",
     images: [OG_IMAGE],
   },
 };
@@ -51,14 +51,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "山梨勝沼一日遊｜葡萄鄉美食＆シャトー・メルシャン酒莊之旅【實際造訪】",
-  description: "東京近郊勝沼ぶどう郷葡萄鄉一日遊：在地食堂「銀月食堂」與シャトー・メルシャン酒莊品酒導覽。",
+  headline: "山梨勝沼酒莊2天1夜｜新宿出發・品酒¥3,000・採桃✅實訪",
+  description: "山梨勝沼怎麼玩？新宿搭特急約1小時40分〜2小時・¥3,110。Château Mercian酒莊品酒導覽¥3,000、葡萄之丘試飲¥2,200、採桃¥1,760、石和溫泉住一晚，附交通與季節。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-07-21T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -119,7 +119,8 @@ const relatedLinks = [
 ];
 
 const faqs = [
-  { q: "從東京怎麼去？", a: "搭JR中央線到「勝沼ぶどう郷」駅。車站到各酒莊有一段距離，接駁多半靠計程車（的士）或自駕。" },
+  { q: "從東京怎麼去？", a: "從新宿搭JR特急かいじ到「勝沼ぶどう郷」站，約1小時40分〜2小時、¥3,110（多數班次要在途中換一次普通車）。只搭普通車約2小時、¥2,090。車站到各酒莊有一段距離，接駁多半靠計程車（的士）或自駕。" },
+  { q: "勝沼葡萄之丘（ぶどうの丘）怎麼去？可以試喝嗎？", a: "從勝沼ぶどう郷站徒步約15〜20分（有上下坡），計程車約5分。地下酒窖付¥2,200買試飲杯就能試喝，9:00〜17:30。2027年1月18日〜2月5日設備檢查休館，溫泉「天空の湯」整修中，預計2027年春天重開。" },
   { q: "採水果要預約嗎？", a: "採桃、採葡萄多半是預約制而且有季節限制，出發前先確認當期的開放時間。酒莊的付費品酒也建議先查好時段。" },
   { q: "勝沼・山梨可以買什麼伴手禮（手信）？", a: "回程順路去「桔梗信玄餅工場」最有效率。信玄餅是山梨的代表伴手禮，常溫保存，很適合帶回台灣・香港送人；工場可以參觀，裡面的咖啡廳（咖啡店）還吃得到信玄餅霜淇淋。" },
   { q: "下雨天去也可以嗎？", a: "酒莊行程本來就是室內為主，影響不大。シャトー・メルシャン的品酒空間旁有爬滿葡萄藤的露台庭園，下雨天反而別有一番療癒感。只有採桃、採葡萄這類戶外體驗會受天氣影響，出發前先跟果園確認。" },
@@ -153,15 +154,47 @@ export default function KatsunumaPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          山梨勝沼＆石和溫泉一泊二日｜<br />葡萄鄉美食・酒莊・採桃🍇🍑
+          山梨勝沼2天1夜｜<br />酒莊品酒・採桃・石和溫泉🍇
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-07-21</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>勝沼（勝沼ぶどう郷）</strong>是日本葡萄酒的故鄉，從新宿搭特急就能到👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 從新宿</span>
+              <span className="text-right">特急 約1小時40分〜2小時・¥3,110</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💴 省錢</span>
+              <span className="text-right">普通車 約2小時・¥2,090</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍷 酒莊導覽</span>
+              <span className="text-right">Château Mercian 約90分・¥3,000（預約）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍇 葡萄之丘</span>
+              <span className="text-right">地下酒窖試飲¥2,200</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍑 採桃</span>
+              <span className="text-right">6/20左右〜8月下旬・¥1,760</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍇 採葡萄</span>
+              <span className="text-right">7月中旬〜11月中旬</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月查詢。葡萄之丘1/18〜2/5休館，溫泉整修到2027年春天。未滿20歲不能喝酒。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">從東京出發！葡萄酒故鄉「勝沼」＆石和溫泉一泊二日</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
-            從新宿搭中央線特急約1個多小時，就能抵達山梨縣的<strong>「勝沼ぶどう郷」</strong>車站🍇 這裡是<strong>日本葡萄酒的發源地</strong>，四周被葡萄園與酒莊環繞，是東京近郊很適合安排一泊二日小旅行的地方。
+            從新宿搭中央線特急約1小時40分〜2小時，就能抵達山梨縣的<strong>「勝沼ぶどう郷」</strong>車站🍇 這裡是<strong>日本葡萄酒的發源地</strong>，四周被葡萄園與酒莊環繞，是東京近郊很適合安排一泊二日小旅行的地方。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
             這次從「勝沼ぶどう郷」駅出發，造訪了車站旁的在地食堂<strong>「銀月食堂」</strong>、日本代表性酒莊<strong>「シャトー・メルシャン」</strong>，並住進<strong>石和溫泉「銘庭の宿 ホテル甲子園」</strong>享受溫泉＆桑拿🧖 隔天到<strong>「あすなろ園」</strong>採桃🍑、順路去<strong>「桔梗信玄餅工場」</strong>買伴手禮（手信），最後在<strong>「里の駅 いちのみや」</strong>吃山梨B級美食鳥もつ煮＆葡萄汁。以下是實際造訪的完整紀錄✨
@@ -320,8 +353,8 @@ export default function KatsunumaPage() {
               <p className="text-xs text-stone-600 ib ib-pin">山梨県甲州市勝沼町下岩崎1425-1</p>
               <MapButton name="シャトー・メルシャン（勝沼酒莊）" address="山梨県甲州市勝沼町下岩崎1425-1" />
               <p className="text-xs text-stone-600 ib ib-train">JR「勝沼ぶどう郷」駅搭計程車（的士）約8分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">葡萄酒藝廊・商店 10:00〜16:30（年末年始休）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">Discovery Tour ¥3,000（約90分・限額10名・需預約）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">葡萄酒商店 10:00〜16:30・付費試飲櫃台到16:00（年末年始休・冬天不定期休）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">Discovery Tour ¥3,000（約90分・限額10名・需預約・限20歲以上）</p>
             </div>
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
@@ -394,7 +427,7 @@ export default function KatsunumaPage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">山梨県笛吹市石和町松本394</p>
               <MapButton name="銘庭の宿 ホテル甲子園" address="山梨県笛吹市石和町松本394" />
-              <p className="text-xs text-stone-600 ib ib-train">JR中央線「石和溫泉」駅 徒歩約10分／提供接駁</p>
+              <p className="text-xs text-stone-600 ib ib-train">JR中央線「石和溫泉」站 徒步約10分（新宿搭特急直達約1小時38分・¥4,000）</p>
               <p className="text-xs text-stone-600 ib ib-clock">Check-in 15:00／Check-out 10:00</p>
               <p className="text-xs text-stone-600 ib ib-yen">一泊二食：官網確認</p>
             </div>
@@ -466,7 +499,7 @@ export default function KatsunumaPage() {
             <div className="bg-green-50 border border-green-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-green-700 mb-1">✨ 推薦給旅客的理由</p>
               <p className="text-sm text-stone-600 leading-relaxed">
-                訪日旅客也能參加的體驗型行程，一價含<strong>吃到飽＋伴手禮</strong>，帶2顆自己挑的桃子回家🍑 果園主人親切、還會教你怎麼分辨熟成度。<strong>桃子產季集中在7〜8月</strong>，其他季節則有葡萄・水梨等其他水果狩り，出發前務必先上官網確認。
+                訪日旅客也能參加的體驗型行程，一價含<strong>吃到飽＋伴手禮</strong>，帶2顆自己挑的桃子回家🍑 果園主人親切、還會教你怎麼分辨熟成度。<strong>採桃是6/20左右〜8月下旬</strong>，葡萄是7月中旬〜11月中旬，草莓是1月中旬〜5月，出發前務必先上官網確認。
               </p>
             </div>
 
@@ -478,11 +511,11 @@ export default function KatsunumaPage() {
 
             <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
-              <p className="text-xs text-stone-600 ib ib-pin">山梨県笛吹市一宮町坪井1622-1</p>
-              <MapButton name="あすなろ園（採桃體驗）" address="山梨県笛吹市一宮町坪井1622-1" />
-              <p className="text-xs text-stone-600 ib ib-train">JR中央線「石和溫泉」駅 車程約15分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">產季期間 9:00〜17:00左右（詳情官網確認）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">桃狩り 官網公告價／建議事先預約</p>
+              <p className="text-xs text-stone-600 ib ib-pin">山梨県甲州市勝沼町等々力1825-1</p>
+              <MapButton name="あすなろ園（採桃體驗）" address="山梨県甲州市勝沼町等々力1825-1" />
+              <p className="text-xs text-stone-600 ib ib-train">JR中央線「勝沼ぶどう郷」站 車程約5分</p>
+              <p className="text-xs text-stone-600 ib ib-clock">產季期間 9:00〜17:00</p>
+              <p className="text-xs text-stone-600 ib ib-yen">採桃吃到飽40分＋伴手禮2顆 ¥1,760（3〜6歲¥900）・建議事先預約</p>
             </div>
 
             <a
@@ -538,7 +571,7 @@ export default function KatsunumaPage() {
               <MapButton name="桔梗信玄餅 工場テーマパーク" address="山梨県笛吹市一宮町坪井1928" />
               <p className="text-xs text-stone-600 ib ib-train">中央自動車道「一宮御坂IC」約5分／JR「石和溫泉」駅車程約20分</p>
               <p className="text-xs text-stone-600 ib ib-clock">賣店 9:00〜17:00左右（詳情官網確認）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">信玄餅 單顆銅板價</p>
+              <p className="text-xs text-stone-600 ib ib-yen">信玄餅裝到滿（詰め放題）¥220・售完為止／工場參觀免費 9:00〜16:00</p>
             </div>
 
             <a
@@ -590,10 +623,10 @@ export default function KatsunumaPage() {
 
             <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
-              <p className="text-xs text-stone-600 ib ib-pin">山梨県笛吹市一宮町本都塚110</p>
-              <MapButton name="里の駅 いちのみや" address="山梨県笛吹市一宮町本都塚110" />
+              <p className="text-xs text-stone-600 ib ib-pin">山梨県笛吹市一宮町東原65</p>
+              <MapButton name="里の駅 いちのみや" address="山梨県笛吹市一宮町東原65" />
               <p className="text-xs text-stone-600 ib ib-train">中央自動車道「一宮御坂IC」約3分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">物產館9:00〜18:00／和食コーナー 詳情官網確認</p>
+              <p className="text-xs text-stone-600 ib ib-clock">物產館 平日9:00〜17:00・週末假日9:00〜18:00（冬季）</p>
               <p className="text-xs text-stone-600 ib ib-yen">鳥もつ煮＋葡萄汁 銅板價</p>
             </div>
 
@@ -630,7 +663,7 @@ export default function KatsunumaPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">勝沼小旅行小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 從新宿搭中央線特急（かいじ等）到「勝沼ぶどう郷」約1個多小時，當天來回沒問題</li>
+            <li>✅ 從新宿搭中央線特急（かいじ等）到「勝沼ぶどう郷」約1小時40分〜2小時（¥3,110），當天來回也可以</li>
             <li>✅ 車站到各酒莊有段距離，建議善用計程車或事先查好接駁方式🚕</li>
             <li>✅ 酒莊導覽多需事先預約，出發前務必上官網確認梯次</li>
             <li>✅ 要品酒的話別開車，搭電車前來最安心🍷</li>

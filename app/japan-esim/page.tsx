@@ -10,9 +10,9 @@ const KLOOK_URL =
   "https://affiliate.klook.com/redirect?aid=124502&aff_adid=1307234&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F109393-japan-esim-high-speed-internet-qr-code-voucher%2F";
 
 export const metadata: Metadata = {
-  title: "日本自由行 eSIM 使用指南｜抵達日本就能上網的事前準備",
+  title: "日本eSIM怎麼選2027｜7天價錢・香港iPhone能用嗎？",
   description:
-    "eSIM 的設定流程、與實體SIM／租借Wi-Fi的差別、iPhone與Android的支援確認方式，以及「什麼時候啟用才不會浪費天數」等注意事項。出發前先把上網搞定。",
+    "日本eSIM 7天要多少錢？總量5GB約NT$151起、每日3GB約HK$68／NT$405。香港版iPhone部分是雙實體SIM、不能用eSIM，教你先查EID。附安裝時機、與Wi-Fi機比較。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -25,8 +25,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "日本自由行 eSIM 使用指南｜抵達日本就能上網的事前準備",
-    description: "日本 eSIM 完整介紹。比較實體 SIM 與租借 Wi-Fi，附 Klook 預約流程與注意事項。",
+    title: "日本eSIM怎麼選2027｜7天價錢・香港iPhone能用嗎？",
+    description: "日本eSIM 7天價錢、手機支不支援、什麼時候安裝，一次看懂📱",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -36,8 +36,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "日本自由行 eSIM 使用指南｜抵達日本就能上網的事前準備",
-    description: "日本 eSIM 完整介紹！比較實體 SIM 與租借 Wi-Fi📱",
+    title: "日本eSIM怎麼選2027｜7天價錢・香港iPhone能用嗎？",
+    description: "日本eSIM 7天價錢、手機支不支援、什麼時候安裝，一次看懂📱",
     images: [OG_IMAGE],
   },
 };
@@ -45,14 +45,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "日本自由行 eSIM 使用指南｜抵達日本就能上網的事前準備",
-  description: "日本 eSIM 完整介紹。使用方式、與實體 SIM／租借 Wi-Fi 比較、適用對象與購買前注意事項。",
+  headline: "日本eSIM怎麼選2027｜7天價錢・香港iPhone能用嗎？",
+  description: "日本eSIM 7天要多少錢？總量5GB約NT$151起、每日3GB約HK$68／NT$405。香港版iPhone部分是雙實體SIM、不能用eSIM，教你先查EID。附安裝時機、與Wi-Fi機比較。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-08-12T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -97,9 +97,41 @@ export default function JapanEsimPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          日本自由行 eSIM 使用指南｜<br />抵達日本就能上網的事前準備📱
+          日本eSIM怎麼選｜<br />7天價錢・手機能用嗎？📱
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-08-12</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>日本eSIM</strong>先看這兩件事：手機能不能用、7天大概多少錢👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🗺️ 只看地圖・LINE</span>
+              <span className="text-right">7天總量5GB 約NT$151起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📸 常拍照上傳</span>
+              <span className="text-right">每日3GB×7天 約HK$68／NT$405</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎬 無限流量</span>
+              <span className="text-right">7天 約HK$127／NT$359起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🇭🇰 香港版iPhone</span>
+              <span className="text-right">部分是雙實體SIM，先確認</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🔍 怎麼查</span>
+              <span className="text-right">設定→一般→關於本機，有EID就支援</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">⏰ 安裝</span>
+              <span className="text-right">出發前裝好，到日本再打開</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 價錢是比價文章的範例（香港2026/10/2・台灣2026/12/3查詢），會隨時變動，購買前請看商品頁。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -276,7 +308,7 @@ export default function JapanEsimPage() {
           <div className="space-y-3 text-sm text-stone-600">
             <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3">
               <p className="text-xs font-bold text-amber-700 mb-1">📱 手機是否支援 eSIM？</p>
-              <p className="text-xs leading-relaxed">較新的 iPhone（XS 之後）與多數中高階 Android 手機支援。出發前可以在「設定 → 行動服務 → 加入行動方案」確認。</p>
+              <p className="text-xs leading-relaxed">台灣買的 iPhone XS 之後與多數中高階 Android 手機支援。<strong>香港・澳門買的 iPhone 有部分型號是兩張實體 SIM</strong>，不能用 eSIM（Apple官網）；在中國大陸買的也只有少數新型號支援。出發前可以在「設定 → 行動服務 → 加入行動方案」確認。</p>
             </div>
             <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3">
               <p className="text-xs font-bold text-amber-700 mb-1">🔒 是否有 SIM Lock？</p>
@@ -374,7 +406,7 @@ export default function JapanEsimPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 怎麼知道我的手機能不能用 eSIM？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                近幾年的 iPhone 與多數中高階 Android 都有支援，但<strong>部分地區版本或較舊的機種不支援</strong>。最保險的做法是在手機設定裡找找看有沒有「加入 eSIM／行動方案」這個選項，出發前先確認過再購買。
+                台灣買的 iPhone XS 之後與多數中高階 Android 都有支援，但<strong>香港・澳門版的部分 iPhone 是雙實體 SIM</strong>，中國大陸版也只有少數新型號支援。打開「設定 → 一般 → 關於本機」，看得到 EID 就代表支援。最保險的做法是在手機設定裡找找看有沒有「加入 eSIM／行動方案」這個選項，出發前先確認過再購買。
               </p>
             </div>
             <div>

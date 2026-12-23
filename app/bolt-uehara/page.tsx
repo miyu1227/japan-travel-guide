@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/bolt-uehara";
 const OG_IMAGE = "/bolt-uehara/bolt-1.jpg";
 
 export const metadata: Metadata = {
-  title: "代代木上原咖啡廳｜BOLT・寵物友善名店✅實訪",
+  title: "代代木上原咖啡廳推薦｜BOLT早上8點開・可帶狗✅實訪",
   description:
-    "代代木上原咖啡廳推薦「BOLT」！東京寵物友善（可帶狗）的時尚咖啡店，位於代代木上原住宅區。手沖咖啡・自家烘焙甜點，附交通方式・店舖資訊。台灣・香港旅客必看東京散步推薦！",
+    "代代木上原站東口徒步3分的咖啡廳BOLT：早上8點開門，露天座位可以帶狗，手沖咖啡與自製甜點。附價位、從新宿・澀谷怎麼去，和附近的東京清真寺・下北澤散步路線。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "代代木上原咖啡廳推薦｜BOLT・寵物友善人氣咖啡店",
-    description: "代代木上原必去咖啡店！可帶狗的時尚咖啡空間，手沖咖啡＆自家烘焙甜點☕",
+    title: "代代木上原咖啡廳推薦｜BOLT早上8點開・可帶狗✅實訪",
+    description: "代代木上原站走3分・早上8點開門，露天座位可以帶狗☕🐕",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "代代木上原咖啡廳推薦｜BOLT",
-    description: "代代木上原必去咖啡店！可帶狗的時尚咖啡空間☕",
+    title: "代代木上原咖啡廳推薦｜BOLT早上8點開・可帶狗✅實訪",
+    description: "代代木上原站走3分・早上8點開門，露天座位可以帶狗☕🐕",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "代代木上原咖啡廳推薦｜BOLT・寵物友善人氣咖啡店【實際造訪】",
-  description: "代代木上原必去咖啡店「BOLT」。寵物友善的時尚咖啡空間。",
+  headline: "代代木上原咖啡廳推薦｜BOLT早上8點開・可帶狗✅實訪",
+  description: "代代木上原站東口徒步3分的咖啡廳BOLT：早上8點開門，露天座位可以帶狗，手沖咖啡與自製甜點。附價位、從新宿・澀谷怎麼去，和附近的東京清真寺・下北澤散步路線。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-07-21T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -102,15 +102,47 @@ export default function BoltUeharaPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          代代木上原咖啡廳推薦｜<br />BOLT・寵物友善人氣店☕
+          代代木上原咖啡廳推薦｜<br />BOLT・露天座可帶狗☕
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-07-21</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>代代木上原咖啡廳BOLT</strong>：離車站近、早上就開，想吃早餐或散步都剛好👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 怎麼去</span>
+              <span className="text-right">代代木上原站東口 徒步3分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕗 時間</span>
+              <span className="text-right">8:00〜17:30</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💴 預算</span>
+              <span className="text-right">約¥1,000〜2,000</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🐕 狗狗</span>
+              <span className="text-right">只限露天座位</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💳 付款</span>
+              <span className="text-right">可刷卡・Suica・PayPay</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚉 從新宿</span>
+              <span className="text-right">小田急線 約5〜7分・¥170</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 營業時間・寵物・付款是食べログ的資訊，出發前請看店家Instagram。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">代代木上原・東京最有品味的住宅區散步</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
-            <strong>代代木上原</strong>是東京最具品味的住宅區之一🌿 距離澀谷、表參道只有一站，卻保有安靜悠閒的氛圍。街上散布著時尚咖啡店、麵包店、選物店，是當地人最愛的散步路線。
+            <strong>代代木上原</strong>是東京最具品味的住宅區之一🌿 從新宿搭小田急線約5分、從表參道搭千代田線不用轉車，卻保有安靜悠閒的氛圍。街上散布著時尚咖啡店、麵包店、選物店，是當地人最愛的散步路線。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
             這次推薦（推介）的<strong>「BOLT」</strong>是代代木上原超人氣<strong>寵物友善咖啡店</strong>🐕 不只咖啡好喝、空間時尚，還能帶上愛犬一起享受悠閒時光，是代代木上原必訪的人氣店！
@@ -148,7 +180,7 @@ export default function BoltUeharaPage() {
             </div>
 
             <p className="text-sm text-stone-600 leading-relaxed mb-3">
-              位於代代木上原住宅區的<strong>寵物友善咖啡店</strong>🐕 店內裝潢採用木質暖色調＋極簡風格，氣氛溫馨舒適。最大的特色是<strong>可以帶愛犬一起入店</strong>——對於旅日帶寵物或喜歡狗狗的人來說，是難得的好去處。
+              位於代代木上原住宅區的<strong>寵物友善咖啡店</strong>🐕 店內裝潢採用木質暖色調＋極簡風格，氣氛溫馨舒適。最大的特色是<strong>露天座位可以帶愛犬</strong>（室內不行）——對於旅日帶寵物或喜歡狗狗的人來說，是難得的好去處。
             </p>
 
             <div className="bg-pink-50 border border-pink-100 rounded-xl px-4 py-3 mb-3">
@@ -166,11 +198,11 @@ export default function BoltUeharaPage() {
 
             <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
-              <p className="text-xs text-stone-600 ib ib-pin">東京都渋谷区上原（代代木上原）</p>
+              <p className="text-xs text-stone-600 ib ib-pin">東京都澀谷區上原1-18-7（1樓）</p>
               <MapButton q="BOLT 代々木上原" />
-              <p className="text-xs text-stone-600 ib ib-train">小田急線・地下鉄千代田線「代代木上原」駅 徒歩約5分</p>
-              <p className="text-xs text-stone-600">🐕 寵物友善（可帶狗入店）</p>
-              <p className="text-xs text-stone-600 ib ib-clock">詳細營業時間請查官方Instagram</p>
+              <p className="text-xs text-stone-600 ib ib-train">小田急線・東京Metro千代田線「代代木上原」站東口 徒步約3分</p>
+              <p className="text-xs text-stone-600">🐕 狗狗只限露天座位（食べログ）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">8:00〜17:30（食べログ）・最新時間請看官方Instagram</p>
             </div>
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
@@ -188,7 +220,7 @@ export default function BoltUeharaPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">關於代代木上原（Yoyogi-Uehara）</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
-            代代木上原位於<strong>澀谷區</strong>西側，是東京都心少有的<strong>綠意豐富＆步調悠閒</strong>的高級住宅區🌿 從新宿搭東京メトロ千代田線約6分、澀谷約8分，交通便利卻不喧鬧，深受日本文青、藝人、外國僑民喜愛。
+            代代木上原位於<strong>澀谷區</strong>西側，是東京都心少有的<strong>綠意豐富＆步調悠閒</strong>的高級住宅區🌿 從新宿搭小田急線約5〜7分、從澀谷轉一次車約11分，交通便利卻不喧鬧，深受日本文青、藝人、外國僑民喜愛。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
             這裡沒有澀谷・原宿那種年輕流行感，也不像青山・表參道那麼刻意設計，反而以<strong>「大人が本当に住みたい街」（大人真正想住的街）</strong>的口碑聞名——藏著許多獨立咖啡廳、精品麵包店、精品選物店，適合喜歡緩慢生活的旅客散步一整個下午。
@@ -209,14 +241,14 @@ export default function BoltUeharaPage() {
             <div className="flex gap-3">
               <span className="text-pink-400 font-black text-sm shrink-0">▸</span>
               <div>
-                <p className="text-sm font-bold text-stone-700">代代木八幡宮（電車1站）</p>
-                <p className="text-xs text-stone-500 leading-relaxed">東京稀有的都心森林神社，可拍到「東京鐵塔＋鳥居」的絕景構圖。</p>
+                <p className="text-sm font-bold text-stone-700">代代木八幡宮（小田急線1站・約2分）</p>
+                <p className="text-xs text-stone-500 leading-relaxed">都心裡少見的森林神社，境內還有繩文時代的復原住居。</p>
               </div>
             </div>
             <div className="flex gap-3">
               <span className="text-pink-400 font-black text-sm shrink-0">▸</span>
               <div>
-                <p className="text-sm font-bold text-stone-700">下北澤（電車約5分）</p>
+                <p className="text-sm font-bold text-stone-700">下北澤（電車約2分・¥140）</p>
                 <p className="text-xs text-stone-500 leading-relaxed">從代代木上原搭小田急線1站到下北澤。喜歡文青氛圍的話兩個地區可以合併安排。</p>
               </div>
             </div>
@@ -242,7 +274,7 @@ export default function BoltUeharaPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 交通最方便的路線？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                最方便是<strong>東京メトロ千代田線「代々木上原」駅</strong>。JR新宿駅→搭千代田線約6分。<strong>小田急線</strong>也有代代木上原停靠。
+                從新宿搭<strong>小田急線</strong>約5〜7分（¥170），不用轉車。從表參道・明治神宮前搭<strong>東京Metro千代田線</strong>也是直達；從澀谷轉一次車約11分（¥180）。
               </p>
             </div>
           </div>
@@ -252,7 +284,7 @@ export default function BoltUeharaPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">代代木上原旅遊小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ <strong>代代木上原</strong>距離澀谷只有1站，從新宿也很近，交通方便</li>
+            <li>✅ <strong>代代木上原</strong>從新宿搭小田急線約5分，交通方便</li>
             <li>✅ 街上有許多時尚麵包店、選物店，<strong>適合慢慢散步</strong>逛半天</li>
             <li>✅ 寵物友善咖啡店在日本相對少，<strong>帶狗旅行</strong>的人務必收藏</li>
             <li>✅ 平日比假日更悠閒，<strong>建議週間造訪</strong></li>

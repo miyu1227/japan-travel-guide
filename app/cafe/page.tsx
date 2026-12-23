@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/cafe";
 const OG_IMAGE = "/cafe/gelato-1.jpg";
 
 export const metadata: Metadata = {
-  title: "自由之丘甜點・咖啡廳推薦｜東京最值得去的咖啡店指南",
+  title: "自由之丘咖啡廳・甜點推薦3選｜澀谷8分・貝果¥300起✅",
   description:
-    "整理自由之丘3間人氣東京咖啡店，包含Q彈貝果、義式冰淇淋、現做起司披薩。街道安靜又可愛，非常適合散步、拍照和享受東京下午茶。來東京旅遊一定要安排半天來這裡！",
+    "自由之丘（自由が丘）甜點咖啡廳3選：HAL'S BAGEL貝果¥300起、GELATERIA VITALI義式冰淇淋、GOOD CHEESE GOOD PIZZA。澀谷搭東橫線8〜12分・¥180，附營業時間。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "自由之丘甜點・咖啡廳推薦｜東京最值得去的咖啡店指南",
-    description: "自由之丘3間人氣東京咖啡店。貝果・義式冰淇淋・起司披薩。適合散步、拍照、東京下午茶。",
+    title: "自由之丘咖啡廳・甜點推薦3選｜澀谷8分・貝果¥300起✅",
+    description: "澀谷搭車8〜12分。貝果・義式冰淇淋・現做起司披薩3間☕",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "自由之丘咖啡推薦｜東京最值得去的咖啡店",
-    description: "貝果・義式冰淇淋・起司披薩。東京咖啡散步必去地區！",
+    title: "自由之丘咖啡廳・甜點推薦3選｜澀谷8分・貝果¥300起✅",
+    description: "澀谷搭車8〜12分。貝果・義式冰淇淋・現做起司披薩3間☕",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "自由之丘咖啡推薦｜東京最值得去的咖啡店指南",
-  description: "整理自由之丘3間人氣東京咖啡店。貝果・義式冰淇淋・起司披薩。",
+  headline: "自由之丘咖啡廳・甜點推薦3選｜澀谷8分・貝果¥300起✅",
+  description: "自由之丘（自由が丘）甜點咖啡廳3選：HAL'S BAGEL貝果¥300起、GELATERIA VITALI義式冰淇淋、GOOD CHEESE GOOD PIZZA。澀谷搭東橫線8〜12分・¥180，附營業時間。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -79,11 +79,11 @@ const shops = [
     urlLabel: "Instagram",
     images: ["/cafe/bagel-1.jpg", "/cafe/bagel-2.jpg"],
     intro: "東京人氣貝果專門店，主打口感Q彈紮實的手工貝果。種類豐富，從原味到各種夾餡都有，選擇困難症發作（笑）。",
-    reason: "很適合當作在自由之丘散步時的輕食早餐。店內裝潢也很可愛，拍照效果很好✨ 非常推薦喜歡咖啡配輕食的旅客。",
+    reason: "很適合買了帶著，在自由之丘散步時當輕食。只有外帶、賣完就關門，建議早一點去✨",
     basicInfo: {
-      address: "東京都目黒区自由が丘2-9-4",
-      access: "東急東横線・大井町線「自由が丘」駅 徒歩約3分",
-      price: "¥300〜¥600",
+      address: "東京都目黒区自由が丘1-8-23 栗山ビル1F",
+      access: "「自由が丘」站 徒步約3分・10:00〜17:00（賣完為止）・只有外帶",
+      price: "原味¥300・夾餡約¥530〜¥730",
     },
     tags: ["🥯 必吃貝果", "🌅 早餐推薦", "📸 拍照打卡"],
     poyaComment: "這個真的很好吃！",
@@ -100,8 +100,8 @@ const shops = [
     intro: "來自義大利的正統義式冰淇淋店，口感濃郁綿密，甜度剛剛好，不會過甜。",
     reason: "逛街途中吃一球剛剛好，巧克力口味特別推薦🍫 算是自由之丘東京下午茶散步的必吃甜點之一，情侶或女生旅遊都很適合。",
     basicInfo: {
-      address: "東京都目黒区自由が丘周辺",
-      access: "「自由が丘」駅 徒歩約5分",
+      address: "東京都目黒区自由が丘2-7-19",
+      access: "「自由が丘」站正面口 徒步約7分・11:30〜19:00",
       price: "¥500〜¥900",
     },
     tags: ["🍦 義式冰淇淋", "🍫 巧克力必點", "💑 情侶推薦"],
@@ -119,8 +119,8 @@ const shops = [
     intro: "使用店內現做新鮮起司的特色披薩店，起司的濃郁香氣讓人難忘🧀",
     reason: "喜歡起司的人一定會愛上這裡！拍照也很上相，很適合在東京咖啡店巡禮途中加入這間當正餐，CP值很高✨",
     basicInfo: {
-      address: "東京都目黒区自由が丘周辺",
-      access: "「自由が丘」駅 徒歩約5分",
+      address: "東京都目黒区自由が丘2-17-8 3F",
+      access: "「自由が丘」站 徒步約5分・11:00〜22:00（最後點餐21:00）",
       price: "¥800〜¥1,500",
     },
     tags: ["🧀 起司控必訪", "🍕 現做披薩", "✨ 新鮮食材"],
@@ -136,8 +136,8 @@ const relatedLinks = [
 
 const faqs = [
   { q: "自由之丘甜點推薦哪些？", a: "自由之丘是東京甜點店最密集的區域，這篇介紹的咖啡廳都有自家甜點；車站周邊還有蒙布朗發源店與多間洋菓子名店，下午茶時段人最多，建議開店後不久前往。" },
-  { q: "自由之丘這3間店要走很遠嗎？", a: "不用。三間都在東急東橫線・大井町線「自由が丘」駅徒步約3〜5分的範圍內，散步順走就能一次逛完。" },
-  { q: "一個人預算大概多少？", a: "貝果約¥300〜¥600、義式冰淇淋（雪糕）約¥500〜¥900、現做起司（芝士）披薩約¥800〜¥1,500。三間都吃一輪大約¥2,000上下。" },
+  { q: "自由之丘這3間店要走很遠嗎？", a: "不用。三間都在東急東橫線・大井町線「自由が丘」站徒步約3〜7分的範圍內，散步順走就能一次逛完。" },
+  { q: "一個人預算大概多少？", a: "貝果約¥300〜¥730、義式冰淇淋（雪糕）約¥500〜¥900、現做起司（芝士）披薩約¥800〜¥1,500。三間都吃一輪大約¥2,000上下。" },
 ];
 
 
@@ -176,9 +176,41 @@ export default function JiyugaokaCafePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          自由之丘甜點・咖啡推薦｜<br />東京最值得去的咖啡店指南☕
+          自由之丘咖啡廳・甜點｜<br />實際走訪3選☕
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>自由之丘（自由が丘）</strong>離澀谷只要8〜12分，3間都從車站走得到👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥯 HAL&apos;S BAGEL</span>
+              <span className="text-right">10:00〜17:00・原味¥300</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍨 VITALI冰淇淋</span>
+              <span className="text-right">11:30〜19:00・徒步7分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍕 GOOD CHEESE</span>
+              <span className="text-right">11:00〜22:00・徒步5分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 從澀谷</span>
+              <span className="text-right">東急東橫線 8〜12分・¥180</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 從新宿</span>
+              <span className="text-right">轉1次車 約27分・¥380</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">⏱️ 停留</span>
+              <span className="text-right">半天剛好</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月查詢。貝果賣完就關門，VITALI年末年始會休息較久，先看官網。</p>
+        </section>
 
         {/* Why Jiyugaoka */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -282,9 +314,9 @@ export default function JiyugaokaCafePage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-walk">怎麼去自由之丘？</h2>
           <div className="space-y-2 text-sm text-stone-600">
-            <p>🚃 <strong>從澀谷出發</strong>：東急東横線 約15分鐘</p>
-            <p>🚃 <strong>從新宿出發</strong>：轉乘約25〜30分鐘</p>
-            <p>🚃 <strong>從品川出發</strong>：東急大井町線 約25分鐘</p>
+            <p>🚃 <strong>從澀谷出發</strong>：東急東橫線 約8〜12分鐘・¥180</p>
+            <p>🚃 <strong>從新宿出發</strong>：轉1次車 約27分鐘・¥380</p>
+            <p>🚃 <strong>從品川出發</strong>：轉乘東急大井町線 約26分鐘・¥340</p>
             <p className="text-xs text-stone-400 mt-2">※ 建議用 Google Map 查詢當日最快路線</p>
           </div>
         </section>

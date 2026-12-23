@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/takeout-cake";
 const OG_IMAGE = "/takeout-cake/cover.jpg";
 
 export const metadata: Metadata = {
-  title: "東京外帶蛋糕｜PARIYA澀谷・杯型鮮奶油蛋糕✅實購",
+  title: "東京外帶蛋糕推薦｜澀谷PARIYA草莓蛋糕¥1,058✅實購",
   description:
-    "青山發跡的人氣熟食店「PARIYA」招牌杯型鮮奶油蛋糕，草莓經典款¥1,058起、還有季節限定水蜜桃口味。澀谷SCRAMBLE SQUARE B2直達車站，附價格・營業時間。",
+    "澀谷站直結的PARIYA杯型草莓蛋糕¥1,058、蒙布朗¥960。SCRAMBLE SQUARE地下2樓、10:00〜21:00，附木湯匙可帶回飯店吃。教你怎麼跟店員要保冷劑、放多久。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "東京外帶蛋糕推薦｜PARIYA 澀谷SCRAMBLE SQUARE店",
-    description: "IG爆紅的杯型鮮奶油蛋糕！澀谷車站直結B2，帶回飯店當宵夜的最強選擇🍰",
+    title: "東京外帶蛋糕推薦｜澀谷PARIYA草莓蛋糕¥1,058✅實購",
+    description: "澀谷站直結！PARIYA杯型草莓蛋糕¥1,058，帶回飯店當宵夜🍰",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "東京外帶蛋糕推薦｜PARIYA 澀谷SCRAMBLE SQUARE店",
-    description: "IG爆紅的杯型鮮奶油蛋糕！澀谷車站直結B2🍰",
+    title: "東京外帶蛋糕推薦｜澀谷PARIYA草莓蛋糕¥1,058✅實購",
+    description: "澀谷站直結！PARIYA杯型草莓蛋糕¥1,058，帶回飯店當宵夜🍰",
     images: [OG_IMAGE],
   },
 };
@@ -49,15 +49,15 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "東京外帶蛋糕推薦｜PARIYA 澀谷SCRAMBLE SQUARE店・IG爆紅杯型鮮奶油蛋糕【實際購買】",
+  headline: "東京外帶蛋糕推薦｜澀谷PARIYA草莓蛋糕¥1,058✅實購",
   description:
-    "東京外帶蛋糕推薦：青山發跡的熟食名店PARIYA的招牌杯型鮮奶油蛋糕。澀谷SCRAMBLE SQUARE B2、價格、營業時間與購買重點。",
+    "澀谷站直結的PARIYA杯型草莓蛋糕¥1,058、蒙布朗¥960。SCRAMBLE SQUARE地下2樓、10:00〜21:00，附木湯匙可帶回飯店吃。教你怎麼跟店員要保冷劑、放多久。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-08-18T00:00:00+09:00",
-  dateModified: "2026-08-18T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -78,6 +78,7 @@ const relatedLinks = [
 
 const faqItems = [
   { q: "幾點去買比較有貨？", a: "人氣口味傍晚就可能賣完。想吃季節限定的話，建議中午〜下午去。營業時間10:00〜21:00。" },
+  { q: "PARIYA草莓蛋糕多少錢？", a: "草莓經典鮮奶油蛋糕¥1,058、蒙布朗¥960、藍莓起司¥850、香蕉楓糖椰子¥680，季節限定要到店看價格（官網）。" },
   { q: "可以帶回台灣・香港嗎？", a: "不行。鮮奶油蛋糕無法上飛機，賞味期限多半是當日。想帶回國請改買餅乾・費南雪等常溫燒菓子。" },
   { q: "要保冷劑該怎麼說？", a: "結帳時說「保冷剤（ほれいざい）ください」就可以。店員常會問「お持ち歩き何分ですか？」＝要拿多久才會吃。" },
   { q: "怎麼去？", a: "澀谷SCRAMBLE SQUARE B2F，與澀谷駅站內地下直接連通，下雨天也不會淋到。" },
@@ -111,9 +112,41 @@ export default function TakeoutCakePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          東京外帶蛋糕推薦｜PARIYA<br />IG爆紅的杯型鮮奶油蛋糕🍰
+          東京外帶蛋糕推薦｜<br />澀谷PARIYA草莓蛋糕🍰
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-08-18</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">想買<strong>蛋糕帶回飯店</strong>吃？澀谷站直結的PARIYA最方便👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍓 草莓經典</span>
+              <span className="text-right">¥1,058</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🌰 蒙布朗</span>
+              <span className="text-right">¥960</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🫐 藍莓起司</span>
+              <span className="text-right">¥850</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍌 香蕉楓糖椰子</span>
+              <span className="text-right">¥680</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕙 時間</span>
+              <span className="text-right">10:00〜21:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📍 地點</span>
+              <span className="text-right">澀谷SCRAMBLE SQUARE 地下2樓</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 官網價格。1/1商場休館，12/31和1/2・1/3時間會縮短。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -165,7 +198,7 @@ export default function TakeoutCakePage() {
             <div className="bg-orange-50 border border-orange-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-orange-700 mb-1">✨ 推薦給旅客的理由</p>
               <p className="text-sm text-stone-600 leading-relaxed">
-                招牌是<strong>「草莓經典鮮奶油蛋糕（ストロベリークラシック）」約¥1,058</strong>，另外還有用福岡「あまおう」草莓做的高級版本、以及<strong>會隨季節換的限定口味</strong>——我們夏天去的時候買到了<strong>水蜜桃</strong>，整片新鮮桃子鋪在打得極細的鮮奶油上🍑 蛋糕做成小小的圓柱狀，鮮奶油的甜度非常克制、海綿蛋糕濕潤不乾，是<strong>「吃完不會膩」</strong>的那種日式鮮奶油蛋糕。<strong>結帳時會給木湯匙和紙巾</strong>，所以就算在飯店房間也能直接開吃，不用另外找餐具🥄 最強的是位置：<strong>澀谷SCRAMBLE SQUARE B2、和車站直接相通</strong>，逛完澀谷、要回飯店前順手買一個就好。
+                招牌是<strong>「草莓經典鮮奶油蛋糕（ストロベリークラシック）」¥1,058</strong>，另外還有用福岡「あまおう」草莓做的高級版本、以及<strong>會隨季節換的限定口味</strong>——我們夏天去的時候買到了<strong>水蜜桃</strong>，整片新鮮桃子鋪在打得極細的鮮奶油上🍑 蛋糕做成小小的圓柱狀，鮮奶油的甜度非常克制、海綿蛋糕濕潤不乾，是<strong>「吃完不會膩」</strong>的那種日式鮮奶油蛋糕。<strong>結帳時會給木湯匙和紙巾</strong>，所以就算在飯店房間也能直接開吃，不用另外找餐具🥄 最強的是位置：<strong>澀谷SCRAMBLE SQUARE B2、和車站直接相通</strong>，逛完澀谷、要回飯店前順手買一個就好。
               </p>
             </div>
 
@@ -181,7 +214,7 @@ export default function TakeoutCakePage() {
               <MapButton name="PARIYA 澀谷SCRAMBLE SQUARE店" address="東京都澀谷區澀谷2-24-12 澀谷SCRAMBLE SQUARE B2F" />
               <p className="text-xs text-stone-600 ib ib-train">JR・東急・東京METRO「澀谷」駅 直結（站內地下連通）</p>
               <p className="text-xs text-stone-600 ib ib-clock">10:00〜21:00（熟食區 11:00〜21:00）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">鮮奶油蛋糕 ¥1,058〜¥1,200前後／熟食便當 ¥1,632〜（價格以店頭為準）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">草莓經典¥1,058・蒙布朗¥960・藍莓起司¥850・香蕉楓糖椰子¥680／熟食便當¥1,632起（官網）</p>
               <p className="text-xs text-stone-600">📞 03-6450-5405</p>
             </div>
 

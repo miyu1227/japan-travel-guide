@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/gotcha-shibuya";
 const OG_IMAGE = "/gotcha-shibuya/gotcha-1.jpg";
 
 export const metadata: Metadata = {
-  title: "Gotcha 澀谷｜澳洲來的珍奶用台灣茶葉 黑糖珍珠鮮奶✅實喝",
+  title: "澀谷珍珠奶茶推薦｜Gotcha用台灣茶葉・開到22點✅實喝",
   description:
-    "Gotcha澀谷店：澀谷站約200m、宇田川町。澳洲人氣珍珠奶茶品牌，茶葉來自阿里山・梨山・日月潭。黑糖珍珠鮮奶、甜度冰塊各4段可選，可刷卡・電子支付。",
+    "澀谷珍奶Gotcha：澀谷站徒步約3分，10:00〜22:00（五六到23:00）。澳洲品牌用阿里山・梨山・日月潭茶葉，黑糖珍珠鮮奶約¥1,000以內，甜度冰塊可調、可刷卡。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Gotcha 澀谷｜澳洲來的珍珠奶茶，用的是台灣茶葉",
-    description: "澀谷站走3分鐘。黑糖珍珠鮮奶、阿里山烏龍、甜度冰塊自己選🧋",
+    title: "澀谷珍珠奶茶推薦｜Gotcha用台灣茶葉・開到22點✅實喝",
+    description: "澀谷站走3分・開到22點。用台灣茶葉的澳洲珍奶，甜度冰塊可調🧋",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gotcha 澀谷｜澳洲來的珍珠奶茶，用的是台灣茶葉",
-    description: "澀谷站走3分鐘的珍奶店🧋",
+    title: "澀谷珍珠奶茶推薦｜Gotcha用台灣茶葉・開到22點✅實喝",
+    description: "澀谷站走3分・開到22點。用台灣茶葉的澳洲珍奶，甜度冰塊可調🧋",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "Gotcha 澀谷｜澳洲來的珍珠奶茶用台灣茶葉・黑糖珍珠鮮奶【實際造訪】",
-  description: "Gotcha（ゴッチャ）澀谷店：澳洲發的珍珠奶茶品牌，茶葉來自台灣。菜單、甜度與冰塊的點法、付款方式、交通。",
+  headline: "澀谷珍珠奶茶推薦｜Gotcha用台灣茶葉・開到22點✅實喝",
+  description: "澀谷珍奶Gotcha：澀谷站徒步約3分，10:00〜22:00（五六到23:00）。澳洲品牌用阿里山・梨山・日月潭茶葉，黑糖珍珠鮮奶約¥1,000以內，甜度冰塊可調、可刷卡。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-11-11T00:00:00+09:00",
-  dateModified: "2026-11-11T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -145,9 +145,41 @@ export default function GotchaShibuyaPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          Gotcha 澀谷<br />澳洲來的珍珠奶茶，用的是台灣茶葉🧋
+          澀谷珍珠奶茶推薦｜<br />Gotcha用的是台灣茶葉🧋
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-11-11</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">在<strong>澀谷想喝珍奶（手搖飲）</strong>，這間的茶葉就是台灣來的👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 怎麼去</span>
+              <span className="text-right">澀谷站 徒步約3分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕙 時間</span>
+              <span className="text-right">10:00〜22:00（五六到23:00）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💴 價錢</span>
+              <span className="text-right">一杯約¥1,000以內</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🧊 冰塊</span>
+              <span className="text-right">75%・50%・25%・去冰</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍬 甜度</span>
+              <span className="text-right">正常・少糖・微糖・無糖</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💳 付款</span>
+              <span className="text-right">可刷卡・電子支付</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 時間・價錢・付款是食べログ等網站的資訊，官網沒有寫。出發前請看店家Instagram。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -242,7 +274,7 @@ export default function GotchaShibuyaPage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都澀谷區宇田川町23-11 大希宇田川町ビル1樓</p>
               <p className="text-xs text-stone-600 ib ib-train">澀谷站 約203m・徒步約3分（食べログ）</p>
-              <p className="text-xs text-stone-600 ib ib-clock">營業時間請看官方Instagram（@gotcha_japan）或Google地圖</p>
+              <p className="text-xs text-stone-600 ib ib-clock">10:00〜22:00・週五六到23:00（咖啡店資訊網站，最新請看Instagram @gotcha_japan）</p>
               <p className="text-xs text-stone-600 ib ib-yen">一杯約¥1,000以內（食べログ口コミ預算）</p>
               <p className="text-xs text-stone-600">💳 可刷卡・電子錢包・QR碼支付（食べログ）</p>
               <p className="text-xs text-stone-600">📅 不用預約（不接受預約）</p>

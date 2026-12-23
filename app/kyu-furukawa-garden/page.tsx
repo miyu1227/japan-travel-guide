@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/kyu-furukawa-garden";
 const OG_IMAGE = "/kyu-furukawa-garden/furukawa-1.jpg";
 
 export const metadata: Metadata = {
-  title: "舊古河庭園｜洋館與玫瑰的東京庭園 門票¥150✅實訪",
+  title: "舊古河庭園門票¥150｜洋館¥500・玫瑰花期・交通✅實訪",
   description:
-    "舊古河庭園（旧古河庭園）：上中里站・西ケ原站徒步7分，門票¥150、可刷卡・電子支付。英國建築師設計的洋館＋約100種玫瑰＋日本庭園，秋玫瑰與紅葉11/7〜12/6。",
+    "舊古河庭園門票¥150、洋館參觀另外¥500（10:30〜16:30・週一休）。JR上中里站徒步7分、從上野約7分。附春秋玫瑰花期、紅葉、12/29〜1/1休園與中文地圖。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "舊古河庭園｜洋館與玫瑰的東京庭園，門票只要¥150",
-    description: "像歐洲一樣的石造洋館、玫瑰花園和日本池泉庭園，一次逛完🌹",
+    title: "舊古河庭園門票¥150｜洋館¥500・玫瑰花期・交通✅實訪",
+    description: "庭園¥150・洋館¥500。上中里站徒步7分，附玫瑰花期與休園日🌹",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "舊古河庭園｜洋館與玫瑰的東京庭園",
-    description: "門票¥150，石造洋館＋玫瑰花園＋日本庭園🌹",
+    title: "舊古河庭園門票¥150｜洋館¥500・玫瑰花期・交通✅實訪",
+    description: "庭園¥150・洋館¥500。上中里站徒步7分，附玫瑰花期與休園日🌹",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "舊古河庭園｜洋館與玫瑰的東京庭園・門票¥150【實際造訪】",
-  description: "舊古河庭園（Kyu-Furukawa Gardens）：洋館、玫瑰花園與日本庭園。門票、付款方式、玫瑰花期、交通。",
+  headline: "舊古河庭園門票¥150｜洋館¥500・玫瑰花期・交通✅實訪",
+  description: "舊古河庭園門票¥150、洋館參觀另外¥500（10:30〜16:30・週一休）。JR上中里站徒步7分、從上野約7分。附春秋玫瑰花期、紅葉、12/29〜1/1休園與中文地圖。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-11-12T00:00:00+09:00",
-  dateModified: "2026-11-12T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -89,7 +89,7 @@ const faqItems = [
   },
   {
     q: "玫瑰什麼時候開？",
-    a: "西洋庭園有約100種、200株玫瑰，一年開兩次：春玫瑰5月中旬〜6月下旬、秋玫瑰10月中旬〜11月下旬（北區觀光網站）。我們10月11日去的時候還是花苞比較多，只零星開了幾朵；官網在11月9日的花況是「89種開花」。2026年秋天的活動「紅葉とバラ、和と洋の秋」在11月7日〜12月6日。",
+    a: "西洋庭園有約100種、200株玫瑰，一年開兩次：春玫瑰5月中旬〜6月下旬、秋玫瑰10月中旬〜11月下旬（北區觀光網站）。我們10月11日去的時候還是花苞比較多，只零星開了幾朵；官網在11月9日的花況是「89種開花」。12月3日的官網花況還有70種開花。",
   },
   {
     q: "舊古河庭園值得去嗎？",
@@ -97,7 +97,7 @@ const faqItems = [
   },
   {
     q: "洋館可以進去參觀嗎？",
-    a: "洋館由大谷美術館管理，開館日、時間、入館費都跟庭園分開，要看大谷美術館的公告。庭園的門票只包含庭園。",
+    a: "可以。洋館由大谷美術館管理，自由參觀¥500（庭園門票另計），不用預約，10:30〜16:30（最後入館16:00）。週一休館，遇假日改隔天；冬天可能臨時休館，先看大谷美術館官網。館內不能拍照。",
   },
   {
     q: "有中文地圖嗎？要逛多久？",
@@ -137,9 +137,41 @@ export default function KyuFurukawaGardenPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          舊古河庭園<br />洋館與玫瑰的東京庭園，門票只要¥150🌹
+          舊古河庭園門票¥150｜<br />洋館・玫瑰花期・交通🌹
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-11-12</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>舊古河庭園</strong>值得去嗎？門票只要¥150，洋館和日本庭園一次看，玫瑰季最推薦👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎫 庭園</span>
+              <span className="text-right">¥150（小學生以下免費）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🏰 洋館</span>
+              <span className="text-right">¥500・10:30〜16:30・週一休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕘 庭園時間</span>
+              <span className="text-right">9:00〜17:00（最後入園16:30）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎍 年末年始</span>
+              <span className="text-right">12/29〜1/1休園</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🌹 玫瑰</span>
+              <span className="text-right">5月中旬〜6月・10月中旬〜11月</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 從上野</span>
+              <span className="text-right">JR 約7分・¥200到上中里站</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月官網資訊。1/18・2/15下午休園，這兩天請上午去。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -216,12 +248,12 @@ export default function KyuFurukawaGardenPage() {
                 <li><strong>🍁 紅葉</strong>：秋天的楓樹・櫨樹（ハゼノキ）</li>
                 <li><strong>🌺 其他</strong>：梅花2月上旬〜3月中旬、杜鵑4月中旬〜5月上旬</li>
               </ul>
-              <p className="text-xs font-bold text-amber-700 mt-3 mb-1">🎉 2026秋季活動「紅葉とバラ、和と洋の秋」</p>
+              <p className="text-xs font-bold text-amber-700 mt-3 mb-1">🏰 洋館裡面怎麼參觀</p>
               <p className="text-xs text-stone-600 leading-relaxed">
-                11月7日〜12月6日。期間中每天10:00〜16:00有臨時賣店（玫瑰周邊商品等），還有免費庭園導覽（日文・約60分鐘，平日14:00、週末假日11:00・14:00）。
+                自由參觀¥500（庭園門票另計），不用預約，10:30〜16:30（最後入館16:00），週一休館。1樓的大食堂現在是喫茶室，可以坐下來喝茶。館內不能拍照。庭園另外有免費導覽（日文・約60分鐘，週末假日11:00・14:00）。
               </p>
               <p className="text-[11px] text-stone-500 leading-relaxed mt-2 pt-2 border-t border-amber-200">
-                ※ 花期每年不同，出發前看官網的「開花状況」最準。
+                ※ 洋館冬天可能臨時休館。花期每年不同，出發前看官網的「開花状況」最準。
               </p>
             </div>
 
@@ -230,7 +262,7 @@ export default function KyuFurukawaGardenPage() {
               <p className="text-xs text-stone-600 ib ib-pin">東京都北區西ケ原1-27-39</p>
               <p className="text-xs text-stone-600 ib ib-train">JR上中里站 徒步7分・東京Metro南北線 西ケ原站 徒步7分・JR山手線 駒込站 徒步12分</p>
               <p className="text-xs text-stone-600 ib ib-clock">9:00〜17:00（最後入園16:30）・休園日12/29〜1/1</p>
-              <p className="text-xs text-stone-600 ib ib-yen">一般¥150・65歲以上¥70・小學生以下免費</p>
+              <p className="text-xs text-stone-600 ib ib-yen">一般¥150・65歲以上¥70・小學生以下免費（洋館另外¥500）</p>
               <p className="text-xs text-stone-600">💳 可刷卡（VISA・Master・銀聯）・交通IC卡・PayPay・支付寶・微信支付</p>
               <p className="text-xs text-stone-600">📅 不用預約</p>
               <p className="text-xs text-stone-600">🌐 官網有繁體中文的園內地圖PDF</p>
@@ -241,7 +273,7 @@ export default function KyuFurukawaGardenPage() {
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
               <span className="text-sm shrink-0">💡</span>
               <p className="text-xs text-stone-600">
-                駒込站旁邊還有另一座名園<strong>六義園</strong>。兩邊都想去的話，可以買共通票<strong>「園結びチケット」¥400</strong>（沒有期限）。另外12/14・1/18・2/15有<strong>下午休園</strong>的公告，這幾天要上午去。
+                駒込站旁邊還有另一座名園<strong>六義園</strong>。兩邊都想去的話，可以買共通票<strong>「園結びチケット」¥400</strong>（沒有期限）。另外1/18・2/15有<strong>下午休園</strong>的公告，這兩天要上午去。
               </p>
             </div>
 

@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/chigasaki";
 const OG_IMAGE = "/chigasaki/cover.jpg";
 
 export const metadata: Metadata = {
-  title: "茅崎湘南海灘野餐｜海邊咖啡tuckshop✅實訪",
+  title: "茅崎湘南海邊一日遊｜東京53分・野餐與海景咖啡✅實訪",
   description:
-    "東京近郊一小時的湘南海邊小旅行。在茅崎公園看烏帽子岩與江之島、鋪野餐墊吃早餐，再走2分鐘到清晨6點就開門的海邊咖啡tuckshop。附交通、停車場、營業時間。",
+    "茅崎（茅ヶ崎）從東京站搭JR約53分・¥1,040，新宿直達約56分。看烏帽子岩和江之島、在沙灘野餐，再到早上6點開門的海邊咖啡tuckshop。附交通、停車與營業時間。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "茅崎夏日推薦｜湘南海灘野餐＆海邊咖啡tuckshop",
-    description: "東京近郊一小時的湘南海邊小旅行。海灘野餐看烏帽子岩＋清晨6點開門的海邊咖啡tuckshop🌊",
+    title: "茅崎湘南海邊一日遊｜東京53分・野餐與海景咖啡✅實訪",
+    description: "東京搭JR約53分的湘南海邊。沙灘野餐＋早上6點開的海邊咖啡🌊",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "茅崎夏日推薦｜湘南海灘野餐＆海邊咖啡tuckshop",
-    description: "海灘野餐看烏帽子岩＋清晨6點開門的海邊咖啡tuckshop🌊☕",
+    title: "茅崎湘南海邊一日遊｜東京53分・野餐與海景咖啡✅實訪",
+    description: "東京搭JR約53分的湘南海邊。沙灘野餐＋早上6點開的海邊咖啡🌊",
     images: [OG_IMAGE],
   },
 };
@@ -48,15 +48,15 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "茅崎夏日推薦｜湘南海灘野餐＆海邊咖啡tuckshop【實際造訪】",
+  headline: "茅崎湘南海邊一日遊｜東京53分・野餐與海景咖啡✅實訪",
   description:
-    "東京近郊一小時的湘南海邊小旅行：茅崎公園（ヘッドランドビーチ）海灘野餐、看烏帽子岩與江之島，再到清晨6點開門的海邊咖啡tuckshop喝咖啡配司康。",
+    "茅崎（茅ヶ崎）從東京站搭JR約53分・¥1,040，新宿直達約56分。看烏帽子岩和江之島、在沙灘野餐，再到早上6點開門的海邊咖啡tuckshop。附交通、停車與營業時間。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-08-18T00:00:00+09:00",
-  dateModified: "2026-08-18T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -85,8 +85,8 @@ const relatedLinks = [
 ];
 
 const faqs = [
-  { q: "從東京過去要多久？", a: "約一小時就到，是很適合當天來回的近郊小旅行。早上先在茅崎公園野餐、看烏帽子岩與江之島，再走2分鐘到海邊咖啡廳（咖啡店）。" },
-  { q: "咖啡廳幾點開門？開車去有停車場嗎？", a: "海邊咖啡 tuckshop 清晨6點就開門，是少數一大早就喝得到咖啡的店。現場有停車場，開車或搭電車都方便。" },
+  { q: "從東京過去要多久？", a: "東京站搭JR東海道線約53分（¥1,040），新宿搭湘南新宿線直達約56分（¥1,230），都不用轉車，是很適合當天來回的近郊小旅行。早上先在茅崎公園野餐、看烏帽子岩與江之島，再走2分鐘到海邊咖啡廳（咖啡店）。" },
+  { q: "咖啡廳幾點開門？開車去有停車場嗎？", a: "海邊咖啡 tuckshop 清晨6點就開門（週一只到10點），是少數一大早就喝得到咖啡的店。現場有停車場，開車或搭電車都方便。" },
 ];
 
 export default function ChigasakiPage() {
@@ -117,15 +117,47 @@ export default function ChigasakiPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          茅崎夏日推薦｜湘南海灘野餐<br />＆清晨6點開門的海邊咖啡🌊
+          茅崎湘南海邊一日遊｜<br />沙灘野餐＋海景咖啡🌊
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-08-18</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>茅崎（茅ヶ崎）</strong>是湘南的衝浪小鎮，從東京不用轉車就能到👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 東京站</span>
+              <span className="text-right">JR東海道線 約53分・¥1,040</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 新宿</span>
+              <span className="text-right">JR直達 約56分・¥1,230</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚶 車站→海邊</span>
+              <span className="text-right">徒步約23分，或搭巴士</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🏖️ 海灘</span>
+              <span className="text-right">免費・全天開放</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">☕ tuckshop</span>
+              <span className="text-right">6:00〜19:00（週一到10:00）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🗻 富士山</span>
+              <span className="text-right">冬天空氣清澈時看得到</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月查詢。tuckshop的時間是Hot Pepper的資訊，營業日請看店家Instagram。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">從東京出發一小時，就能抵達的「湘南」海邊</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
-            <strong>茅崎（茅ヶ崎）</strong>位在神奈川縣的湘南海岸，從東京車站搭JR東海道線只要約1小時🚃 這裡是日本衝浪文化的發源地之一，整座城市都圍繞著大海生活——清晨5點就有人抱著衝浪板走向海邊，是和東京完全不同節奏的日本。
+            <strong>茅崎（茅ヶ崎）</strong>位在神奈川縣的湘南海岸，從東京車站搭JR東海道線約53分・¥1,040🚃 這裡是日本衝浪文化的發源地之一，整座城市都圍繞著大海生活——清晨5點就有人抱著衝浪板走向海邊，是和東京完全不同節奏的日本。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
             這篇介紹的是實際走過的兩個地方：可以鋪野餐墊、看著<strong>烏帽子岩</strong>與<strong>江之島</strong>吃早餐的<strong>「茅崎公園（ヘッドランドビーチ）」</strong>，以及走路2分鐘就到、<strong>清晨6點就開門</strong>的海邊咖啡<strong>「tuckshop」</strong>。
@@ -160,7 +192,7 @@ export default function ChigasakiPage() {
         </section>
 
         {/* H2 */}
-        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">茅崎夏日推薦（推介）・2選</h2>
+        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">茅崎海邊推薦（好去處推介）・2選</h2>
 
         {/* Spot 1: ヘッドランドビーチ */}
         <section className="bg-white rounded-3xl border border-stone-100 shadow-sm overflow-hidden mb-6 card-split">
@@ -279,7 +311,7 @@ export default function ChigasakiPage() {
               <p className="text-xs text-stone-600 ib ib-pin">神奈川縣茅ヶ崎市東海岸南6-4-76（GERMER 1F）</p>
               <MapButton name="tuckshop" address="神奈川縣茅ヶ崎市東海岸南6-4-76（GERMER 1F）" />
               <p className="text-xs text-stone-600 ib ib-train">JR「茅ヶ崎」駅 徒歩約23分／從ヘッドランドビーチ 徒歩約2分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">6:00〜19:00（不定休・營業日以官方IG為準）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">週二〜週日 6:00〜19:00・週一 6:00〜10:00（Hot Pepper・營業日以官方IG為準）</p>
               <p className="text-xs text-stone-600 ib ib-yen">司康約¥380〜¥500、飲料約¥380〜（價格以店頭菜單為準）</p>
             </div>
 
@@ -305,13 +337,13 @@ export default function ChigasakiPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">茅崎海邊小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 從東京車站搭<strong>JR東海道線</strong>到茅ヶ崎駅約1小時，不用轉車最輕鬆🚃</li>
+            <li>✅ 從東京車站搭<strong>JR東海道線</strong>到茅ヶ崎站約53分（¥1,040），不用轉車最輕鬆🚃</li>
             <li>✅ 車站到海邊走路約23分鐘，怕熱的話<strong>搭巴士或計程車（的士）</strong>比較舒服；夏天記得帶水與防曬</li>
             <li>✅ 想避開人潮又想拍好照片，<strong>清晨6〜9點</strong>是最舒服的時段（也剛好是tuckshop開門的時間）🌅</li>
             <li>✅ 沙灘上沒有遮陽處，<strong>建議自備野餐墊、遮陽帽與飲料</strong>；垃圾請自己帶走🚮</li>
             <li>✅ 突堤附近水流強，<strong>不建議下水游泳</strong>；想玩水請去有救生員的正規海水浴場</li>
             <li>✅ 開車來的話周邊停車場約¥700／日起，<strong>7〜8月旺季會漲價且很快客滿</strong>，建議早點到</li>
-            <li>✅ 想順路多玩一點，可以再往東走到<strong>江之島・鎌倉</strong>，用一天串成湘南海岸線行程🚉</li>
+            <li>✅ 想順路多玩一點，可以搭JR往東2站到藤澤（約6分・¥210），再轉車去<strong>江之島・鎌倉</strong>，一天串成湘南行程🚉</li>
           </ul>
         </section>
 

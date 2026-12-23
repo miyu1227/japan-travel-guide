@@ -18,9 +18,9 @@ const PAGE_URL = "https://www.japantrippicks.com/hokkaido";
 const OG_IMAGE = "/hokkaido/farm-1.jpg";
 
 export const metadata: Metadata = {
-  title: "北海道自由行必去景點10選｜札幌・小樽・富良野完整攻略",
+  title: "札幌自由行｜北海道必去7選・小樽美瑛3天行程・雪祭2027",
   description:
-    "北海道自由行完整指南！小樽音樂盒堂、美瑛青池、富良野薰衣草花田、札幌迴轉壽司、成吉思汗烤肉…台灣香港旅客最推薦的10個景點＋美食＋3天行程一次整理。",
+    "札幌自由行怎麼排？新千歲機場到札幌JR¥1,230、小樽¥800約41分、美瑛青池與富田農場一日遊。附2027雪祭2/4〜2/11、成吉思汗吃到飽價錢與3天行程，台灣香港旅客適用。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -33,8 +33,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "北海道自由行必去景點10選｜札幌・小樽・富良野完整攻略",
-    description: "小樽・美瑛・富良野・札幌の必去景點＋美食＋3天行程。台灣香港旅客的北海道完整自由行指南。",
+    title: "札幌自由行｜北海道必去7選・小樽美瑛3天行程・雪祭2027",
+    description: "札幌・小樽・美瑛・富良野必去7選＋3天行程。附JR票價與2027雪祭日期❄️",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -44,8 +44,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "北海道自由行必去景點10選｜札幌・小樽・富良野",
-    description: "小樽音樂盒・青池・薰衣草・迴轉壽司…北海道完整攻略！",
+    title: "札幌自由行｜北海道必去7選・小樽美瑛3天行程・雪祭2027",
+    description: "札幌・小樽・美瑛・富良野必去7選＋3天行程。附JR票價與2027雪祭日期❄️",
     images: [OG_IMAGE],
   },
 };
@@ -53,14 +53,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "北海道自由行必去景點10選｜札幌・小樽・富良野完整攻略",
-  description: "小樽・美瑛・富良野・札幌の必去景點＋美食＋3天行程。台灣香港旅客的北海道完整自由行指南。",
+  headline: "札幌自由行｜北海道必去7選・小樽美瑛3天行程・雪祭2027",
+  description: "札幌自由行怎麼排？新千歲機場到札幌JR¥1,230、小樽¥800約41分、美瑛青池與富田農場一日遊。附2027雪祭2/4〜2/11、成吉思汗吃到飽價錢與3天行程，台灣香港旅客適用。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-07-21T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -84,7 +84,7 @@ const spots = [
     type: "景點・購物",
     images: ["/hokkaido/orgel-1.jpg", "/hokkaido/orgel-2.jpg"],
     desc: "位於小樽運河附近，店內擺滿各式各樣的音樂盒，從可愛風格到高級設計都有。氣氛超級療癒，每一個都很想帶回家✨",
-    points: ["氣氛超療癒，很適合拍照", "情侶、女生旅行必訪", "很適合當伴手禮"],
+    points: ["9:00〜18:00（12/31到17:00、1/1為10:00〜16:00）", "氣氛超療癒，很適合拍照", "情侶、女生旅行必訪", "很適合當伴手禮"],
     tags: ["🎁 伴手禮", "📸 拍照打卡", "💑 情侶推薦"],
     url: "https://www.otaru-orgel.co.jp/",
     urlLabel: "官方網站",
@@ -98,7 +98,7 @@ const spots = [
     type: "甜點",
     images: ["/hokkaido/letao-1.jpg"],
     desc: "來到小樽一定不能錯過的甜點店！最有名的是「雙層起司蛋糕」，口感濃郁但不膩。北海道新鮮乳製品製作，味道真的很特別🍰",
-    points: ["北海道代表甜點・雙層起司蛋糕", "店內可內用・也可外帶", "超適合當伴手禮"],
+    points: ["9:00〜18:00・雙層起司蛋糕一盒¥2,376", "北海道代表甜點・雙層起司蛋糕", "店內可內用・也可外帶", "超適合當伴手禮"],
     tags: ["🧀 起司蛋糕", "🎁 伴手禮", "✨ 北海道限定"],
     url: "https://www.letao-brand.jp/shop/letao/",
     urlLabel: "官方網站",
@@ -112,7 +112,7 @@ const spots = [
     type: "自然景觀",
     images: ["/hokkaido/aoi-1.jpg"],
     desc: "以夢幻藍色聞名的絕美景點。天氣和季節不同，水色也會有所變化。站在池邊看著那片靜謐的藍，真的很難忘💙",
-    points: ["四季景色不同，各有特色", "拍照超美・IG打卡必去", "適合安排半日行程"],
+    points: ["停車費¥1,000（普通車）", "冬天池面會積雪結冰，看不到藍色水面，改看夜間點燈", "四季景色不同，各有特色", "拍照超美・IG打卡必去", "適合安排半日行程"],
     tags: ["💙 夢幻藍色", "📸 IG打卡", "🌿 自然景觀"],
     url: "https://www.biei-hokkaido.jp/ja/shirogane-blue-pond",
     urlLabel: "美瑛町官網",
@@ -126,7 +126,7 @@ const spots = [
     type: "自然景觀",
     images: ["/hokkaido/farm-1.jpg", "/hokkaido/farm-2.jpg", "/hokkaido/farm-3.jpg"],
     desc: "夏天必訪的夢幻花海！尤其是7月左右薰衣草盛開的季節，整片紫色花田非常壯觀。現場還有薰衣草冰淇淋可以吃💜",
-    points: ["7月薰衣草季最壯觀・超推薦", "IG打卡景點・拍照必去", "有咖啡廳＆薰衣草冰淇淋"],
+    points: ["7月薰衣草季最壯觀・超推薦", "冬天溫室裡也有薰衣草（12月10:00〜16:00）", "IG打卡景點・拍照必去", "有咖啡廳＆薰衣草冰淇淋"],
     tags: ["💜 薰衣草", "🌸 夏季必訪", "📸 IG打卡"],
     url: "https://www.farm-tomita.co.jp/",
     urlLabel: "官方網站",
@@ -140,7 +140,7 @@ const spots = [
     type: "餐廳",
     images: ["/hokkaido/sapporo-beer-1.jpg", "/hokkaido/sapporo-beer-2.jpg", "/hokkaido/sapporo-beer-3.jpg"],
     desc: "想吃成吉思汗烤羊肉就來這裡！北海道代表美食，搭配現釀札幌啤酒超級享受。氣氛很棒，適合多人一起來🍺",
-    points: ["北海道代表料理・成吉思汗烤肉", "搭配現釀啤酒超享受", "適合團體・氣氛超好"],
+    points: ["開拓使館吃到飽120分¥5,000起（小學生¥3,000起）", "11:30〜21:00・12/31休息", "北海道代表料理・成吉思汗烤肉", "搭配現釀啤酒超享受", "適合團體・氣氛超好"],
     tags: ["🍖 成吉思汗", "🍺 啤酒", "👥 團體推薦"],
     url: "https://sapporo-bier-garten.jp/",
     urlLabel: "官方網站",
@@ -154,7 +154,7 @@ const spots = [
     type: "餐廳",
     images: ["/hokkaido/sushi-1.jpg", "/hokkaido/sushi-2.jpg", "/hokkaido/sushi-3.jpg"],
     desc: "北海道必吃壽司之一！新鮮度高、份量大、價格合理，CP值超高。北海道的海鮮本來就新鮮，迴轉壽司也完全不輸專門店🍣",
-    points: ["海鮮超新鮮・CP值極高", "排隊名店・值得等待", "價格親民・很適合旅遊"],
+    points: ["札幌市內有9間，多在住宅區，出發前先查離飯店最近的店", "海鮮超新鮮・CP值極高", "排隊名店・值得等待", "價格親民・很適合旅遊"],
     tags: ["🍣 迴轉壽司", "🐟 新鮮海鮮", "💰 CP值高"],
     url: "http://www.mitsuboshi.net/nagoyakatei/",
     urlLabel: "官方網站",
@@ -168,7 +168,7 @@ const spots = [
     type: "餐廳",
     images: ["/hokkaido/kaisen-1.jpg", "/hokkaido/kaisen-2.jpg"],
     desc: "可以品嚐到當地新鮮海產的餐廳。北海道的螃蟹、海膽、鮭魚卵在這裡都吃得到，想吃道地北海道海鮮的人一定要來🦀",
-    points: ["超新鮮海鮮・在地人氣名店", "螃蟹・海膽・鮭魚卵都有", "份量滿足・很值得"],
+    points: ["11:30〜21:30・週三公休・不能刷卡", "超新鮮海鮮・在地人氣名店", "螃蟹・海膽・鮭魚卵都有", "份量滿足・很值得"],
     tags: ["🦀 螃蟹", "🌊 海鮮料理", "🏆 在地推薦"],
     url: "http://www.shobobanya.jp/",
     urlLabel: "官方網站",
@@ -179,11 +179,13 @@ const seasons = [
   { season: "春", emoji: "🌸", desc: "櫻花盛開＋氣候舒適，人潮相對少" },
   { season: "夏", emoji: "💜", desc: "薰衣草季！富良野花田最壯觀" },
   { season: "秋", emoji: "🍂", desc: "紅葉絕美，氣溫涼爽很舒服" },
-  { season: "冬", emoji: "❄️", desc: "雪景＋雪祭，是最多人來的旺季" },
+  { season: "冬", emoji: "❄️", desc: "雪景＋雪祭（2027年是2/4〜2/11）" },
 ];
 
 const faqs = [
   { q: "薰衣草季是什麼時候？", a: "富良野的薰衣草一般在7月最盛，其他季節則有不同花田的樣子。小樽與美瑛青池則是四季都能去。" },
+  { q: "從新千歲機場怎麼到札幌・小樽？", a: "搭JR快速Airport，到札幌最快37分、¥1,230。也有直達小樽的班次，約75〜80分、¥2,040。4號車是指定席（uシート），另加¥1,000就一定有位子。" },
+  { q: "2027年札幌雪祭是什麼時候？", a: "2027年2月4日（四）〜2月11日（四），大通、薄野（すすきの）、つどーむ三個會場同時舉行。這段期間住宿很搶手，建議早點訂。" },
   { q: "行李很重怎麼辦？", a: "札幌市內飯店（酒店）與新千歲機場之間有行李配送服務，早上寄出、晚上送到，最後一天可以空手去逛街再直接進機場。" },
 ];
 
@@ -215,8 +217,43 @@ export default function HokkaidoPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-4">
-          北海道自由行必去景點10選｜<br />札幌・小樽・富良野一次玩遍
+          札幌・北海道自由行｜<br />必去7選＋3天行程❄️
         </h1>
+
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>札幌自由行</strong>先看這裡：交通、票價和冬天的日期👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">✈️ 機場→札幌</span>
+              <span className="text-right">JR快速 最快37分・¥1,230</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 札幌→小樽</span>
+              <span className="text-right">JR 約41分・¥800</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚌 美瑛・富良野</span>
+              <span className="text-right">JR單程3小時以上，建議一日巴士或自駕</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">❄️ 雪祭</span>
+              <span className="text-right">2027/2/4〜2/11</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💙 青池點燈</span>
+              <span className="text-right">到4/21・日落後〜21:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💜 薰衣草</span>
+              <span className="text-right">7月最美</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月查詢。冬天遇大雪，JR和巴士可能停駛，回程當天請多留時間。</p>
+        </section>
+
 
         {/* Intro */}
         <div className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -227,7 +264,7 @@ export default function HokkaidoPage() {
             不論是第一次來日本，還是想深度旅行，北海道都非常適合✨
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            這篇整理了「北海道必去景點＋美食＋行程」，讓你一次掌握北海道自由行重點！
+            這篇整理了札幌・小樽・美瑛・富良野的必去景點、美食（好西）和3天行程。
           </p>
         </div>
 
@@ -426,10 +463,10 @@ export default function HokkaidoPage() {
               <span className="text-2xl">✈️</span> 新千歳空港・北海道的門戶
             </h2>
             <p className="text-sm text-stone-600 leading-relaxed mb-2">
-              <strong>新千歳空港（New Chitose Airport / CTS）</strong>是北海道最大的機場，也是台灣・香港旅客往返北海道的主要門戶🛫 從空港到<strong>札幌駅</strong>搭JR快速AIRPORT只要約37分鐘，非常方便。
+              <strong>新千歳空港（New Chitose Airport / CTS）</strong>是北海道最大的機場，也是台灣・香港旅客往返北海道的主要門戶🛫 從機場到<strong>札幌站</strong>搭JR快速Airport最快約37分鐘、¥1,230，非常方便。
             </p>
             <p className="text-sm text-stone-600 leading-relaxed">
-              機場內有<strong>大丸松坂屋・Royce巧克力工廠・Steamboy等美食街</strong>，還有<strong>哆啦A夢主題樂園、Hello Kitty Happy Flight</strong>等景點🎁 建議提早2〜3小時到機場，最後採買一波伴手禮（手信）再回國！
+              機場內有很多<strong>伴手禮店和餐廳</strong>🎁（Hello Kitty Happy Flight已在2026年8月23日結束營業） 建議提早2〜3小時到機場，最後採買一波伴手禮（手信）再回國！
             </p>
           </div>
 
