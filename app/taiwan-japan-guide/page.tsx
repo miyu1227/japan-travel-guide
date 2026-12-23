@@ -9,9 +9,9 @@ const PAGE_URL = "https://www.japantrippicks.com/taiwan-japan-guide";
 const OG_IMAGE = "/taiwan-japan-guide/cover.png";
 
 export const metadata: Metadata = {
-  title: "台灣去日本自由行攻略2026｜機票、飛行時間、網路卡、換日幣",
+  title: "台灣到日本多久？各城市飛行時間與自由行行前準備✈️",
   description:
-    "台灣出發去日本的行前準備一次看完：桃園・松山飛東京大阪的航線與飛行時間、悠遊卡在日本能不能用、網路卡與eSIM怎麼選、日幣什麼時候換、電壓插頭、時差，以及2026年11月上路的日本退稅新制。",
+    "台灣飛日本要多久？直飛東京約3〜3.5小時、大阪約2.5〜3小時、福岡約2小時、沖繩約1.5小時、札幌約4小時。網路卡、換日幣、插頭與退稅新制也一次看。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "台灣去日本自由行攻略2026｜機票、飛行時間、網路卡、換日幣與退稅新制",
+    title: "台灣到日本多久？各城市飛行時間與自由行行前準備",
     description:
       "桃園松山飛東京大阪怎麼選？悠遊卡在日本不能用、網路卡怎麼買、日幣何時換、2026年11月退稅新制一次看懂。",
     url: PAGE_URL,
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "台灣去日本自由行攻略2026｜機票、飛行時間、網路卡、換日幣",
+    title: "台灣到日本多久？各城市飛行時間與自由行行前準備",
     description: "台灣出發的日本自由行行前準備一次搞定✈️",
     images: [OG_IMAGE],
   },
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "台灣去日本自由行攻略2026｜機票、飛行時間、網路卡、換日幣與退稅新制",
+  headline: "台灣到日本多久？各城市飛行時間與台灣去日本自由行行前準備",
   description:
     "台灣出發的日本自由行完整行前準備：直航航線與飛行時間、悠遊卡與Suica、網路卡eSIM、換日幣、電壓插頭與時差、2026年11月上路的退稅新制。",
   url: PAGE_URL,
@@ -53,7 +53,7 @@ const articleJsonLd = {
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-08-18T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -76,7 +76,7 @@ const routes = [
   },
   {
     dest: "大阪（關西 KIX）",
-    time: "約2小時40分〜3小時",
+    time: "約2.5〜3小時",
     note: "去大阪、神戶、京都的入口。三個城市之間電車約30分鐘，住一邊就能全玩。",
     airlines: "中華航空、長榮航空、星宇航空、台灣虎航、樂桃",
   },
@@ -86,6 +86,16 @@ const routes = [
     note: "台灣飛日本的直航點密度在亞洲數一數二，旺季常有加班機。",
     airlines: "中華航空、長榮航空、星宇航空、台灣虎航等",
   },
+];
+
+/** 台北発の直行便の目安。複数の旅行サイト（roundtripjp・habiny・livejapan・trip.com）を突き合わせた幅（2026-12-23確認） */
+const flightTimes = [
+  ["東京（成田・羽田）", "約3〜3.5小時"],
+  ["大阪（關西）", "約2.5〜3小時"],
+  ["名古屋（中部）", "約3小時"],
+  ["福岡", "約2小時"],
+  ["沖繩（那霸）", "約1.5小時"],
+  ["札幌（新千歲）", "約4小時"],
 ];
 
 const checklist = [
@@ -136,7 +146,8 @@ const hubLinks = [
 ];
 
 const faqs = [
-  { q: "台灣到日本要飛多久？", a: "桃園・松山飛東京（成田・羽田）約3小時、飛大阪關西約2小時40分、飛福岡約2小時、飛札幌約4小時。加上機場進市區的1小時，出發當天下午就能開始玩。" },
+  { q: "台灣到日本要飛多久？", a: "台北直飛東京（成田・羽田）約3〜3.5小時、大阪關西約2.5〜3小時、名古屋約3小時、福岡約2小時、沖繩那霸約1.5小時、札幌約4小時。另外要算進提早到機場的時間，和落地後入境、進市區的時間。" },
+  { q: "台灣飛京都要多久？", a: "京都沒有機場，一般是飛大阪關西機場（約2.5〜3小時），再搭 JR 特急 Haruka 到京都站，約1小時20分鐘。" },
   {
     q: "台灣去日本要簽證嗎？",
     a: "中華民國護照持有人以觀光目的短期停留日本可免簽證。出發前記得確認護照效期，並事先在 Visit Japan Web 完成入境與海關申報登錄，過關會快很多。實際規定請以官方公告為準。",
@@ -190,8 +201,26 @@ export default function TaiwanJapanGuidePage() {
         </div>
 
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          台灣去日本自由行攻略 2026｜<br />機票、飛行時間、網路卡、換日幣與退稅新制✈️
+          台灣到日本多久？<br />各城市飛行時間與自由行行前準備✈️
         </h1>
+
+        {/* 先看結論：飛行時間 */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">
+            <strong>台灣到日本，直飛大約1.5〜4小時。飛東京約3〜3.5小時，飛大阪約2.5〜3小時。</strong>
+          </p>
+          <div className="space-y-1.5 text-sm text-stone-600">
+            {flightTimes.map(([c, t]) => (
+              <div key={c} className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+                <span>台北 → {c}</span>
+                <strong className="text-stone-800 shrink-0">{t}</strong>
+              </div>
+            ))}
+          </div>
+          <p className="text-xs text-stone-500 leading-relaxed mt-2">
+            ※ 台北出發、直飛的參考時間，會因航班和風向不同。日本比台灣快1小時，看抵達時間時記得加1小時。
+          </p>
+        </section>
 
         <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border border-yellow-100 shadow-sm mb-3">
           <Image
@@ -204,7 +233,7 @@ export default function TaiwanJapanGuidePage() {
           />
         </div>
 
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">

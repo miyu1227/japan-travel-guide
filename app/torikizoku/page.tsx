@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/torikizoku";
 const OG_IMAGE = "/torikizoku/torikizoku-1.jpg";
 
 export const metadata: Metadata = {
-  title: "鳥貴族菜單怎麼點？全品¥410燒鳥居酒屋✅實吃",
+  title: "鳥貴族價格・菜單｜全品¥410必吃推薦與點餐方式✅實吃",
   description:
-    "鳥貴族（Torikizoku）全品均一¥410含稅、烤雞肉串一份2串。中文菜單、貴族燒等必點、點餐順序、訂位與刷卡須知，日本居酒屋入門一次看懂。",
+    "日本鳥貴族價格：食物飲料全品¥410含稅，烤雞肉串一份2串。一個人約花多少、必吃推薦、中文菜單、點餐順序、低消與刷卡一次看懂。",
   alternates: {
     canonical: PAGE_URL,
     languages: {
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "鳥貴族菜單怎麼點？全品¥410的日本燒鳥居酒屋",
+    title: "鳥貴族價格・菜單｜全品¥410必吃推薦與點餐方式",
     description: "全品均一¥410、烤雞肉串一份2串。貴族燒、山藥泥鐵板燒等必點與點餐方式整理🍢",
     url: PAGE_URL,
     type: "article",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "鳥貴族菜單怎麼點？全品¥410燒鳥居酒屋",
+    title: "鳥貴族價格・菜單｜全品¥410必吃推薦與點餐方式",
     description: "全品均一¥410、一份2串。貴族燒・中文菜單・點餐方式🍢",
     images: [OG_IMAGE],
   },
@@ -47,14 +47,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "鳥貴族菜單怎麼點？全品¥410的日本燒鳥居酒屋【實際造訪】",
+  headline: "鳥貴族價格・菜單｜全品¥410必吃推薦與點餐方式【實際造訪】",
   description: "鳥貴族（Torikizoku）全品均一¥410：必點菜單、中文菜單、點餐方式、訂位與付款須知。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-11-19T00:00:00+09:00",
-  dateModified: "2026-11-19T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -90,6 +90,14 @@ const faqs = [
     a: "可以在官網或官方App線上訂位，也能打電話到店，訂位用餐是2小時制（新開幕特賣期間的店不接受訂位）。信用卡是否能用依店舖不同，官網的各店頁面可以查，準備一些現金比較保險。",
   },
   {
+    q: "鳥貴族有低消或小菜費嗎？",
+    a: "官網的常見問題沒有提到低消。Hot Pepper 訂位網上，新宿東口店、上野中央通店、豐中店的店舖頁都寫「不收小菜費（お通し代なし）」。各店規定可能不同，在意的話訂位時先確認。",
+  },
+  {
+    q: "鳥貴族有吃到飽嗎？",
+    a: "有，叫「トリキ晩餐会」，2小時吃到飽＋喝到飽，每人¥4,100（含稅）。要4位以上的大人（國中生以上），而且最晚前一天要打電話到店預約，2〜3個人不能用。",
+  },
+  {
     q: "一個人大概花多少？",
     a: "每品都是¥410，好算：點5盤菜＋2杯飲料是7品×¥410＝¥2,870。想吃飽喝足抓¥3,000〜4,000左右。",
   },
@@ -104,6 +112,21 @@ const faqJsonLd = {
     acceptedAnswer: { "@type": "Answer", text: f.a },
   })),
 };
+
+/** 1品410円 × 皿数。2026-10-01改定の税込価格 */
+const priceExamples = [
+  ["輕鬆喝一杯", "3盤＋1杯飲料", "¥1,640"],
+  ["一般吃飽", "5盤＋2杯飲料", "¥2,870"],
+  ["吃飽喝足", "7盤＋3杯飲料", "¥4,100"],
+];
+
+const mustEat = [
+  ["貴族燒", "招牌大串，雞腿或雞胸夾蔥。第一次去先點這個"],
+  ["雞肉丸起司燒", "雞肉丸上鋪起司"],
+  ["山藥泥鐵板燒", "熱熱的山藥泥加一顆蛋黃"],
+  ["雞肝", "醬汁口味，喜歡內臟的人必點"],
+  ["滿量高麗菜", "一盤¥410，可以免費續"],
+];
 
 const relatedLinks = [
   { href: "/tokyo-yakiniku", label: "🥩 東京燒肉推薦", desc: "高級燒肉與內臟燒肉怎麼選" },
@@ -145,9 +168,31 @@ export default function TorikizokuPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          鳥貴族菜單怎麼點？<br />全品¥410的日本燒鳥居酒屋🍢
+          鳥貴族價格・菜單<br />全品¥410必吃推薦與點餐方式🍢
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-11-19</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先看結論：價格・必吃 */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-6">
+          <h2 className="text-base font-black text-stone-800 mb-2">💴 日本鳥貴族價格：全部每品¥410（含稅）</h2>
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">
+            食物和飲料<strong>都是¥410</strong>，烤雞肉串<strong>一份2串</strong>。2026年10月1日從¥390調整成現在的價錢。
+          </p>
+          <div className="space-y-1.5 text-sm text-stone-600 mb-4">
+            {priceExamples.map(([n, d, p]) => (
+              <div key={n} className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+                <span><strong>{n}</strong>　{d}</span>
+                <strong className="text-stone-800 shrink-0">{p}</strong>
+              </div>
+            ))}
+          </div>
+          <h2 className="text-base font-black text-stone-800 mb-2">🍢 鳥貴族必吃推薦5樣</h2>
+          <ol className="text-sm text-stone-600 space-y-1 list-decimal list-inside">
+            {mustEat.map(([n, d]) => (
+              <li key={n}><strong>{n}</strong>：{d}</li>
+            ))}
+          </ol>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">

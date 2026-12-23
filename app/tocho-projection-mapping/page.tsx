@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/tocho-projection-mapping";
 const OG_IMAGE = "/tocho-projection-mapping/tocho-1.jpg";
 
 export const metadata: Metadata = {
-  title: "東京都廳光雕秀｜免費・時間表・觀賞位置✅實訪",
+  title: "東京都廳燈光秀（光雕秀）｜免費・每月時間表・觀賞位置✅實訪",
   description:
-    "都廳前站直結、新宿站西口徒步約10分。東京都廳光雕投影（TOKYO Night & Light）免費、不用預約，每晚約30分鐘一場。金氏世界紀錄最大建築投影，附每月時間表。",
+    "新宿的東京都廳燈光秀（TOKYO Night & Light）免費、不用預約，每晚每30分鐘一場。附每月時間表、寶可夢與哥吉拉的播放場次、觀賞位置與交通。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "東京都廳光雕秀｜免費・時間表・最佳觀賞位置",
+    title: "東京都廳燈光秀（光雕秀）｜免費・每月時間表・觀賞位置",
     description: "新宿的東京都廳整面牆變成大螢幕。免費、不用預約，金氏世界紀錄認證的建築投影。",
     url: PAGE_URL,
     type: "article",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "東京都廳光雕秀｜免費・時間表・觀賞位置",
+    title: "東京都廳燈光秀（光雕秀）｜免費・每月時間表・觀賞位置",
     description: "新宿・都廳整面牆的光雕投影，免費不用預約🌃",
     images: [OG_IMAGE],
   },
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "東京都廳光雕秀攻略｜TOKYO Night & Light 免費・時間表・觀賞位置【實際造訪】",
+  headline: "東京都廳燈光秀（光雕秀）攻略｜TOKYO Night & Light 免費・時間表・觀賞位置【實際造訪】",
   description: "東京都廳光雕投影（TOKYO Night & Light）完整介紹。免費、每月時間表、觀賞位置、同步音樂、交通。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-10-16T00:00:00+09:00",
-  dateModified: "2026-10-16T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -64,7 +64,7 @@ const breadcrumbJsonLd = {
   "@type": "BreadcrumbList",
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "首頁", item: "https://www.japantrippicks.com" },
-    { "@type": "ListItem", position: 2, name: "東京都廳光雕秀", item: PAGE_URL },
+    { "@type": "ListItem", position: 2, name: "東京都廳燈光秀", item: PAGE_URL },
   ],
 };
 
@@ -84,6 +84,13 @@ const schedule = [
   ["5〜8月", "19:30〜21:30"],
 ];
 
+// 公式の2026年12月・2027年1月の時間表（土日祝の枠。平日にはこの3作品は無い）
+const characterShows = [
+  ["寶可夢卡牌", "17:30・19:30・21:30"],
+  ["哥吉拉", "19:00・21:00"],
+  ["初音未來", "18:30・19:30・20:00"],
+];
+
 const relatedLinks = [
   { href: "/meiji-jingu", label: "⛩️ 關東神社特集｜明治神宮・桜神宮・乃木神社", desc: "白天在原宿參拜，晚上到新宿看光雕" },
   { href: "/tokyo-tower", label: "🗼 東京鐵塔攻略｜門票、營業時間、夜景", desc: "另一個東京夜景的定番" },
@@ -92,7 +99,7 @@ const relatedLinks = [
 
 const faqItems = [
   {
-    q: "東京都廳光雕秀是什麼？",
+    q: "東京都廳燈光秀（光雕秀）是什麼？",
     a: "東京都把東京都廳第一本廳舍的東側整面牆當成螢幕，每天晚上播放的光雕投影（Projection Mapping，香港也叫3D投影），活動名稱是「TOKYO Night & Light」。以「最大的建築物光雕投影（常設）」獲得金氏世界紀錄認證，投影面積13,904.956㎡。",
   },
   {
@@ -100,8 +107,12 @@ const faqItems = [
     a: "免費，不用預約，直接到都廳的「都民廣場」站著看就可以。",
   },
   {
+    q: "寶可夢、哥吉拉、初音未來是哪一天播？",
+    a: "2026年12月和2027年1月的官網時間表上，這3個都只在週六日與日本國定假日播放。寶可夢卡牌17:30・19:30・21:30，哥吉拉19:00・21:00，初音未來18:30・19:30・20:00。平日播的是別的作品。",
+  },
+  {
     q: "幾點開始？一晚有幾場？",
-    a: "每月時間不同，大約每30分鐘一場。官網的年間時間表：1・11・12月17:30〜21:30、2・10月18:00〜21:30、3・9月18:30〜21:30、4月19:00〜21:30、5〜8月19:30〜21:30。2026年10月16日官網顯示的當日場次是18:00〜21:30共8場。時間表會在月中調整，出發前請看官網的TIMETABLE。",
+    a: "每月時間不同，大約每30分鐘一場。官網的年間時間表：1・11・12月17:30〜21:30、2・10月18:00〜21:30、3・9月18:30〜21:30、4月19:00〜21:30、5〜8月19:30〜21:30。每場約15分鐘。12月和1月每晚9場，最後一場是21:30。播放內容會調整，出發前請看官網的TIMETABLE。",
   },
   {
     q: "在哪裡看最好？",
@@ -128,7 +139,7 @@ export default function TochoProjectionMappingPage() {
         <div className="max-w-2xl xl:max-w-[920px] mx-auto px-4 h-14 flex items-center gap-3">
           <Link href="/" className="text-stone-500 hover:text-stone-800 text-sm">← 返回</Link>
           <span className="text-stone-300">|</span>
-          <span className="text-sm font-semibold text-stone-700 truncate">東京都廳光雕秀</span>
+          <span className="text-sm font-semibold text-stone-700 truncate">東京都廳燈光秀</span>
         </div>
       </header>
 
@@ -143,9 +154,34 @@ export default function TochoProjectionMappingPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          東京都廳光雕秀攻略<br />TOKYO Night &amp; Light・免費看整棟大樓的光雕投影🌃
+          東京都廳燈光秀（光雕秀）攻略<br />免費・每月時間表・觀賞位置🌃
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-10-16</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先看結論 */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-6">
+          <h2 className="text-base font-black text-stone-800 mb-2">🕐 東京都廳燈光秀時間表（先看這裡）</h2>
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">
+            <strong>12月・1月是每晚17:30〜21:30，每30分鐘一場、共9場</strong>。每場約15分鐘，<strong>免費、不用預約</strong>。
+          </p>
+          <div className="space-y-1 text-sm text-stone-600 mb-3">
+            {schedule.map(([m, t]) => (
+              <p key={m}><strong>{m}</strong>　{t}</p>
+            ))}
+          </div>
+          <div className="border-t border-amber-200 pt-3">
+            <p className="text-sm font-bold text-stone-800 mb-1">🎮 人氣角色只在週六日・日本國定假日播放</p>
+            <div className="space-y-1 text-sm text-stone-600">
+              {characterShows.map(([n, t]) => (
+                <p key={n}><strong>{n}</strong>　{t}</p>
+              ))}
+            </div>
+            <p className="text-xs text-stone-500 leading-relaxed mt-2">
+              ※ 角色場次依官網2026年12月・2027年1月時間表。天候惡劣時會停播，出發前請看
+              <a href="https://tokyoprojectionmappingproject.jp/" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline underline-offset-2">官網</a>。
+            </p>
+          </div>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -161,7 +197,7 @@ export default function TochoProjectionMappingPage() {
         <PrepBannerCompact />
 
         {/* Spot */}
-        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">東京夜景推薦（好去處推介）・都廳光雕秀</h2>
+        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">東京夜景推薦（好去處推介）・新宿都廳燈光秀</h2>
 
         <section className="bg-white rounded-3xl border border-stone-100 shadow-sm overflow-hidden mb-8 card-split">
           <div className="photo-strip">
@@ -218,7 +254,16 @@ export default function TochoProjectionMappingPage() {
                 ))}
               </div>
               <p className="text-[11px] text-stone-500 leading-relaxed mt-2 pt-2 border-t border-amber-200">
-                ※ 2026年10月16日官網顯示的當日場次是18:00〜21:30共8場。時間表會在月中調整，當天的場次請看官網的 TIMETABLE。
+                ※ 每場約15分鐘（2026年12月・2027年1月官網時間表）。播放內容會調整，當天的場次請看官網的 TIMETABLE。
+              </p>
+            </div>
+
+            {/* 期間限定（2027/1/17まで。終わったら外す） */}
+            <div className="bg-blue-50 border border-blue-100 rounded-xl px-4 py-3 mb-3">
+              <p className="text-xs font-bold text-blue-700 mb-1">✨ 2027年1月17日為止：同一個廣場還有「TOKYO PRISM」</p>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                都民廣場從2026年12月20日起，首次舉辦光的裝置藝術活動，也有拍照區。點燈時間是<strong>17:00〜22:00</strong>，可以和燈光秀一起看。詳情看
+                <a href="https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121114" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline underline-offset-2">東京都的公告（日文）</a>。
               </p>
             </div>
 
@@ -258,7 +303,7 @@ export default function TochoProjectionMappingPage() {
 
         {/* 旅遊小建議 */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
-          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">看都廳光雕秀小建議</h2>
+          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">看都廳燈光秀小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
             <li>✅ <strong>冬天最早17:30就開始</strong>，夏天要等到19:30，出發前先看當月時間表</li>
             <li>✅ 搭大江戶線到「<strong>都廳前</strong>」站最近，出站就到；從新宿站西口走過來約10分鐘</li>
