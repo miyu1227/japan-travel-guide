@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/gong-cha-japan";
 const OG_IMAGE = "/gong-cha-japan/gongcha-1.jpg";
 
 export const metadata: Metadata = {
-  title: "日本貢茶菜單價格2026｜點法・去冰加價・限定口味✅實訪",
+  title: "日本貢茶價格・菜單2026｜冬季限定、點法、去冰加價✅實訪",
   description:
-    "日本貢茶（Gong cha）烏龍奶茶S杯¥450起，甜度4段、去冰要加¥80、配料最多3種各¥90。附11/14店內菜單價格表與日本限定梨＆蘋果。",
+    "日本貢茶價格：烏龍奶茶S杯¥450、M杯¥500、L杯¥590，珍珠+¥90、去冰+¥80。附菜單價格表、英文點餐方式，以及冬季限定的草莓系列與12/28開賣的麻糬抹茶奶茶。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "日本貢茶菜單價格2026｜點法・去冰加價・限定口味",
-    description: "台灣高雄出身的貢茶，在日本已經超過200間。日本的價格、甜度冰塊怎麼選、日本限定口味一次整理。",
+    title: "日本貢茶價格・菜單2026｜冬季限定、點法、去冰加價✅實訪",
+    description: "日本貢茶M杯¥500起🧋菜單價格、點法與冬季限定一次整理",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "日本貢茶菜單價格2026｜點法・去冰加價・限定口味",
-    description: "在日本點貢茶，去冰竟然要加錢🧋",
+    title: "日本貢茶價格・菜單2026｜冬季限定、點法、去冰加價✅實訪",
+    description: "日本貢茶M杯¥500起🧋菜單價格、點法與冬季限定一次整理",
     images: [OG_IMAGE],
   },
 };
@@ -49,14 +49,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "日本貢茶菜單價格2026｜點法・去冰加價・限定口味【實際造訪】",
-  description: "日本貢茶（Gong cha Japan）的菜單與價格、甜度與冰塊的選法、配料加價、日本限定的梨＆蘋果系列、22歲以下優惠與手機點餐，附2026年11月14日的店內菜單。",
+  headline: "日本貢茶價格・菜單2026｜冬季限定、點法、去冰加價✅實訪",
+  description: "日本貢茶價格：烏龍奶茶S杯¥450、M杯¥500、L杯¥590，珍珠+¥90、去冰+¥80。附菜單價格表、英文點餐方式，以及冬季限定的草莓系列與12/28開賣的麻糬抹茶奶茶。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-11-17T00:00:00+09:00",
-  dateModified: "2026-11-17T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -94,7 +94,7 @@ const menuRows = [
 ];
 
 const relatedLinks = [
-  { href: "/mister-donut", label: "🍩 Mister Donut期間限定｜日本才有的季節甜甜圈", desc: "秋季地瓜甜甜圈¥183起，跟貢茶一樣是日本到處都有的連鎖店" },
+  { href: "/mister-donut", label: "🍩 Mister Donut期間限定｜日本才有的季節甜甜圈", desc: "冬季限定¥194起，跟貢茶一樣是日本到處都有的連鎖店" },
   { href: "/tokyo-cookies", label: "🍪 東京伴手禮推薦｜高級手工餅乾", desc: "需要預約的超人氣餅乾禮盒" },
   { href: "/takeout-cake", label: "🍰 東京外帶蛋糕推薦｜PARIYA杯型蛋糕", desc: "澀谷車站直結，帶回飯店當宵夜" },
 ];
@@ -126,7 +126,7 @@ const faqItems = [
   },
   {
     q: "日本貢茶有什麼日本限定口味？",
-    a: "2026年秋天的是「梨＆蘋果」系列：奶茶與水果茶M杯¥690、冰沙M杯¥720，11月5日開始。這是日本貢茶店員飲料比賽「CREW CHAMPIONSHIP 2026」從1,700件以上提案中選出的第1名。另外還有10月22日開始的秋焙焙茶奶茶。我們去的那間店，蜜蘋果茉莉已經賣完。",
+    a: "2026年冬天有3種：福岡草莓「甘王」系列（奶茶・水果茶・冰沙，11月26日開始）、12月28日開始的麻糬抹茶奶茶（冰的M杯・熱的S杯都是¥690），以及12月18日起短期復刻的芒果阿里山奶茶和草莓伯爵奶茶。限定口味賣完就結束。",
   },
   {
     q: "觀光客也能用22歲以下的優惠嗎？",
@@ -160,9 +160,37 @@ export default function GongChaJapanPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          日本貢茶菜單價格2026｜怎麼點？<br />去冰要加錢・甜度4段・日本限定口味🧋
+          日本貢茶價格・菜單2026｜<br />冬季限定・怎麼點・去冰要加錢🧋
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-11-17（菜單價格為11月14日店內所見）</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23（菜單價格為11月14日店內所見）</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>日本貢茶的價格</strong>，最基本的烏龍奶茶是<strong>S杯¥450、M杯¥500、L杯¥590</strong>（含稅）👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🧋 黑糖烏龍奶茶</span>
+              <span className="text-right">S¥540／M¥590／L¥680</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍑 水果茶</span>
+              <span className="text-right">M杯¥540〜570</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">⚪ 加珍珠等配料</span>
+              <span className="text-right">每種+¥90</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🧊 去冰</span>
+              <span className="text-right">+¥80（少冰免費）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍵 12/28〜限定</span>
+              <span className="text-right">麻糬抹茶奶茶 M杯¥690</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 一般飲料是2026年11月14日店內菜單的冰飲價格，限定口味是官方公布的價格。完整價格表在下面。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -304,11 +332,11 @@ export default function GongChaJapanPage() {
 
         {/* 日本限定 */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
-          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">2026秋天的日本限定口味🍐🍎</h2>
+          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">2026-27冬天的日本限定口味🍓🍵</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>🍐 <strong>梨＆蘋果系列（華やぐ 梨＆りんご）</strong>：奶茶M杯¥690、水果茶M杯¥690、冰沙M杯¥720，<strong>11月5日開始</strong>。是日本貢茶店員飲料比賽「CREW CHAMPIONSHIP 2026」從1,700件以上提案中選出的<strong>第1名</strong></li>
-            <li>🍂 <strong>秋焙焙茶黑糖奶茶・秋焙焙茶奶茶</strong>：10月22日開始</li>
-            <li>🍯 <strong>蜜蘋果茉莉</strong>：9月10日開始，我們去的那間店11月14日已經<strong>賣完（SOLD OUT）</strong></li>
+            <li>🍓 <strong>甘王草莓系列（あまおうHoliday）</strong>：奶茶、水果茶、冰沙3種，<strong>11月26日開始</strong></li>
+            <li>🍵 <strong>麻糬抹茶奶茶（もっちり抹茶 ミルクティー）</strong>：<strong>12月28日開始</strong>，冰的M杯・熱的S杯都是¥690。上面有粉紅色和黃色的麻糬珍珠，單加麻糬珍珠是¥120</li>
+            <li>🥭 <strong>芒果阿里山奶茶＋椰果、草莓伯爵奶茶＋珍珠</strong>：12月18日起短期復刻，想喝的話早點去</li>
           </ul>
           <p className="text-[11px] text-stone-500 leading-relaxed mt-2">※ 限定口味賣完就結束，結束時間依各店的庫存而定。</p>
         </section>
@@ -339,7 +367,7 @@ export default function GongChaJapanPage() {
           <p className="text-sm text-stone-600 leading-relaxed mb-4">
             從台灣高雄出發的貢茶，在日本已經是到處都有的手搖飲🧋<br />
             同樣的紅色招牌，點法和口味卻有點不一樣。<br />
-            在日本逛累了，來一杯熟悉的奶茶，順便試試日本限定的梨＆蘋果吧🍐
+            在日本逛累了，來一杯熟悉的奶茶，順便試試日本的冬季限定口味吧🍓
           </p>
           <div className="flex items-start gap-3 bg-yellow-50 border border-yellow-200 rounded-2xl p-4">
             <div className="text-3xl shrink-0">🐥</div>

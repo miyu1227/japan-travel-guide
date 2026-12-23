@@ -81,7 +81,7 @@ const madumePhotos = ["/noge/madume-1.jpg", "/noge/madume-2.jpg", "/noge/madume-
 
 const relatedLinks = [
   { href: "/shibuya-yakiniku", label: "🥩 澀谷燒肉推薦｜ホルモン千葉・內臟燒肉名店", desc: "京都發跡・斜面鐵板・店員全程代烤" },
-  { href: "/tokyo-yakiniku", label: "🥩 東京高級燒肉推薦｜叙々苑 品川王子大飯店店", desc: "品川站2分・午餐¥2,640起" },
+  { href: "/tokyo-yakiniku", label: "🥩 敘敘苑 品川午餐價格｜東京高級燒肉推薦", desc: "品川站2分・午餐¥3,100起" },
   { href: "/chigasaki", label: "🌊 茅崎夏日推薦｜湘南海灘野餐＆海邊咖啡", desc: "同樣是神奈川的半日小旅行" },
   { href: "/torikizoku", label: "🍢 鳥貴族價格・菜單｜全品¥410必吃推薦", desc: "均一價的燒鳥居酒屋，日本各地都有" },
 ];

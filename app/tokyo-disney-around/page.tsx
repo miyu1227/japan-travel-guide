@@ -15,9 +15,9 @@ const PAGE_URL = "https://www.japantrippicks.com/tokyo-disney-around";
 const OG_IMAGE = "/tokyo-disney-around/cover.jpg";
 
 export const metadata: Metadata = {
-  title: "東京迪士尼周邊玩法｜不進園也能玩的舞浜半日遊",
+  title: "東京迪士尼附近景點｜不進園也能玩的舞浜半日遊✅實訪",
   description:
-    "舞浜站周邊不進園也玩得起來。迪士尼度假區線一日券與米奇車廂、イクスピアリ的法式咖啡廳與Disney Store，加上從東京市區怎麼來、半日行程怎麼排。",
+    "東京迪士尼附近景點與逛街：舞浜站旁的購物中心イクスピアリ、法式咖啡廳、Disney Store，加上度假區線一日券¥700。不用門票，附半日行程、美食與東京市區出發交通。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -30,8 +30,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "東京迪士尼周邊玩法｜不進園也能玩的舞浜半日遊",
-    description: "迪士尼度假區線一日券＆イクスピアリ人氣咖啡廳完整指南。舞浜站周邊不進園也能玩的半日行程。",
+    title: "東京迪士尼附近景點｜不進園也能玩的舞浜半日遊✅實訪",
+    description: "東京迪士尼附近不用門票也能玩！舞浜站周邊景點・美食・逛街半日遊🎢",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -41,8 +41,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "東京迪士尼周邊玩法｜不進園也能玩的舞浜半日遊",
-    description: "迪士尼度假區線＆イクスピアリ美食，不進園也能玩的舞浜半日遊✨",
+    title: "東京迪士尼附近景點｜不進園也能玩的舞浜半日遊✅實訪",
+    description: "東京迪士尼附近不用門票也能玩！舞浜站周邊景點・美食・逛街半日遊🎢",
     images: [OG_IMAGE],
   },
 };
@@ -50,14 +50,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "東京迪士尼周邊玩法｜不進園也能玩的舞浜半日遊",
-  description: "迪士尼度假區線（Disney Resort Line）一日券・可愛車廂與イクスピアリ人氣咖啡廳CAFÉ AUX BACCHANALES。舞浜站周邊半日遊指南。",
+  headline: "東京迪士尼附近景點｜不進園也能玩的舞浜半日遊✅實訪",
+  description: "東京迪士尼附近景點與逛街：舞浜站旁的購物中心イクスピアリ、法式咖啡廳、Disney Store，加上度假區線一日券¥700。不用門票，附半日行程、美食與東京市區出發交通。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-08-12T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -94,7 +94,7 @@ const spots = [
     basicInfo: {
       address: "千葉県浦安市舞浜1-2（起點：リゾートゲートウェイ・ステーション）",
       access: "JR京葉線・武藏野線「舞浜」駅 徒歩約2分",
-      price: "1日フリーきっぷ ¥660／單程 ¥260前後（依區間）",
+      price: "一日券 大人¥700・小學生¥350／單程 大人¥300・小學生¥150",
     },
     tags: ["🚝 環狀單軌", "🎫 一日券最推薦", "📸 車廂超好拍"],
   },
@@ -156,10 +156,38 @@ export default function TokyoDisneyAroundPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          東京迪士尼周邊玩法｜<br />不進園也能玩！🎢
+          東京迪士尼附近景點｜<br />不進園也能玩的舞浜半日遊🎢
         </h1>
-        <p className="text-sm text-stone-500 mb-2">度假區線一日券＆イクスピアリ美食巡禮</p>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-08-12</p>
+        <p className="text-sm text-stone-500 mb-2">度假區線一日券＆舞浜站旁的購物・美食</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>東京迪士尼附近不用門票就能逛的地方</strong>，都在<strong>舞浜站</strong>周邊。從東京站搭JR京葉線約15分👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚝 迪士尼度假區線</span>
+              <span className="text-right">一日券¥700／單程¥300</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🛍️ 逛街</span>
+              <span className="text-right">イクスピアリ（站旁的購物中心）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🧸 買周邊</span>
+              <span className="text-right">Disney Store（イクスピアリ內）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥐 美食</span>
+              <span className="text-right">法式咖啡廳 ¥1,500〜2,500</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">⏱️ 需要時間</span>
+              <span className="text-right">約半天・雨天也可以</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 度假區線的票價為2026年12月確認的大人票價（小學生半價）。搭3趟以上，買一日券比較划算。</p>
+        </section>
 
         {/* Cover */}
         <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-sm mb-6 bg-stone-100">
@@ -187,7 +215,7 @@ export default function TokyoDisneyAroundPage() {
         <PrepBannerCompact />
 
         {/* H2: 推薦 */}
-        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">舞浜周邊玩法・2個推薦（推介）</h2>
+        <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">東京迪士尼附近景點・2個推薦（推介）</h2>
 
         {/* Spots */}
         <div className="space-y-8 mb-10">
@@ -280,7 +308,7 @@ export default function TokyoDisneyAroundPage() {
 
         {/* FAQ */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
-          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-hatena">舞浜周邊 常見問題</h2>
+          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-hatena">東京迪士尼附近 常見問題</h2>
           <div className="space-y-4">
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 不進園真的玩得起來嗎？</h3>
@@ -291,7 +319,7 @@ export default function TokyoDisneyAroundPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 度假區線一日券值得買嗎？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                看你會搭幾趟。<strong>只搭一、兩趟的話用 IC 卡就好</strong>；如果打算繞圈欣賞景色、中途下車逛飯店再回來，一日券就會比較划算，也不用每次掏卡。
+                看你會搭幾趟。單程¥300、一日券¥700，所以<strong>只搭一、兩趟的話用 IC 卡就好，搭3趟以上買一日券比較划算</strong>。打算繞圈欣賞景色、中途下車逛飯店再回來的人，就適合一日券。
               </p>
             </div>
             <div>

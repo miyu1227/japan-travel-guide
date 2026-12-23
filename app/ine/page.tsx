@@ -16,9 +16,9 @@ const PAGE_URL = "https://www.japantrippicks.com/ine";
 const OG_IMAGE = "/ine/town-1.jpg";
 
 export const metadata: Metadata = {
-  title: "京都伊根町觀光推薦｜舟屋村絕景・推薦咖啡＆住宿【實際造訪】",
+  title: "伊根舟屋一日遊｜伊根咖啡廳、遊覽船、京都交通✅實訪",
   description:
-    "日本三大舟屋村之一、被選為「日本最美村落」的京都伊根町。推薦舟屋咖啡「INE CAFE」，晚上住天橋立的溫泉旅館「仁風荘」，京都市區一日遊或兩日慢遊都剛好。",
+    "京都伊根舟屋怎麼玩：伊根灣遊覽船¥1,200（9:00〜16:00每30分一班）、海景咖啡廳INE CAFE 10:30〜17:00。從京都市區約3小時，附一日遊排法與天橋立住宿。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -31,8 +31,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "京都伊根町觀光推薦｜舟屋村絕景・推薦咖啡＆住宿",
-    description: "日本最美村落「伊根舟屋」！附INE CAFE咖啡＆仁風荘住宿。京都隱藏絕景。",
+    title: "伊根舟屋一日遊｜伊根咖啡廳、遊覽船、京都交通✅實訪",
+    description: "京都伊根舟屋一日遊🏘️ 遊覽船¥1,200、海景咖啡廳INE CAFE與交通",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -42,8 +42,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "京都伊根町觀光推薦｜舟屋村絕景・推薦咖啡＆住宿",
-    description: "日本最美村落「伊根舟屋」！INE CAFE＆仁風荘🏘️",
+    title: "伊根舟屋一日遊｜伊根咖啡廳、遊覽船、京都交通✅實訪",
+    description: "京都伊根舟屋一日遊🏘️ 遊覽船¥1,200、海景咖啡廳INE CAFE與交通",
     images: [OG_IMAGE],
   },
 };
@@ -51,14 +51,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "京都伊根町觀光推薦｜舟屋村絕景・推薦咖啡＆住宿【實際造訪】",
-  description: "京都伊根町完整旅遊指南。舟屋村、INE CAFE、仁風荘。",
+  headline: "伊根舟屋一日遊｜伊根咖啡廳、遊覽船、京都交通✅實訪",
+  description: "京都伊根舟屋怎麼玩：伊根灣遊覽船¥1,200（9:00〜16:00每30分一班）、海景咖啡廳INE CAFE 10:30〜17:00。從京都市區約3小時，附一日遊排法與天橋立住宿。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-11-24T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -82,7 +82,7 @@ const relatedLinks = [
 ];
 
 const faqs = [
-  { q: "伊根舟屋咖啡廳推薦哪一間？", a: "本站實際去過、面海的舟屋改建咖啡廳在這篇的「咖啡」段落有詳細介紹，坐在窗邊就能看到船從腳下進出。伊根的咖啡廳多在16〜17點就關，建議中午前後去。" },
+  { q: "伊根咖啡廳推薦哪一間？", a: "本站實際去過的是面海的INE CAFE。平日10:30〜17:00（最後點餐16:30）、週末和假日10:30〜17:30（最後點餐17:00），可以看著伊根灣喝咖啡。傍晚就關門，建議中午前後去。" },
   { q: "從京都市區當天來回可行嗎？", a: "可行，但車程不算短。想慢慢逛建議住一晚；當天來回的話，把重點放在舟屋群的海上遊覽與 INE CAFE 就夠。" },
   { q: "舟屋可以住嗎？", a: "伊根有少數改建成住宿的舟屋，但房間很少、旺季很快就滿。訂不到的話，住在搭巴士約1小時的天橋立也很方便，文章介紹的「仁風荘」就在天橋立站旁。" },
 ];
@@ -121,9 +121,37 @@ export default function InePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          京都伊根町觀光推薦｜舟屋村<br />絕景・咖啡＆住宿完整指南🏘️
+          京都伊根舟屋一日遊｜<br />伊根咖啡廳、遊覽船、交通與住宿🏘️
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-11-24</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>伊根舟屋</strong>最值得做的兩件事，是<strong>搭遊覽船從海上看舟屋</strong>、在<strong>海邊的INE CAFE</strong>坐一下👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚤 伊根灣遊覽船</span>
+              <span className="text-right">¥1,200・約25分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　班次</span>
+              <span className="text-right">9:00〜16:00・每30分一班</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">☕ INE CAFE 平日</span>
+              <span className="text-right">10:30〜17:00（最後點餐16:30）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">☕ INE CAFE 週末假日</span>
+              <span className="text-right">10:30〜17:30（最後點餐17:00）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 京都→伊根</span>
+              <span className="text-right">約3小時（特急＋巴士）</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月官網資訊。遊覽船遇到天候不佳會停航，年末年始與咖啡廳的休息日請出發前再確認。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -168,7 +196,7 @@ export default function InePage() {
               <p className="text-xs text-stone-600 ib ib-pin">京都府與謝郡伊根町</p>
               <MapButton q="伊根の舟屋" />
               <p className="text-xs text-stone-600 ib ib-train">京都站搭特急到「天橋立」約2小時→巴士約60分到「伊根」</p>
-              <p className="text-xs text-stone-600">🚤 伊根灣遊覽船：每30分一班・¥1,200（大人）</p>
+              <p className="text-xs text-stone-600">🚤 伊根灣遊覽船：9:00〜16:00每30分一班・大人¥1,200、小學生¥600</p>
               <p className="text-xs text-stone-600">🚲 電動腳踏車租借 ¥1,000〜／日</p>
             </div>
             <a href="https://www.ine-kankou.jp/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2">🔗 官方觀光網站</a>
@@ -258,7 +286,7 @@ export default function InePage() {
               <p className="text-xs text-stone-600 ib ib-pin">京都府與謝郡伊根町平田593-1</p>
               <MapButton name="INE CAFE" address="京都府與謝郡伊根町平田593-1" />
               <p className="text-xs text-stone-600 ib ib-train">伊根バス停 徒歩約3分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">11:00〜17:00（不定休）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">平日10:30〜17:00（最後點餐16:30）／週末・假日10:30〜17:30（最後點餐17:00）</p>
               <p className="text-xs text-stone-600 ib ib-yen">飲品 ¥600〜／海鮮丼 ¥1,800〜</p>
             </div>
             <a href="https://funayabiyori.com/food/#cafe" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2">🔗 店家資訊</a>
@@ -322,7 +350,7 @@ export default function InePage() {
             <div className="text-3xl shrink-0">🐥</div>
             <div>
               <p className="text-sm font-semibold text-stone-700 mb-0.5">ぽやぴよ的話</p>
-              <p className="text-sm text-stone-600">「住舟屋早上醒來看到海的瞬間，覺得這趟旅行值得了🏘️」</p>
+              <p className="text-sm text-stone-600">「看到舟屋沿著海灣排成一排的瞬間，覺得這趟旅行值得了🏘️」</p>
             </div>
           </div>
         </div>

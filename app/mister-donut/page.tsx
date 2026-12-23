@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/mister-donut";
 const OG_IMAGE = "/mister-donut/motchurin-1.jpg";
 
 export const metadata: Metadata = {
-  title: "日本Mister Donut限定甜甜圈｜もっちゅりん是什麼？秋季5款✅實購",
+  title: "日本Mister Donut菜單2026｜冬季限定寶可夢甜甜圈價格",
   description:
-    "日本Mister Donut（ミスド）期間限定甜甜圈整理。秋季「さつまいもド」全5款¥183起、話題「もっちゅりん」。附口味・價格・購買方式。",
+    "日本Mister Donut冬季限定：寶可夢甜甜圈皮卡丘¥345、巧克力波堤¥194起、12/26開賣的2027福袋。附限定菜單價格、怎麼買，以及秋季地瓜與もっちゅりん實吃介紹。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Mister Donut期間限定推薦｜日本ミスド的季節限定甜甜圈",
-    description: "日本ミスド的期間限定甜甜圈整理！秋季地瓜系列全5款、夏季話題的「もっちゅりん」。",
+    title: "日本Mister Donut菜單2026｜冬季限定寶可夢甜甜圈價格",
+    description: "日本Mister Donut冬季限定🍩 寶可夢甜甜圈¥345、巧克力波堤¥194起",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mister Donut期間限定推薦｜日本ミスド季節新品",
-    description: "秋季地瓜甜甜圈全5款¥183起＋夏季話題的「もっちゅりん」🍩",
+    title: "日本Mister Donut菜單2026｜冬季限定寶可夢甜甜圈價格",
+    description: "日本Mister Donut冬季限定🍩 寶可夢甜甜圈¥345、巧克力波堤¥194起",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "Mister Donut期間限定推薦｜日本ミスド的季節限定甜甜圈【實際購買】",
-  description: "日本Mister Donut期間限定甜甜圈完整整理：秋季「さつまいもド」全5款與話題的「もっちゅりん」。",
+  headline: "日本Mister Donut菜單2026｜冬季限定寶可夢甜甜圈價格",
+  description: "日本Mister Donut冬季限定：寶可夢甜甜圈皮卡丘¥345、巧克力波堤¥194起、12/26開賣的2027福袋。附限定菜單價格、怎麼買，以及秋季地瓜與もっちゅりん實吃介紹。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-10-13T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -100,9 +100,41 @@ export default function MisterDonutPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          Mister Donut期間限定推薦｜<br />日本ミスド的季節限定甜甜圈🍩
+          日本Mister Donut菜單2026<br />冬季限定寶可夢甜甜圈價格🍩
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-10-13</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>日本Mister Donut現在買得到的限定</strong>，是<strong>寶可夢甜甜圈</strong>和<strong>巧克力波堤</strong>👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">⚡ 皮卡丘</span>
+              <span className="text-right">¥345</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">⚡ 呆呆獸</span>
+              <span className="text-right">¥345</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎄 波堤花圈</span>
+              <span className="text-right">¥205</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍫 巧克力波堤</span>
+              <span className="text-right">¥194〜226</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">❄️ 下雪版巧克力波堤</span>
+              <span className="text-right">¥248</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🐑 2027福袋（12/26〜）</span>
+              <span className="text-right">¥3,900／¥6,800</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月官網的外帶價（含稅），內用貴幾日圓。各店原料用完就結束。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -111,7 +143,7 @@ export default function MisterDonutPage() {
             日本最大連鎖甜甜圈店<strong>Mister Donut（ミスタードーナツ／ミスド）</strong>最好玩的地方，是它<strong>一年到頭都在換季節限定</strong>🍩 每一季都有只在那幾個月買得到的口味，賣完就要等明年，所以日本人自己也會追。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            這一頁整理我們<strong>實際買來吃過</strong>的期間限定品項——目前主打的是每年秋天登場的<strong>「さつまいもド」地瓜甜甜圈全5款</strong>，以及夏天掀起話題的<strong>「もっちゅりん」</strong>（2026年的販售已結束）。從台灣・香港來日本旅遊，這是最好入手、又最有「當季感」的伴手禮（手信）與下午茶✨
+            這一頁整理我們<strong>實際買來吃過</strong>的期間限定品項——每年秋天登場的<strong>「さつまいもド」地瓜甜甜圈</strong>，以及夏天掀起話題的<strong>「もっちゅりん」</strong>。這兩種2026年的販售都已經結束，所以先整理<strong>現在買得到的冬季限定</strong>。從台灣・香港來日本旅遊，這是最好入手、又最有「當季感」的伴手禮（手信）與下午茶✨
           </p>
         </section>
 
@@ -119,6 +151,34 @@ export default function MisterDonutPage() {
 
         {/* Shop */}
         <h2 className="text-lg font-black text-stone-800 mb-4 piyo-h piyo-jump">日本期間限定甜點推薦（推介）</h2>
+
+        {/* 冬：2026-27 の限定（公式の商品一覧・発表資料で確認。写真なし） */}
+        <section className="bg-white rounded-3xl border border-stone-100 shadow-sm p-5 mb-6">
+          <h3 className="text-base font-black text-stone-800 mb-1">2026-27冬季限定甜甜圈</h3>
+          <p className="text-xs text-stone-400 mb-3">外帶／內用・含稅</p>
+          <p className="text-sm font-bold text-stone-700 mb-1">⚡ 寶可夢甜甜圈（11月4日〜）</p>
+          <ul className="space-y-1 text-xs text-stone-600 mb-4">
+            <li><strong>毛茸茸皮卡丘</strong>：¥345／¥352</li>
+            <li><strong>波堤・阿羅拉地鼠</strong>：¥367／¥374</li>
+            <li><strong>呆呆獸</strong>（11月25日〜）：¥345／¥352</li>
+            <li><strong>天使鮮奶油＆卡士達</strong>：¥237／¥242 — 包裝套有4種寶可夢圖案，隨機</li>
+            <li><strong>波堤花圈（焦糖・白巧克力）</strong>：各¥205／¥209</li>
+          </ul>
+          <p className="text-sm font-bold text-stone-700 mb-1">🍫 巧克力波堤（ポン・デ・ショコラ）</p>
+          <ul className="space-y-1 text-xs text-stone-600 mb-4">
+            <li><strong>原味</strong>：¥194／¥198</li>
+            <li><strong>雙倍巧克力</strong>：¥205／¥209</li>
+            <li><strong>脆粒巧克力</strong>：¥226／¥231</li>
+            <li><strong>下雪版 餅乾＆生巧克力鮮奶油</strong>（12月2日〜）：¥248／¥253</li>
+            <li><strong>下雪版 脆片＆生巧克力鮮奶油</strong>（12月2日〜）：¥248／¥253</li>
+          </ul>
+          <p className="text-sm font-bold text-stone-700 mb-1">🐑 2027福袋（12月26日起依店舖開賣）</p>
+          <p className="text-xs text-stone-600 leading-relaxed mb-3">
+            分成<strong>¥3,900（附20個甜甜圈兌換卡）</strong>和<strong>¥6,800（附35個兌換卡）</strong>兩種，兌換卡可以換¥220以下的甜甜圈。數量限定，各店的開賣日不同。
+          </p>
+          <p className="text-xs text-stone-500 leading-relaxed mb-3">※ 各店原料用完就結束。官方的網路預訂目前暫停，請直接到店購買。</p>
+          <a href="https://www.misterdonut.jp/m_menu/donut/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2">🔗 官方甜甜圈菜單（可切換繁體中文）</a>
+        </section>
 
         {/* 秋：さつまいもド */}
         <section className="bg-white rounded-3xl border border-stone-100 shadow-sm overflow-hidden mb-6 card-split">
@@ -142,7 +202,7 @@ export default function MisterDonutPage() {
               <div className="w-8 h-8 rounded-full bg-orange-500 text-white flex items-center justify-center text-sm font-black shrink-0">1</div>
               <div>
                 <h3 className="text-base font-black text-stone-800">さつまいもド（地瓜甜甜圈）全5款</h3>
-                <span className="text-xs text-stone-400">2026年秋季期間限定・9月2日登場</span>
+                <span className="text-xs text-stone-400">2026年秋季限定・目前已經不在官網的限定菜單上</span>
               </div>
             </div>
 
@@ -177,7 +237,7 @@ export default function MisterDonutPage() {
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
               <span className="text-sm shrink-0">💡</span>
               <p className="text-xs text-stone-600">
-                <strong>數量限定・賣完就結束</strong>，官方沒有公布結束日期，是「各店原料用完為止」。想吃的話別拖到秋天尾聲
+                <strong>秋天的限定</strong>，現在官網的限定菜單已經換成冬季商品。它是每年秋天的固定班底，明年秋天來日本可以再找找看
               </p>
             </div>
 
@@ -314,7 +374,7 @@ export default function MisterDonutPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ もっちゅりん 的價錢多少？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                2026年的外帶價是黃豆粉¥216、御手洗¥226、草莓¥237（含稅），內用貴幾円。現在買得到的秋季限定「さつまいもド」<strong>全5款¥183起</strong>。都是日本的期間限定商品，售完為止。
+                2026年的外帶價是黃豆粉¥216、御手洗¥226、草莓¥237（含稅），內用貴幾日圓。現在店裡買得到的是冬季限定，<strong>巧克力波堤¥194起、寶可夢甜甜圈¥205〜¥367</strong>。都是日本的期間限定商品，售完為止。
               </p>
             </div>
             <div>
@@ -338,7 +398,7 @@ export default function MisterDonutPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 需要事先預約嗎？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                部分分店可電話預約，但外國旅客要用日文較困難。實際上「早鳥策略」＝<strong>開店時間就到店</strong>最實際。或者一次買8顆以上有BOX包裝折扣。
+                官方的網路預訂目前暫停（2026年12月），直接到店買就好。「早鳥策略」＝<strong>開店時間就到店</strong>最實際。或者一次買8顆以上有BOX包裝折扣。
               </p>
             </div>
             <div>

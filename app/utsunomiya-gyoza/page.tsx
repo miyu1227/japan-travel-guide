@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/utsunomiya-gyoza";
 const OG_IMAGE = "/utsunomiya-gyoza/minmin-1.jpg";
 
 export const metadata: Metadata = {
-  title: "宇都宮餃子推薦2選｜みんみん＆正嗣 兩大名店對決",
+  title: "宇都宮餃子推薦｜みんみん・正嗣價格、營業時間比較✅實吃",
   description:
-    "「宇都宮みんみん本店」與「餃子專門店 正嗣 宮島町本店」兩大巨頭完整介紹。煎餃・水餃・炸餃CP值超高，從東京搭新幹線50分即達。",
+    "宇都宮餃子兩大名店比較：みんみん本店6個¥380，煎餃・水餃・炸餃都有；正嗣6個¥280，只賣煎餃和水餃。附營業時間、公休日、排隊時段與東京出發交通。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "宇都宮餃子推薦2選｜兩大名店みんみん＆正嗣 對決",
-    description: "宇都宮必吃餃子！みんみん＆正嗣兩大巨頭比較。煎餃・水餃・炸餃CP值超高🥟",
+    title: "宇都宮餃子推薦｜みんみん・正嗣價格、營業時間比較✅實吃",
+    description: "宇都宮餃子一份6個¥280起🥟 みんみん＆正嗣的價格與營業時間比較",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "宇都宮餃子推薦2選｜兩大名店みんみん＆正嗣 對決",
-    description: "宇都宮必吃餃子！みんみん＆正嗣兩大巨頭🥟",
+    title: "宇都宮餃子推薦｜みんみん・正嗣價格、營業時間比較✅實吃",
+    description: "宇都宮餃子一份6個¥280起🥟 みんみん＆正嗣的價格與營業時間比較",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "宇都宮餃子推薦2選｜兩大名店みんみん＆正嗣 對決【實際品嚐】",
-  description: "宇都宮餃子推薦2選。みんみん本店與正嗣宮島町本店完整介紹。",
+  headline: "宇都宮餃子推薦｜みんみん・正嗣價格、營業時間比較✅實吃",
+  description: "宇都宮餃子兩大名店比較：みんみん本店6個¥380，煎餃・水餃・炸餃都有；正嗣6個¥280，只賣煎餃和水餃。附營業時間、公休日、排隊時段與東京出發交通。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-07-21T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -80,8 +80,8 @@ const relatedLinks = [
 const faqs = [
   { q: "兩家怎麼比？", a: "みんみん有煎餃、水餃、炸餃三種吃法，正嗣則專注在煎餃與水餃。兩家都在市中心，可以一次吃兩家做對決。" },
   { q: "從東京去要多久？", a: "搭新幹線約50分就到，是很好排的當天來回小旅行。老店有可能只收現金，身上先準備一些日幣（日圓）現金比較保險。" },
-  { q: "餃子可以外帶當伴手禮（手信）嗎？", a: "正嗣的外帶包裝做得很完善，一份6個¥270，帶回飯店（酒店）吃也OK。正嗣店內座位不多，本來就有很多人直接外帶。" },
-  { q: "宇都宮餃子一日遊怎麼排？", a: "東京搭新幹線約50分，中午前抵達最順。みんみん在宇都宮駅西口徒歩約10分（11:00〜20:00・週三公休），正嗣徒歩約15分（11:30〜20:00・週二公休）。想一天吃兩家對決的話，週二和週三都要避開。假日中午常排隊1小時以上，開店前到最保險。" },
+  { q: "餃子可以外帶當伴手禮（手信）嗎？", a: "兩家都可以外帶。正嗣另外有賣冷凍餃子（6個¥240），不過冷凍的要自己煎，住飯店（酒店）的話就買現煎的，趁熱吃完最好。" },
+  { q: "宇都宮餃子一日遊怎麼排？", a: "東京搭新幹線約50分，中午前抵達最順。みんみん在宇都宮駅西口徒歩約10分（11:00〜20:30・不定休），正嗣徒歩約15分（11:30〜賣完為止・週二和週三公休）。想一天吃兩家對決的話，避開週二、週三，而且先去會賣完的正嗣。假日中午常排隊1小時以上，開店前到最保險。" },
 ];
 
 export default function UtsunomiyaGyozaPage() {
@@ -110,9 +110,41 @@ export default function UtsunomiyaGyozaPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          宇都宮餃子推薦2選｜<br />兩大名店みんみん＆正嗣🥟
+          宇都宮餃子推薦｜<br />みんみん＆正嗣 價格與營業時間比較🥟
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-07-21</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">宇都宮餃子的兩大名店，<strong>第一次來、想吃三種做法選みんみん</strong>，<strong>想吃最便宜、最單純的選正嗣</strong>👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">みんみん 本店</span>
+              <span className="text-right">6個¥380・煎餃／水餃／炸餃</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　營業</span>
+              <span className="text-right">11:00〜20:30（最後點餐20:00）・不定休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　12月・年始休</span>
+              <span className="text-right">12/31〜1/3，1/4起照常</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">正嗣 宮島町本店</span>
+              <span className="text-right">6個¥280・煎餃／水餃</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　營業</span>
+              <span className="text-right">11:30〜賣完為止・週二、週三公休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚅 東京→宇都宮</span>
+              <span className="text-right">新幹線約50分</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ みんみん為2026年12月官方資訊。正嗣的官網目前打不開，價格與公休日參考日本的餐廳情報網站，出發前請再確認。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -121,7 +153,7 @@ export default function UtsunomiyaGyozaPage() {
             <strong>宇都宮</strong>是日本知名的「<strong>餃子之都</strong>」🥟 從東京搭新幹線只要<strong>約50分</strong>，每年人均餃子消費量名列前茅。在宇都宮數十間餃子店當中，最具代表性的就是<strong>「みんみん」</strong>與<strong>「正嗣」</strong>兩大巨頭。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            這兩間店都<strong>創業於1958年</strong>，相差不到幾個月，被當地人稱為<strong>「宇都宮餃子的兩大支柱」</strong>✨ 一份只要¥270〜¥330，CP值超高！這次完整介紹兩間本店，讓你一次了解該怎麼選、怎麼吃。
+            這兩間店都<strong>創業於1958年</strong>，相差不到幾個月，被當地人稱為<strong>「宇都宮餃子的兩大支柱」</strong>✨ 一份6個只要¥280〜¥380，CP值超高！這次完整介紹兩間本店，讓你一次了解該怎麼選、怎麼吃。
           </p>
         </section>
 
@@ -140,7 +172,7 @@ export default function UtsunomiyaGyozaPage() {
               <span className="text-red-500 font-black text-sm shrink-0">▸</span>
               <div>
                 <p className="text-sm font-bold text-stone-700">餃子專門店 正嗣 宮島町本店 → 純粹餃子・極致簡單</p>
-                <p className="text-xs text-stone-500 leading-relaxed">只賣煎餃＆水餃・1份¥270・蔬菜多汁的清爽派</p>
+                <p className="text-xs text-stone-500 leading-relaxed">只賣煎餃＆水餃・1份¥280・蔬菜多汁的清爽派</p>
               </div>
             </div>
           </div>
@@ -175,7 +207,7 @@ export default function UtsunomiyaGyozaPage() {
             <div className="bg-red-50 border border-red-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-red-500 mb-1">✨ 推薦給旅客的理由</p>
               <p className="text-sm text-stone-600 leading-relaxed">
-                第一次來宇都宮的人首推這間！可以一次吃到<strong>煎餃＋水餃＋炸餃三種</strong>，比較哪種最合口味。餃子內餡偏<strong>肉感扎實</strong>，配上特製醬油・醋・辣油的沾醬，啤酒喝起來超順口。一份6個只要<strong>¥330</strong>左右，CP值非常高💰
+                第一次來宇都宮的人首推這間！可以一次吃到<strong>煎餃＋水餃＋炸餃三種</strong>，比較哪種最合口味。餃子內餡<strong>蔬菜多、口味清爽</strong>（官方介紹是蔬菜7.5：肉2.5），配上特製醬油・醋・辣油的沾醬，啤酒喝起來超順口。一份6個只要<strong>¥380</strong>，CP值非常高💰
               </p>
             </div>
 
@@ -190,8 +222,8 @@ export default function UtsunomiyaGyozaPage() {
               <p className="text-xs text-stone-600 ib ib-pin">栃木縣宇都宮市馬場通り4-2-3</p>
               <MapButton name="宇都宮みんみん本店" address="栃木縣宇都宮市馬場通り4-2-3" />
               <p className="text-xs text-stone-600 ib ib-train">JR「宇都宮」駅西口 徒歩約10分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">11:00〜20:00（週三定休）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">焼餃子・水餃子・揚餃子 各 ¥330（一份6個）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">11:00〜20:30（最後點餐20:00・不定休，12/31〜1/3休）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">焼餃子・水餃子・揚餃子 各 ¥380（一份6個）</p>
             </div>
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
@@ -231,12 +263,12 @@ export default function UtsunomiyaGyozaPage() {
             <div className="bg-red-50 border border-red-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-red-500 mb-1">✨ 推薦給旅客的理由</p>
               <p className="text-sm text-stone-600 leading-relaxed">
-                餃子內餡<strong>蔬菜比例高</strong>，肉味不會過重，吃起來清爽不膩，<strong>連吃兩、三份也不會膩</strong>是正嗣的最大魅力🥬 一份6個只要<strong>¥270</strong>，是宇都宮最便宜的等級之一！外帶包裝也很完善，當伴手禮（手信）帶回飯店（酒店）也OK。
+                餃子內餡<strong>蔬菜比例高</strong>，肉味不會過重，吃起來清爽不膩，<strong>連吃兩、三份也不會膩</strong>是正嗣的最大魅力🥬 一份6個只要<strong>¥280</strong>，是宇都宮最便宜的等級之一！也可以外帶。
               </p>
             </div>
 
             <div className="flex flex-wrap gap-2 mb-4">
-              {["🥟 1958年創業", "🥬 蔬菜多汁清爽", "💰 一份¥270", "🥡 外帶人氣"].map((t) => (
+              {["🥟 1958年創業", "🥬 蔬菜多汁清爽", "💰 一份¥280", "🥡 外帶人氣"].map((t) => (
                 <span key={t} className="text-xs bg-red-50 text-red-700 border border-red-200 px-3 py-1 rounded-full">{t}</span>
               ))}
             </div>
@@ -246,8 +278,8 @@ export default function UtsunomiyaGyozaPage() {
               <p className="text-xs text-stone-600 ib ib-pin">栃木縣宇都宮市宮島町4-25</p>
               <MapButton q="正嗣 宮島町本店" />
               <p className="text-xs text-stone-600 ib ib-train">JR「宇都宮」駅西口 徒歩約15分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">11:30〜20:00（週二定休）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">焼餃子・水餃子 各 ¥270（一份6個）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">11:30〜賣完為止（週二・週三公休）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">焼餃子・水餃子 各 ¥280（一份6個）</p>
             </div>
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
@@ -276,14 +308,14 @@ export default function UtsunomiyaGyozaPage() {
         {/* ぽやぴよ */}
         <div className="bg-white rounded-3xl border border-yellow-200 shadow-sm p-6 mb-10">
           <p className="text-sm text-stone-600 leading-relaxed mb-4">
-            みんみん的肉感扎實派、正嗣的蔬菜清爽派——同樣1958年創業，風格卻完全不同的兩大巨頭🥟<br />
+            三種做法都吃得到的みんみん、只專心做煎餃和水餃的正嗣——同樣1958年創業，風格卻不一樣的兩大巨頭🥟<br />
             來到宇都宮絕對要兩家都吃過，才能說真正體驗了「餃子之都」！
           </p>
           <div className="flex items-start gap-3 bg-yellow-50 border border-yellow-200 rounded-2xl p-4">
             <div className="text-3xl shrink-0">🐥</div>
             <div>
               <p className="text-sm font-semibold text-stone-700 mb-0.5">ぽやぴよ的話</p>
-              <p className="text-sm text-stone-600">「一份才¥270〜¥330，吃完還想再外帶一份回飯店宵夜🥟」</p>
+              <p className="text-sm text-stone-600">「一份才¥280〜¥380，吃完還想再外帶一份回飯店宵夜🥟」</p>
             </div>
           </div>
         </div>

@@ -15,9 +15,9 @@ const KLOOK_CONRAD_STAY =
   "https://affiliate.klook.com/redirect?aid=124502&aff_adid=1381759&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fhotels%2Fdetail%2F282449-conrad-osaka%2F";
 
 export const metadata: Metadata = {
-  title: "大阪自助餐推薦｜康萊德大阪40樓Atmos景觀buffet✅實訪",
+  title: "大阪自助餐推介｜康萊德酒店40樓Atmos價錢・時段✅實訪",
   description:
-    "康萊德大阪40樓「Atmos Italian Dining」是地上200公尺的景觀餐廳，挑高10.5公尺落地窗配義式自助餐。附交通（肥後橋站直結）、用餐時段、預約與穿著建議。",
+    "大阪酒店自助餐推介：康萊德大阪40樓Atmos。平日午餐¥7,200、晚餐¥8,800，週末午餐¥8,200起，草莓甜點自助餐¥8,300。肥後橋站直結，附飯店年末年始價格與訂位重點。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -30,8 +30,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "大阪自助餐推薦｜康萊德大阪 Atmos 40樓景觀buffet",
-    description: "康萊德大阪40樓的景觀義式自助餐。地上200公尺全景、水晶藝術裝置，附交通・時段・預約建議。",
+    title: "大阪自助餐推介｜康萊德酒店40樓Atmos價錢・時段✅實訪",
+    description: "康萊德大阪40樓的景觀自助餐，午餐¥7,200起🥂附時段與年末年始價格",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -41,8 +41,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "大阪自助餐推薦｜康萊德大阪 Atmos 40樓景觀buffet",
-    description: "地上200公尺的義式自助餐，挑高落地窗與水晶藝術裝置✨",
+    title: "大阪自助餐推介｜康萊德酒店40樓Atmos價錢・時段✅實訪",
+    description: "康萊德大阪40樓的景觀自助餐，午餐¥7,200起🥂附時段與年末年始價格",
     images: [OG_IMAGE],
   },
 };
@@ -50,14 +50,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "大阪自助餐推薦｜康萊德大阪 Atmos 40樓景觀buffet【實際造訪】",
-  description: "康萊德大阪40樓「Atmos Italian Dining」的義式自助餐實際造訪心得。空間、餐點、交通與預約重點整理。",
+  headline: "大阪自助餐推介｜康萊德酒店40樓Atmos價錢・時段✅實訪",
+  description: "大阪酒店自助餐推介：康萊德大阪40樓Atmos。平日午餐¥7,200、晚餐¥8,800，週末午餐¥8,200起，草莓甜點自助餐¥8,300。肥後橋站直結，附飯店年末年始價格與訂位重點。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-08-12T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -92,7 +92,7 @@ const faqJsonLd = {
     "name": "大阪自助餐推薦哪一間？康萊德的價位大概多少？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "本站實際吃過、最推的是康萊德大阪40樓的Atmos：地上200公尺的落地窗配義式料理，早餐・午餐・甜點・晚餐四個時段價位不同，午餐與甜點自助餐是最好入手的價位帶，晚餐則往上抓。實際金額會隨季節活動變動，訂位頁面會顯示當天的價格。"
+      "text": "本站實際吃過、最推的是康萊德大阪40樓的Atmos：地上200公尺的落地窗配義式料理，早餐・午餐・甜點・晚餐四個時段價位不同，平日午餐¥7,200、晚餐¥8,800，週末假日午餐¥8,200、晚餐¥9,300（2027年1月起），草莓甜點自助餐¥8,300（〜2/23）。12/19〜1/3的年末年始是午餐¥10,000、晚餐¥12,000。以上是大人價格，含稅與服務費。"
     }
   },
   {
@@ -124,7 +124,7 @@ const faqJsonLd = {
     "name": "可以帶小孩去嗎？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "自助餐本來就比較適合帶小孩——不用等上菜、想吃什麼自己選。多數飯店自助餐會有兒童價的設定，帶小小孩同行時，建議訂位時先告知人數與年齡，座位安排會比較順。"
+      "text": "自助餐本來就比較適合帶小孩——不用等上菜、想吃什麼自己選。年末年始的自助餐6〜12歲半價，5歲以下每位大人可免費帶1位。其他時期的兒童價請看官網，建議訂位時先告知人數與年齡，座位安排會比較順。"
     }
   },
   {
@@ -167,9 +167,37 @@ export default function ConradOsakaPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          大阪自助餐推薦｜康萊德大阪<br />Atmos 40樓景觀buffet🥂
+          大阪自助餐推介｜康萊德酒店<br />40樓Atmos 價錢與時段🥂
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">想在大阪的飯店（酒店）吃景觀自助餐，<strong>康萊德大阪40樓的Atmos平日午餐¥7,200起</strong>。不過<strong>年末年始的價格比較高</strong>👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">平日（1/4〜）</span>
+              <span className="text-right">午餐¥7,200／晚餐¥8,800</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">週末・假日（1/9〜4/4）</span>
+              <span className="text-right">午餐¥8,200／晚餐¥9,300</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">年末年始（12/19〜1/3）</span>
+              <span className="text-right">午餐¥10,000／晚餐¥12,000</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍓 草莓甜點自助餐（〜2/23）</span>
+              <span className="text-right">¥8,300・每天</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕦 時段</span>
+              <span className="text-right">午餐11:30〜／甜點14:30〜／晚餐17:30〜</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月官網的大人價格，含稅與服務費。平日是「5選1主菜＋約40種自助餐」。年末年始6〜12歲半價，甜點時段改為15:30〜。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -248,7 +276,7 @@ export default function ConradOsakaPage() {
               <p className="text-xs text-stone-600 ib ib-train">大阪Metro四橋線「肥後橋」駅 4號出口直結／京阪中之島線「渡邊橋」駅 13號出口直結</p>
               <p className="text-xs text-stone-600">🚶 大阪Metro御堂筋線・京阪本線「淀屋橋」駅 7號出口 徒歩約6分</p>
               <p className="text-xs text-stone-600 ib ib-clock">早餐 6:30〜／午餐 11:30〜／甜點自助餐 14:30〜／晚餐 17:30〜（各時段有最後入店時間）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">價格依平日／假日與季節企劃不同，訂位時請以官網公告為準</p>
+              <p className="text-xs text-stone-600 ib ib-yen">平日午餐¥7,200・晚餐¥8,800／週末假日午餐¥8,200・晚餐¥9,300（2027年1月起・年末年始另計）</p>
               <p className="text-xs text-stone-600">📞 建議事前訂位（官網或電話）</p>
             </div>
 
@@ -303,8 +331,8 @@ export default function ConradOsakaPage() {
             <div className="flex gap-3">
               <span className="text-red-400 font-black text-sm shrink-0">▸</span>
               <div>
-                <p className="text-sm font-bold text-stone-700">甜點自助餐（14:30〜・限定日）</p>
-                <p className="text-xs text-stone-500 leading-relaxed">會依季節推出不同主題的甜點企劃，不是每天都有。想衝這個時段的話，出發前一定要先查官網當期內容與舉辦日。</p>
+                <p className="text-sm font-bold text-stone-700">甜點自助餐（14:30〜・季節限定）</p>
+                <p className="text-xs text-stone-500 leading-relaxed">依季節換主題。這個冬天是草莓（12/1〜2/23），期間每天都有，大人¥8,300。其他季節出發前先查官網當期的內容。</p>
               </div>
             </div>
             <div className="flex gap-3">
@@ -345,7 +373,7 @@ export default function ConradOsakaPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 大阪自助餐推薦哪一間？康萊德的價位大概多少？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                本站實際吃過、最推的是<strong>康萊德大阪40樓的Atmos</strong>：地上200公尺的落地窗配義式料理，早餐・午餐・甜點・晚餐四個時段價位不同，午餐與甜點自助餐是最好入手的價位帶，晚餐則往上抓。實際金額會隨季節活動變動，訂位頁面會顯示當天的價格。
+                本站實際吃過、最推的是<strong>康萊德大阪40樓的Atmos</strong>：地上200公尺的落地窗配義式料理，早餐・午餐・甜點・晚餐四個時段價位不同，<strong>平日午餐¥7,200、晚餐¥8,800</strong>，週末假日午餐¥8,200、晚餐¥9,300（2027年1月起），草莓甜點自助餐¥8,300（〜2/23）。12/19〜1/3的年末年始是午餐¥10,000、晚餐¥12,000。以上是大人價格，含稅與服務費。
               </p>
             </div>
             <div>
@@ -369,7 +397,7 @@ export default function ConradOsakaPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 可以帶小孩去嗎？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                自助餐本來就比較適合帶小孩——不用等上菜、想吃什麼自己選。多數飯店自助餐會有兒童價的設定，帶小小孩同行時，建議<strong>訂位時先告知人數與年齡</strong>，座位安排會比較順。
+                自助餐本來就比較適合帶小孩——不用等上菜、想吃什麼自己選。年末年始的自助餐<strong>6〜12歲半價</strong>，5歲以下每位大人可免費帶1位。其他時期的兒童價請看官網，建議<strong>訂位時先告知人數與年齡</strong>，座位安排會比較順。
               </p>
             </div>
             <div>
@@ -401,7 +429,7 @@ export default function ConradOsakaPage() {
             <li>✅ 時間制大約90〜100分鐘，<strong>先繞一圈看有什麼再拿</strong>比較不會吃不完</li>
             <li>✅ 現切烤肉與現做的品項通常在同一區，趁熱去拿最好吃（好食）</li>
             <li>✅ 肥後橋站<strong>4號出口直結</strong>，下雨天完全不用淋雨，很適合當室內備案</li>
-            <li>✅ 甜點自助餐是<strong>限定日期＋季節主題</strong>，出發前務必到官網確認當期內容</li>
+            <li>✅ 甜點自助餐會<strong>隨季節換主題</strong>，出發前務必到官網確認當期內容</li>
           </ul>
         </section>
 

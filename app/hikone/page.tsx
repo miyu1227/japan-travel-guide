@@ -16,9 +16,9 @@ const PAGE_URL = "https://www.japantrippicks.com/hikone";
 const OG_IMAGE = "/hikone/castle-1.png";
 
 export const metadata: Metadata = {
-  title: "彥根貓＆彥根城攻略2026｜表演時間、門票、京都出發交通",
+  title: "彥根城攻略2026｜門票、彥根貓表演時間、京都交通✅實訪",
   description:
-    "日本國寶彥根城完整指南，還能遇見人氣吉祥物彥根貓（ひこにゃん）。城下町散步、必吃布丁、造型銅鑼燒巡禮。附門票・交通・吉祥物見面時間。",
+    "彥根城門票大人¥1,000、中小學生¥300，8:30〜17:00、全年無休。彥根貓13:30在天守前、15:00在博物館，週末11:00加開。從京都搭JR約50分，附一日遊排法。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -31,8 +31,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "彥根貓＆彥根城攻略2026｜表演時間、門票、京都出發交通",
-    description: "日本國寶彥根城！可以遇見彥根貓ひこにゃん，城下町散步、必吃布丁。附門票・交通・推薦。",
+    title: "彥根城攻略2026｜門票、彥根貓表演時間、京都交通✅實訪",
+    description: "彥根城門票¥1,000，彥根貓13:30・15:00登場。從京都搭JR約50分🏯",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -42,8 +42,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "彥根貓＆彥根城攻略2026｜表演時間、門票、京都出發交通",
-    description: "日本國寶彥根城！可以遇見人氣吉祥物彥根貓ひこにゃん🐱",
+    title: "彥根城攻略2026｜門票、彥根貓表演時間、京都交通✅實訪",
+    description: "彥根城門票¥1,000，彥根貓13:30・15:00登場。從京都搭JR約50分🏯",
     images: [OG_IMAGE],
   },
 };
@@ -51,14 +51,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "彥根貓＆彥根城攻略2026｜表演時間、門票、京都出發交通【實際造訪】",
-  description: "滋賀「彥根城」完整指南。日本國寶之一、吉祥物彥根貓見面、城下町散步。",
+  headline: "彥根城攻略2026｜門票、彥根貓表演時間、京都交通✅實訪",
+  description: "彥根城門票大人¥1,000、中小學生¥300，8:30〜17:00、全年無休。彥根貓13:30在天守前、15:00在博物館，週末11:00加開。從京都搭JR約50分，附一日遊排法。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -83,9 +83,9 @@ const relatedLinks = [
 const faqs = [
   { q: "彥根城門票多少錢？", a: "2024年10月起彥根城＋玄宮園共通券大人¥1,000、中小學生¥300；加彥根城博物館的套票¥1,500。開放8:30〜17:00，最後入場16:30，全年無休。" },
   { q: "從京都到彥根怎麼去？多久？", a: "JR京都站搭琵琶湖線新快速約50分、¥1,170，直達不用轉車；從大阪站約80分。彥根站西口出來走約15分到彥根城表門，沿路就是城下町。" },
-  { q: "彥根貓的表演時間（登場時間）是幾點？", a: "每天13:30〜14:00在天守前廣場、15:00〜15:30在彥根城博物館冠木門前；週六日・假日11:00〜11:30另在四番町廣場加開一場。雨天改在博物館冠木門，夏季會縮短到10〜20分，出發前看官方出陣スケジュール。" },
+  { q: "彥根貓的表演時間（登場時間）是幾點？", a: "每天13:30〜14:00在天守前廣場、15:00〜15:30在彥根城博物館冠木門前；週六日・假日11:00〜11:30另在四番町廣場加開一場。雨天改在博物館冠木門，夏季會縮短到10〜20分，出發前看官方的出陣スケジュール（登場時間表）。" },
   { q: "彥根貓（ひこにゃん）登場要排隊嗎？", a: "天守前那場人最多，提早15分到前排就拍得到。出發前先在官網確認當天的時間表，再把參觀城堡的時間排在前後最順。" },
-  { q: "從京都或大阪過去方便嗎？", a: "搭JR琵琶湖線到「彥根」駅，出站後走一段就是城下町，是關西近郊很好排的一日遊。" },
+  { q: "登上彥根城天守會很累嗎？要多久？", a: "從表門到天守是上坡石階，城裡沒有電梯和斜坡道，天守裡的樓梯也很陡，建議穿好走的鞋、行李先寄放。官方說最短約1小時能逛完，想看彥根貓和玄宮園的話抓2〜3小時比較從容。" },
   { q: "彥根一日遊的行程可以怎麼排？", a: "從京都出發約50分、大阪約80分，當天來回很輕鬆。彥根站西口走15分到彥根城表門，先逛城堡與玄宮園（8:30〜17:00、最後入場16:30），13:30的天守前那場看彥根貓，之後沿城下町散步吃布丁與銅鑼燒回車站，半天到一天剛剛好。" },
   { q: "適合帶小朋友一起去嗎？（親子）", a: "很適合。彥根貓每天在固定時間出沒，可以近距離合照，是小朋友最有反應的部分。門票中小學生¥300，城下町還有布丁店與彥根貓造型銅鑼燒，走的距離也不長。" },
 ];
@@ -124,9 +124,41 @@ export default function HikonePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          彥根貓＆彥根城攻略 2026｜<br />表演時間、門票、京都出發交通🏯
+          彥根城攻略2026｜門票、<br />彥根貓表演時間、京都交通🏯
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>彥根城門票大人¥1,000</strong>，<strong>彥根貓每天13:30和15:00登場</strong>。中午前進城、看完13:30那場再去城下町，順序最順👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎫 門票</span>
+              <span className="text-right">大人¥1,000／中小學生¥300（含玄宮園）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕗 開放</span>
+              <span className="text-right">8:30〜17:00（最後入場16:30）・全年無休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🐱 13:30〜14:00</span>
+              <span className="text-right">天守前廣場（要門票）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🐱 15:00〜15:30</span>
+              <span className="text-right">彥根城博物館 冠木門前（不用門票）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🐱 週末・假日 11:00〜11:30</span>
+              <span className="text-right">四番町廣場</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 京都→彥根</span>
+              <span className="text-right">JR新快速約50分・¥1,170</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 雨天13:30那場也改到博物館冠木門。登場時間可能臨時調整，當天請看下方連結的官方「出陣スケジュール」。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -201,12 +233,13 @@ export default function HikonePage() {
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
               <span className="text-sm shrink-0">💡</span>
-              <p className="text-xs text-stone-600">想看彥根貓建議查官網確認當日出沒時間表，雨天可能停止演出</p>
+              <p className="text-xs text-stone-600">想看彥根貓建議查官網確認當日出沒時間表，雨天會改到博物館前，發布暴風或大雨警報時可能取消</p>
             </div>
 
             <a href="https://hikonecastle.com/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2">
               🔗 官方網站
             </a>
+            <a href="https://hikonyanfan.net/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2 ml-3">🐱 彥根貓當天的登場時間（官方・日文）</a>
           </div>
         </section>
 

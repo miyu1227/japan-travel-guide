@@ -12,9 +12,9 @@ const PAGE_URL = "https://www.japantrippicks.com/shin-okubo";
 const OG_IMAGE = "/shin-okubo/sawee-1.jpg";
 
 export const metadata: Metadata = {
-  title: "新大久保美食3選｜東京韓國街內臟鍋・杜拜麻糬✅實訪",
+  title: "新大久保美食推薦3選｜韓國街必吃內臟鍋、咖啡廳✅實訪",
   description:
-    "實際走訪整理3間必吃：章魚蝦內臟鍋「サウィ食堂」、韓系咖啡廳SHINCHON CAFE、話題杜拜麻糬MUJIGE。附新宿出發交通、價格、逛街順序與避開人潮的時段。",
+    "新大久保美食實際走訪3間：章魚蝦內臟鍋「サウィ食堂」一人約¥2,400、韓系咖啡廳SHINCHON CAFE、杜拜麻糬MUJIGE。新宿搭JR一站，附價格、訂位與半天逛街順序。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "新大久保美食推薦｜東京韓國街必吃散步指南",
-    description: "東京最有韓國氛圍的街區。實際走訪3間必吃：章魚蝦內臟鍋・韓系咖啡廳・話題杜拜麻糬。附交通與逛街順序。",
+    title: "新大久保美食推薦3選｜韓國街必吃內臟鍋、咖啡廳✅實訪",
+    description: "東京韓國街新大久保的3間美食：內臟鍋・韓系咖啡廳・杜拜麻糬，附價格與半天順序🇰🇷",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "新大久保美食推薦｜東京韓國街必吃散步指南",
-    description: "章魚蝦內臟鍋・韓系咖啡廳・話題杜拜麻糬。東京韓國街散步指南🇰🇷",
+    title: "新大久保美食推薦3選｜韓國街必吃內臟鍋、咖啡廳✅實訪",
+    description: "東京韓國街新大久保的3間美食：內臟鍋・韓系咖啡廳・杜拜麻糬，附價格與半天順序🇰🇷",
     images: [OG_IMAGE],
   },
 };
@@ -47,14 +47,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "新大久保美食推薦｜東京韓國街必吃散步指南",
-  description: "實際走訪新大久保3間店：章魚蝦內臟鍋、韓系咖啡廳、話題杜拜麻糬。附交通與逛街順序。",
+  headline: "新大久保美食推薦3選｜韓國街必吃內臟鍋、咖啡廳✅實訪",
+  description: "新大久保美食實際走訪3間：章魚蝦內臟鍋「サウィ食堂」一人約¥2,400、韓系咖啡廳SHINCHON CAFE、杜拜麻糬MUJIGE。新宿搭JR一站，附價格、訂位與半天逛街順序。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -83,7 +83,7 @@ const shops = [
     basicInfo: {
       address: "東京都新宿区大久保1丁目付近",
       access: "JR山手線「新大久保」駅 徒歩約3分",
-      price: "¥1,500〜¥2,500 / 人",
+      price: "內臟鍋 一人¥2,398（2人份起）",
     },
     tags: ["🍲 章魚蝦內臟鍋", "🌶️ 辣味必吃", "👫 2人以上推薦"],
     poyaComment: "辣度剛好，蝦子超Q彈！最後加麵條收尾是精華🍜",
@@ -144,7 +144,7 @@ const faqJsonLd = {
     "name": "新大久保美食推薦哪些？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "實際走訪推薦3間：サウィ食堂的ナッコプセ鍋（一人¥1,500〜2,500）、SHINCHON CAFE的韓系咖啡（¥600〜1,200）、MUJIGE的甜點（¥400〜800）。三間都在JR新大久保站走路5分內。"
+      "text": "實際走訪推薦3間：サウィ食堂的章魚蝦內臟鍋（一人¥2,398、2人份起）、SHINCHON CAFE的韓系咖啡（¥600〜1,200）、MUJIGE的甜點（¥400〜800）。三間都在JR新大久保站走路5分內。"
     }
   },
   {
@@ -160,7 +160,7 @@ const faqJsonLd = {
     "name": "需要事先訂位嗎？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "這3間都是走進去排隊的類型，基本上不需要訂位。週末12:00〜14:00與18:00之後鍋物店常要等，避開週末或11點多先去會順很多。"
+      "text": "咖啡廳和甜點店直接去就可以。鍋物的サウィ食堂可以在Hot Pepper網路訂位，週五和週末限時90分鐘。週末12:00〜14:00與18:00之後鍋物店常要等，避開週末或11點多先去會順很多。"
     }
   },
   {
@@ -211,9 +211,37 @@ export default function ShinOkuboPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          新大久保美食推薦｜<br />韓國料理・咖啡・甜點食べ歩き完全指南🍲
+          新大久保美食推薦3選｜<br />東京韓國街必吃內臟鍋・咖啡・甜點🍲
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">新大久保從<strong>新宿搭JR山手線只要一站（約2分）</strong>。第一次來的話，照這個順序吃，半天剛剛好👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍲 ① 內臟鍋</span>
+              <span className="text-right">サウィ食堂・一人¥2,398、2人份起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">☕ ② 韓系咖啡廳</span>
+              <span className="text-right">SHINCHON CAFE・¥600〜1,200</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍡 ③ 杜拜麻糬</span>
+              <span className="text-right">MUJIGE・¥400〜800</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕥 鍋物營業時間</span>
+              <span className="text-right">10:30〜23:00（餐點最後點餐22:00）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">👥 人少的時段</span>
+              <span className="text-right">平日，或週末11點多</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ サウィ食堂的價格與時間是2026年12月在餐廳訂位網站確認的。這一帶的甜點換得很快，②③出發前請先看店家最新資訊。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -337,13 +365,13 @@ export default function ShinOkuboPage() {
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 新大久保美食推薦哪些？預算多少？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                這篇3間都實際走訪過：<strong>サウィ食堂</strong>的ナッコプセ鍋（一人¥1,500〜2,500）、<strong>SHINCHON CAFE</strong>的韓系咖啡（¥600〜1,200）、<strong>MUJIGE</strong>的甜點（¥400〜800）。三間都在JR新大久保站走路5分內，一個下午吃得完。
+                這篇3間都實際走訪過：<strong>サウィ食堂</strong>的章魚蝦內臟鍋（一人¥2,398、2人份起）、<strong>SHINCHON CAFE</strong>的韓系咖啡（¥600〜1,200）、<strong>MUJIGE</strong>的甜點（¥400〜800）。三間都在JR新大久保站走路5分內，一個下午吃得完。
               </p>
             </div>
             <div>
               <h3 className="text-sm font-bold text-stone-700 mb-1">❓ 需要事先訂位嗎？</h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                這3間都是走進去排隊的類型，基本上不需要訂位。不過週末的用餐時間（12:00〜14:00、18:00之後）鍋物店常常要等，想省時間的話<strong>避開週末、或是11點多就先去吃</strong>會順很多。
+                咖啡廳和甜點店直接去就可以。鍋物的サウィ食堂可以在Hot Pepper網路訂位，<strong>週五、週末和假日限時90分鐘</strong>。週末的用餐時間（12:00〜14:00、18:00之後）鍋物店常常要等，想省時間的話<strong>避開週末、或是11點多就先去吃</strong>會順很多。
               </p>
             </div>
             <div>

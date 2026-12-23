@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/kyoto-cafe";
 const OG_IMAGE = "/kyoto-cafe/rokkaku-4.jpg";
 
 export const metadata: Metadata = {
-  title: "藍瓶咖啡 京都六角｜Blue Bottle百年町家咖啡廳✅實訪",
+  title: "京都藍瓶咖啡｜六角店百年町家・菜單價格・營業時間✅實訪",
   description:
-    "Blue Bottle Coffee京都六角カフェ：前身是腳踏車行的百年町家，2樓25席、早上8點開門。栗子磅蛋糕佐冰淇淋¥770，附甜點與咖啡豆價錢、點餐方式。",
+    "京都藍瓶咖啡（Blue Bottle Coffee）六角店：腳踏車行改建的百年町家，每天8:00〜19:00、25席。磅蛋糕佐冰淇淋¥770，從烏丸御池站走路10分內，附甜點價格與點餐方式。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "藍瓶咖啡 京都六角｜Blue Bottle Coffee 百年町家咖啡廳",
-    description: "前身是腳踏車行的百年町家。1樓點餐、2樓坐著慢慢喝。",
+    title: "京都藍瓶咖啡｜六角店百年町家・菜單價格・營業時間✅實訪",
+    description: "京都藍瓶咖啡六角店：百年町家、每天8:00開門，附甜點價格☕",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "藍瓶咖啡 京都六角｜Blue Bottle 百年町家咖啡廳",
-    description: "前身是腳踏車行的百年町家，2樓坐著慢慢喝☕",
+    title: "京都藍瓶咖啡｜六角店百年町家・菜單價格・營業時間✅實訪",
+    description: "京都藍瓶咖啡六角店：百年町家、每天8:00開門，附甜點價格☕",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "藍瓶咖啡 京都六角｜Blue Bottle Coffee 京都六角カフェ 百年町家咖啡廳【實際造訪】",
-  description: "Blue Bottle Coffee 京都六角カフェ：前身是腳踏車行的百年町家。營業時間、座位、交通、甜點與咖啡豆價錢，以及1樓點餐・2樓內用的流程。",
+  headline: "京都藍瓶咖啡｜六角店百年町家・菜單價格・營業時間✅實訪",
+  description: "京都藍瓶咖啡（Blue Bottle Coffee）六角店：腳踏車行改建的百年町家，每天8:00〜19:00、25席。磅蛋糕佐冰淇淋¥770，從烏丸御池站走路10分內，附甜點價格與點餐方式。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-11-10T00:00:00+09:00",
-  dateModified: "2026-11-10T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -97,11 +97,11 @@ const beansMenu = [
 
 const faqItems = [
   {
-    q: "藍瓶咖啡 京都六角在哪裡？怎麼去？",
+    q: "京都藍瓶咖啡六角店在哪裡？怎麼去？",
     a: "京都市中京區東洞院六角上る三文字町226-1，在烏丸通往東一條的東洞院通上。從地下鐵「烏丸御池」站或阪急「烏丸」站走路10分鐘以內，錦市場、六角堂都在附近。",
   },
   {
-    q: "藍瓶咖啡 京都六角幾點開？",
+    q: "京都藍瓶咖啡幾點開？",
     a: "官網寫的是每天8:00〜19:00。早上8點就開門，可以當作京都一天行程的第一站。",
   },
   {
@@ -154,9 +154,37 @@ export default function KyotoCafePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          藍瓶咖啡 京都六角<br />Blue Bottle Coffee 百年町家咖啡廳☕
+          京都藍瓶咖啡 六角店<br />Blue Bottle Coffee 百年町家咖啡廳☕
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-11-10</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>京都藍瓶咖啡</strong>想找離市中心近的，就去<strong>六角店（京都六角カフェ）</strong>。早上8點開門，離錦市場走路就到👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕗 營業</span>
+              <span className="text-right">每天 8:00〜19:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚇 交通</span>
+              <span className="text-right">烏丸御池站・烏丸站 走路10分內</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🪑 座位</span>
+              <span className="text-right">25席（2樓內用）・有Wi-Fi</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍰 甜點</span>
+              <span className="text-right">¥408〜¥831</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🫘 咖啡豆</span>
+              <span className="text-right">¥2,150〜¥2,950</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 營業時間與座位數為2026年12月官網資訊，甜點與咖啡豆是2026年11月店內看到的價格。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
