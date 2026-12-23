@@ -119,6 +119,10 @@ const faqItems = [
     a: "都廳第一本廳舍前的「都民廣場」（東京都新宿區西新宿2-8-1）。投影在大樓東側的牆面，站在廣場上抬頭看就是正面。大樓很高，站得太近只看得到下半部，往廣場後方退一點，比較容易把雙塔整個拍進畫面。",
   },
   {
+    q: "可以順便上東京都廳展望室嗎？",
+    a: "可以，展望室就在同一棟的45樓，免費、不用預約。南展望室開到22:00（最後入場21:30），第1・第3個星期二休息，那天改由北展望室開到22:00。12月29〜31日和1月2〜3日兩個展望室都休息。",
+  },
+  {
     q: "怎麼去？",
     a: "都營大江戶線「都廳前」站直結；JR新宿站西口、東京Metro丸之內線「西新宿」站各徒步約10分。平日也可以從新宿站西口的地下巴士站搭都營巴士（都廳循環）到「都廳第一本廳舍」。",
   },
@@ -298,6 +302,43 @@ export default function TochoProjectionMappingPage() {
                 🗺️ Google 地圖
               </a>
             </div>
+          </div>
+        </section>
+
+        {/* 免費展望室 */}
+        <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
+          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">同一棟的免費展望室：看完夜景再看燈光秀</h2>
+          <p className="text-sm text-stone-600 leading-relaxed mb-3">
+            東京都廳第一本廳舍的45樓有<strong>免費展望室</strong>，高202公尺，不收預約，直接去排隊就可以。從1樓搭專用電梯上去。
+          </p>
+          <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1 text-xs text-stone-600">
+            <p><strong>南展望室</strong>　9:30〜22:00（最後入場21:30）／第1・第3個星期二休息</p>
+            <p><strong>北展望室</strong>　9:30〜17:30（最後入場17:00）／第2・第4個星期一休息</p>
+            <p>※ 休息日碰到國定假日時，改成下一個平日休息。南展望室休息的那天，北展望室會開到22:00。</p>
+            <p>※ 官網寫入場前大約要排20〜30分鐘。</p>
+            <p>※ <strong>12月29〜31日、1月2〜3日兩個展望室都休息</strong>。2027年1月1日一般入場是7:30〜17:00。</p>
+          </div>
+          <a href="https://www.zaimu.metro.tokyo.lg.jp/tochousha/goannai/tenbou" target="_blank" rel="noopener noreferrer" className="text-xs text-blue-600 underline underline-offset-2">
+            🔗 展望室官方網站（日文・開放日與人潮）
+          </a>
+        </section>
+
+        {/* 回り方 */}
+        <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
+          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">12月・1月怎麼安排？平日和週末的走法</h2>
+          <div className="space-y-3 text-sm text-stone-600 leading-relaxed">
+            <p>
+              <strong className="text-stone-800">🌇 平日：先看夜景，再看第一場</strong><br />
+              16:00左右去展望室排隊 → 看夕陽和剛亮起的夜景 → 下樓到都民廣場看<strong>17:30的第一場</strong> → 走回新宿吃晚餐
+            </p>
+            <p>
+              <strong className="text-stone-800">🎮 週六日・國定假日：配合想看的角色</strong><br />
+              <strong>17:30寶可夢</strong> → 上展望室看夜景 → <strong>19:00哥吉拉</strong> → <strong>19:30寶可夢＋初音未來</strong>
+            </p>
+            <p>
+              <strong className="text-stone-800">🎆 12月31日去的話</strong><br />
+              展望室休息。東京都共同主辦的跨年倒數今年在<strong>台場海濱公園</strong>（需事先申請，已截止），不在都廳。燈光秀官網寫的是「除天候惡劣等情況外每天播放」，出發前請再看一次官網。
+            </p>
           </div>
         </section>
 

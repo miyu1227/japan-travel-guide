@@ -74,6 +74,7 @@ const relatedLinks = [
   { href: "/kansai-ramen", label: "🍜 大阪沾麵推薦｜肥後橋つじ田的濃厚豚骨魚介沾麵", desc: "濃厚沾麵¥1,050・酢橘與黑七味三段吃法" },
   { href: "/steak-zen", label: "🥩 神戶牛推薦｜ステーキハウスZEN 三宮店", desc: "A5鐵板燒名店・主廚現煎" },
   { href: "/ginza-apollo", label: "🍽️ 銀座美食推薦｜THE APOLLO 希臘料理", desc: "東京話題餐廳・地中海風味分享盤" },
+  { href: "/torikizoku", label: "🍢 鳥貴族價格・菜單｜全品¥410必吃推薦", desc: "大阪創業的燒鳥居酒屋，第一次去也不怕點餐" },
 ];
 
 export default function OsakaGourmetPage() {
@@ -352,7 +353,7 @@ export default function OsakaGourmetPage() {
           </div>
         </section>
 
-        <RelatedArticles slug="osaka-gourmet" exclude={["/ginza-apollo", "/kansai-ramen", "/steak-zen"]} />
+        <RelatedArticles slug="osaka-gourmet" exclude={["/torikizoku", "/ginza-apollo", "/kansai-ramen", "/steak-zen"]} />
 
       </article>
 

@@ -107,7 +107,7 @@ const faqJsonLd = {
 const relatedLinks = [
   { href: "/shibuya-gohan", label: "🍽️ 澀谷一個人的一餐", desc: "從三軒茶屋搭田園都市線2站就到" },
   { href: "/futakotamagawa", label: "🌳 二子玉川美食散步", desc: "同一條田園都市線上的河岸街區" },
-  { href: "/torikizoku", label: "🍢 鳥貴族菜單怎麼點", desc: "全品¥410的日本燒鳥居酒屋" },
+  { href: "/torikizoku", label: "🍢 鳥貴族價格・菜單｜全品¥410必吃推薦", desc: "均一價好算錢的燒鳥居酒屋" },
 ];
 
 const photos = ["/sangenjaya-gourmet/wanzhuji-1.jpg", "/sangenjaya-gourmet/wanzhuji-2.jpg", "/sangenjaya-gourmet/wanzhuji-3.jpg"];

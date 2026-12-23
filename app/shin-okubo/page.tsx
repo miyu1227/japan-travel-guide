@@ -132,6 +132,7 @@ const relatedLinks = [
   { href: "/ramen", label: "🍜 東京必吃拉麵推薦7選｜排隊名店・柚子鹽・家系", desc: "三軒茶屋無招牌名店・台場豚骨・六本木柚子鹽" },
   { href: "/shibuya-yakiniku", label: "🥩 澀谷燒肉推薦｜肉 ホルモン千葉", desc: "同樣是山手線沿線，想再吃一頓肉的話" },
   { href: "/spot", label: "🌿 東京野餐推薦｜新宿御苑＆代代木公園", desc: "從新大久保搭一站就到，散步收尾剛好" },
+  { href: "/tocho-projection-mapping", label: "🌃 東京都廳燈光秀｜免費・每月時間表", desc: "搭一站到新宿，吃飽後看免費的光雕投影" },
 ];
 
 const faqJsonLd = {
@@ -417,7 +418,7 @@ export default function ShinOkuboPage() {
           </div>
         </section>
 
-        <RelatedArticles slug="shin-okubo" exclude={["/ramen", "/shibuya-yakiniku", "/spot"]} />
+        <RelatedArticles slug="shin-okubo" exclude={["/tocho-projection-mapping", "/ramen", "/shibuya-yakiniku", "/spot"]} />
 
       </article>
 

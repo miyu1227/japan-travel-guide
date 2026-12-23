@@ -1061,15 +1061,15 @@ export const ARTICLES: Article[] = [
   {
     slug: "hongkong-japan-guide",
     category: "prep",
-    name: "香港去日本自由行攻略2026｜機票、飛行時間、上網卡、日圓兌換與退稅新制✈️",
+    name: "香港飛日本要幾耐？東京・大阪飛行時間與自由行攻略✈️",
     shortLabel: "香港去日本攻略",
-    desc: "香港飛東京大阪點揀、八達通用唔到、上網卡點買、2026年11月退稅新制",
+    desc: "直航東京約4〜4.5小時、大阪約3.5〜4小時。八達通用唔到、上網卡點買、2026年11月退稅新制",
     tag: "香港出發",
     emoji: "🇭🇰",
     image: "/hongkong-japan-guide/cover.png",
     areas: ["東京", "大阪"],
     published: "2026-08-18",
-    updated: "2026-09-07",
+    updated: "2026-12-23",
   },
   {
     slug: "japan-esim",

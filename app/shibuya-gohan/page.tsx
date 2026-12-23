@@ -93,6 +93,7 @@ const relatedLinks = [
   { href: "/shibuya-cafe", label: "☕ 澀谷咖啡廳推薦2選｜RECOCO 黑膠咖啡＆歐舒丹咖啡廳", desc: "唱片聽到飽・站前3分的南法輕食" },
   { href: "/shibuya-yakiniku", label: "🥩 澀谷燒肉推薦｜燒肉的名店 千葉", desc: "澀谷站附近的內臟燒肉與和牛" },
   { href: "/tokyo-gourmet", label: "🍜 東京美食推薦總整理｜拉麵・燒肉・手信", desc: "實際吃過的東京美食依類型整理" },
+  { href: "/torikizoku", label: "🍢 鳥貴族價格・菜單｜全品¥410必吃推薦", desc: "均一價好算錢的燒鳥居酒屋" },
 ];
 
 const faqItems = [
@@ -349,7 +350,7 @@ export default function ShibuyaGohanPage() {
           </div>
         </section>
 
-        <RelatedArticles slug="shibuya-gohan" exclude={["/shibuya-cafe", "/shibuya-yakiniku", "/tokyo-gourmet"]} />
+        <RelatedArticles slug="shibuya-gohan" exclude={["/torikizoku", "/shibuya-cafe", "/shibuya-yakiniku", "/tokyo-gourmet"]} />
 
       </article>
 

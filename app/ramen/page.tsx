@@ -267,6 +267,7 @@ const relatedLinks = [
   { href: "/kansai-ramen", label: "🍜 大阪沾麵推薦｜肥後橋つじ田的濃厚豚骨魚介沾麵", desc: "濃厚沾麵¥1,050・酢橘與黑七味三段吃法" },
   { href: "/shibuya-yakiniku", label: "🥩 澀谷燒肉推薦｜ホルモン千葉・內臟燒肉名店", desc: "京都發跡・店員全程代烤" },
   { href: "/shin-okubo", label: "🍲 新大久保美食推薦｜韓國料理・咖啡・甜點", desc: "ナッコプセ鍋・韓系咖啡廳・杜拜巧克力" },
+  { href: "/tocho-projection-mapping", label: "🌃 東京都廳燈光秀｜免費・每月時間表", desc: "在新宿吃完拉麵，順路看免費的光雕投影" },
 ];
 
 const faqJsonLd = {
@@ -631,7 +632,7 @@ export default function RamenArticle() {
           </div>
         </section>
 
-        <RelatedArticles slug="ramen" exclude={["/kansai-ramen", "/shibuya-yakiniku", "/shin-okubo"]} />
+        <RelatedArticles slug="ramen" exclude={["/tocho-projection-mapping", "/kansai-ramen", "/shibuya-yakiniku", "/shin-okubo"]} />
 
       </article>
 

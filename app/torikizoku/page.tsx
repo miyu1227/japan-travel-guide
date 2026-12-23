@@ -90,6 +90,10 @@ const faqs = [
     a: "可以在官網或官方App線上訂位，也能打電話到店，訂位用餐是2小時制（新開幕特賣期間的店不接受訂位）。信用卡是否能用依店舖不同，官網的各店頁面可以查，準備一些現金比較保險。",
   },
   {
+    q: "日本的鳥貴族比台灣、香港便宜嗎？",
+    a: "串燒是日本比較便宜。日本全品¥410（約NT$84、HK$20），台灣是均一價NT$100，香港的串燒是HK$29.9。以上依2026年的當地報導與2026年12月23日的匯率，實際價錢以各地店家公布為準。",
+  },
+  {
     q: "鳥貴族有低消或小菜費嗎？",
     a: "官網的常見問題沒有提到低消。Hot Pepper 訂位網上，新宿東口店、上野中央通店、豐中店的店舖頁都寫「不收小菜費（お通し代なし）」。各店規定可能不同，在意的話訂位時先確認。",
   },
@@ -118,6 +122,13 @@ const priceExamples = [
   ["輕鬆喝一杯", "3盤＋1杯飲料", "¥1,640"],
   ["一般吃飽", "5盤＋2杯飲料", "¥2,870"],
   ["吃飽喝足", "7盤＋3杯飲料", "¥4,100"],
+];
+
+/** 為替の目安は2026-12-23（¥410≒NT$84≒HK$20、NT$100≒¥490、HK$29.9≒¥617） */
+const priceByCountry = [
+  ["日本", "全品¥410", "約NT$84・HK$20"],
+  ["台灣", "均一價NT$100", "約¥490"],
+  ["香港", "串燒・甜品HK$29.9／配菜・飯類HK$19.9", "約¥620／¥410"],
 ];
 
 const mustEat = [
@@ -186,6 +197,18 @@ export default function TorikizokuPage() {
               </div>
             ))}
           </div>
+          <h2 className="text-base font-black text-stone-800 mb-2">🌏 日本・台灣・香港的鳥貴族價錢比較</h2>
+          <div className="space-y-1.5 text-sm text-stone-600 mb-2">
+            {priceByCountry.map(([n, p, c]) => (
+              <div key={n} className="border-b border-amber-200 pb-1.5">
+                <strong className="text-stone-800">{n}</strong>　{p}
+                <span className="block text-xs text-stone-500">{c}</span>
+              </div>
+            ))}
+          </div>
+          <p className="text-xs text-stone-500 leading-relaxed mb-4">
+            台灣和香港也有鳥貴族，但<strong>串燒還是在日本吃最便宜</strong>（香港的配菜和日本差不多）。台灣・香港的價錢依2026年的當地報導，換算用2026年12月23日的匯率，僅供參考。
+          </p>
           <h2 className="text-base font-black text-stone-800 mb-2">🍢 鳥貴族必吃推薦5樣</h2>
           <ol className="text-sm text-stone-600 space-y-1 list-decimal list-inside">
             {mustEat.map(([n, d]) => (
@@ -261,14 +284,22 @@ export default function TorikizokuPage() {
                 <li><strong>山藥泥鐵板燒</strong>：國產山藥加上鳥貴族自家調味高湯，上桌時放一顆蛋黃和海苔</li>
                 <li><strong>卡門貝爾起司可樂餅</strong>：圓圓的炸餅，附醬料</li>
               </ul>
-              <p className="text-xs text-stone-500 mt-2">其他人氣：鳥貴族唐揚炸雞、南蠻雞、北海道產馬鈴薯薯條、雞湯釜飯。</p>
+              <p className="text-xs text-stone-500 mt-2">其他人氣：鳥貴族唐揚炸雞、南蠻雞、北海道產馬鈴薯薯條。</p>
+            </div>
+
+            {/* 釜飯 */}
+            <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 mb-3">
+              <p className="text-xs font-bold text-amber-700 mb-1">🍚 想吃雞肉釜飯（とり釜飯），一入座就先點</p>
+              <p className="text-xs text-stone-600 leading-relaxed">
+                用店家自豪的雞骨高湯炊煮的米飯，也是¥410。官方寫<strong>從開始炊煮到完成約30分鐘</strong>，最後才點的話要等很久，建議和第一輪飲料一起點。
+              </p>
             </div>
 
             {/* 怎麼點餐 */}
             <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-amber-700 mb-2">📝 怎麼點餐（建議順序）</p>
               <ol className="text-xs text-stone-600 space-y-1.5 list-decimal list-inside">
-                <li>入座後先點<strong>飲料＋滿量高麗菜</strong>（高麗菜可以免費續）</li>
+                <li>入座後先點<strong>飲料＋滿量高麗菜</strong>（高麗菜可以免費續）。想吃<strong>釜飯</strong>也在這時候點</li>
                 <li>再點<strong>貴族燒</strong>，同一種串可以分別點鹽味和醬汁吃吃看</li>
                 <li>加點<strong>雞肝・雞肉丸起司燒</strong>等烤串，烤串要等一下，一次點3〜4盤剛好</li>
                 <li>最後看肚子加<strong>山藥泥鐵板燒、炸物或飯類</strong></li>

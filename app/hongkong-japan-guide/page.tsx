@@ -9,9 +9,9 @@ const PAGE_URL = "https://www.japantrippicks.com/hongkong-japan-guide";
 const OG_IMAGE = "/hongkong-japan-guide/cover.png";
 
 export const metadata: Metadata = {
-  title: "香港去日本自由行攻略2026｜機票、飛行時間、上網卡、日圓兌換",
+  title: "香港飛日本要幾耐？東京・大阪飛行時間與自由行攻略✈️",
   description:
-    "香港出發去日本的行前準備一次講清：香港飛東京・大阪的直航選擇與飛行時間、八達通在日本用唔用得、上網卡同eSIM點揀、日圓兌換、轉插頭、時差，以及2026年11月起的退稅新制。附落地後入市區的交通攻略。",
+    "香港飛日本要幾耐？直航東京約4〜4.5小時、大阪約3.5〜4小時、福岡約3.5小時、沖繩約2.5〜3小時、札幌約5小時。上網卡、日圓兌換、轉插頭同退稅新制一次睇曬。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "香港去日本自由行攻略2026｜機票、飛行時間、上網卡、日圓兌換與退稅新制",
+    title: "香港飛日本要幾耐？東京・大阪飛行時間與自由行攻略",
     description:
       "香港飛東京大阪點揀？八達通日本用唔到、上網卡點買、日圓幾時換、2026年11月退稅新制一次睇曬。",
     url: PAGE_URL,
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "香港去日本自由行攻略2026｜機票、飛行時間、上網卡、日圓兌換",
+    title: "香港飛日本要幾耐？東京・大阪飛行時間與自由行攻略",
     description: "香港出發去日本嘅行前準備一次搞掂✈️",
     images: [OG_IMAGE],
   },
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "香港去日本自由行攻略2026｜機票、飛行時間、上網卡、日圓兌換與退稅新制",
+  headline: "香港飛日本要幾耐？東京・大阪飛行時間與自由行攻略",
   description:
     "香港出發去日本的完整行前準備：直航航點與飛行時間、八達通與Suica、上網卡eSIM、日圓兌換、轉插頭與時差、2026年11月起的退稅新制。",
   url: PAGE_URL,
@@ -53,7 +53,7 @@ const articleJsonLd = {
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-08-18T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -70,22 +70,32 @@ const breadcrumbJsonLd = {
 const routes = [
   {
     dest: "東京（成田 NRT／羽田 HND）",
-    time: "約4小時15分",
+    time: "約4〜4.5小時",
     note: "班次最密的航線。羽田離市區近，成田轉車時間長但機票通常較平。",
     airlines: "國泰航空、香港快運 HK Express、大灣區航空、日本航空、全日空",
   },
   {
     dest: "大阪（關西 KIX）",
-    time: "約3小時40分〜4小時",
+    time: "約3.5〜4小時",
     note: "去大阪、神戶、京都的入口。落機後去神戶三宮唔使經大阪市區。",
     airlines: "國泰航空、香港快運 HK Express、大灣區航空",
   },
   {
-    dest: "其他航點（名古屋、福岡、札幌等）",
-    time: "約3.5〜5小時",
+    dest: "其他航點（名古屋、福岡、沖繩、札幌等）",
+    time: "約2.5〜5小時",
     note: "旺季直航會加密，非旺季有時會出現特平來回票。",
     airlines: "國泰航空、香港快運 HK Express 等",
   },
+];
+
+/** 香港発の直行便の目安。trip.com の平均時間と当日の便の実表示を突き合わせた幅（2026-12-23確認） */
+const flightTimes = [
+  ["東京（成田・羽田）", "約4〜4.5小時"],
+  ["大阪（關西）", "約3.5〜4小時"],
+  ["名古屋（中部）", "約4〜4.5小時"],
+  ["福岡", "約3.5小時"],
+  ["沖繩（那霸）", "約2.5〜3小時"],
+  ["札幌（新千歲）", "約5小時"],
 ];
 
 const checklist = [
@@ -136,7 +146,8 @@ const hubLinks = [
 ];
 
 const faqs = [
-  { q: "香港去日本要飛幾耐？", a: "香港飛東京（成田・羽田）約4小時、飛大阪關西約3小時40分、飛福岡約3小時、飛札幌約5小時。加埋機場入市區嘅1小時，朝早班機當日下午就可以開始玩。" },
+  { q: "香港去日本要飛幾耐？", a: "直航計，香港飛東京（成田・羽田）約4〜4.5小時、大阪關西約3.5〜4小時、名古屋約4〜4.5小時、福岡約3.5小時、沖繩那霸約2.5〜3小時、札幌約5小時。另外要預埋提早到機場、落機入境同入市區嘅時間。" },
+  { q: "香港飛京都要幾耐？", a: "京都冇機場，一般係飛大阪關西機場（約3.5〜4小時），再搭 JR 特急 Haruka 去京都站，約1小時20分鐘。" },
   {
     q: "香港去日本要簽證嗎？",
     a: "香港特區護照持有人以旅遊目的短期停留日本可免簽證。出發前記得確認護照有效期，以及日本入境所需嘅入境卡與海關申報（可以事先喺 Visit Japan Web 登記，落機過關快好多）。實際規定以官方公告為準。",
@@ -190,8 +201,26 @@ export default function HongKongJapanGuidePage() {
         </div>
 
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          香港去日本自由行攻略 2026｜<br />機票、飛行時間、上網卡、日圓兌換與退稅新制✈️
+          香港飛日本要幾耐？<br />東京・大阪飛行時間與自由行攻略✈️
         </h1>
+
+        {/* 先睇答案：飛行時間 */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">
+            <strong>香港飛日本，直航大約2.5〜5小時。飛東京約4〜4.5小時，飛大阪約3.5〜4小時。</strong>
+          </p>
+          <div className="space-y-1.5 text-sm text-stone-600">
+            {flightTimes.map(([c, t]) => (
+              <div key={c} className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+                <span>香港 → {c}</span>
+                <strong className="text-stone-800 shrink-0">{t}</strong>
+              </div>
+            ))}
+          </div>
+          <p className="text-xs text-stone-500 leading-relaxed mt-2">
+            ※ 香港出發、直航嘅參考時間，會因航班同風向而唔同。日本比香港快1小時，睇到埗時間記得加1小時。
+          </p>
+        </section>
 
         <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border border-yellow-100 shadow-sm mb-3">
           <Image
@@ -204,7 +233,7 @@ export default function HongKongJapanGuidePage() {
           />
         </div>
 
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
