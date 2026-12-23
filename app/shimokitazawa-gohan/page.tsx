@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/shimokitazawa-gohan";
 const OG_IMAGE = "/shimokitazawa-gohan/vegebase-1.jpg";
 
 export const metadata: Metadata = {
-  title: "CACCIA CACCIA・Vegetable base｜下北澤美食2間✅實吃",
+  title: "下北澤美食2間｜無麩質沙拉・巴西莓果碗・佛卡夏✅實吃",
   description:
-    "下北澤站徒步2分的Vegetable base（無麩質沙拉¥1,150起・巴西莓果碗¥1,500）、BONUS TRACK新開的佛卡夏＆葡萄酒店CACCIA CACCIA。附營業時間與付款方式。",
+    "下北澤必吃美食2間：站徒步2分的Vegetable base（沙拉¥1,150起、巴西莓果碗¥1,500），BONUS TRACK的佛卡夏＆葡萄酒店CACCIA CACCIA。附菜單價格與營業時間。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "下北澤美食2間｜CACCIA CACCIA、Vegetable base TOKYO",
-    description: "BONUS TRACK的佛卡夏＆葡萄酒新店，和車站旁的無麩質沙拉・巴西莓果碗。",
+    title: "下北澤美食2間｜無麩質沙拉・巴西莓果碗・佛卡夏✅實吃",
+    description: "下北澤美食2間🥗 沙拉¥1,150起、巴西莓果碗¥1,500，附營業時間",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "下北澤美食2間｜CACCIA CACCIA・Vegetable base",
-    description: "佛卡夏＆葡萄酒的新店，和無麩質沙拉・巴西莓果碗🥗🍷",
+    title: "下北澤美食2間｜無麩質沙拉・巴西莓果碗・佛卡夏✅實吃",
+    description: "下北澤美食2間🥗 沙拉¥1,150起、巴西莓果碗¥1,500，附營業時間",
     images: [OG_IMAGE],
   },
 };
@@ -49,14 +49,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "下北澤美食2間｜CACCIA CACCIA、Vegetable base TOKYO 下北澤【實際造訪】",
-  description: "下北澤BONUS TRACK的佛卡夏＆葡萄酒店CACCIA CACCIA，與下北澤站徒步2分的無麩質沙拉店Vegetable base TOKYO。附價格、營業時間、點餐方式與付款方式。",
+  headline: "下北澤美食2間｜無麩質沙拉・巴西莓果碗・佛卡夏✅實吃",
+  description: "下北澤必吃美食2間：站徒步2分的Vegetable base（沙拉¥1,150起、巴西莓果碗¥1,500），BONUS TRACK的佛卡夏＆葡萄酒店CACCIA CACCIA。附菜單價格與營業時間。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-11-10T00:00:00+09:00",
-  dateModified: "2026-11-10T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -281,9 +281,41 @@ export default function ShimokitazawaGohanPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          下北澤美食2間<br />CACCIA CACCIA・Vegetable base TOKYO🥗
+          下北澤美食推薦2間｜<br />蔬菜沙拉・佛卡夏🥗🍷
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-11-10</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">在<strong>下北澤</strong>想吃<strong>蔬菜多、不油膩的一餐</strong>，推薦這2間👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥗 Vegetable base</span>
+              <span className="text-right">沙拉¥1,150〜</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🫐 巴西莓果碗</span>
+              <span className="text-right">¥1,500</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕚 平日</span>
+              <span className="text-right">11:00〜15:00／17:00〜20:30</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕚 週末・假日</span>
+              <span className="text-right">11:00〜20:30</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍷 CACCIA CACCIA</span>
+              <span className="text-right">午餐・晚餐（17:30〜）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 交通</span>
+              <span className="text-right">新宿約8分・澀谷約4分</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ Vegetable base的價格與時間為2026年12月官網資訊，年末年始休息。CACCIA CACCIA是11:00〜15:00、17:30〜22:00（週日・假日到20:00）。兩間都是不定休，出發前請看官方IG。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">

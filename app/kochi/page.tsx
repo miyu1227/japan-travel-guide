@@ -16,9 +16,9 @@ const PAGE_URL = "https://www.japantrippicks.com/kochi";
 const OG_IMAGE = "/kochi/nikobuchi-1.jpg";
 
 export const metadata: Metadata = {
-  title: "高知觀光3選｜仁淀藍・鰹魚タタキ・ひろめ市場",
+  title: "高知美食・景點3選｜鰹魚半敲燒、ひろめ市場、にこ淵✅實訪",
   description:
-    "日本三大清流仁淀川的夢幻藍色秘境「にこ淵」、鰹魚タタキ體驗道場、人氣美食市場「ひろめ市場」。四國高知一日遊行程，附交通・門票・必吃。",
+    "高知名物・鰹魚半敲燒（タタキ）在哪吃？ひろめ市場10:00〜23:00、可以自己用稻草烤的土佐タタキ道場10:30〜15:00，加上仁淀藍秘境にこ淵。附交通與一日遊排法。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -31,8 +31,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "高知觀光推薦3選｜四國必去仁淀藍秘境・鰹魚タタキ・ひろめ市場",
-    description: "高知旅遊指南！仁淀藍秘境にこ淵＆鰹魚タタキ體驗＆ひろめ市場美食。附交通・推薦。",
+    title: "高知美食・景點3選｜鰹魚半敲燒、ひろめ市場、にこ淵✅實訪",
+    description: "高知名物鰹魚半敲燒🐟 ひろめ市場、自己烤的タタキ道場、仁淀藍にこ淵",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -42,8 +42,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "高知觀光推薦3選｜四國必去仁淀藍・鰹魚タタキ・ひろめ市場",
-    description: "高知旅遊指南！仁淀藍秘境＆鰹魚體驗＆人氣市場🐟",
+    title: "高知美食・景點3選｜鰹魚半敲燒、ひろめ市場、にこ淵✅實訪",
+    description: "高知名物鰹魚半敲燒🐟 ひろめ市場、自己烤的タタキ道場、仁淀藍にこ淵",
     images: [OG_IMAGE],
   },
 };
@@ -51,14 +51,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "高知觀光推薦3選｜四國必去仁淀藍秘境・鰹魚タタキ・ひろめ市場【實際造訪】",
-  description: "高知縣旅遊完全指南。仁淀川にこ淵、タタキ道場、ひろめ市場。",
+  headline: "高知美食・景點3選｜鰹魚半敲燒、ひろめ市場、にこ淵✅實訪",
+  description: "高知名物・鰹魚半敲燒（タタキ）在哪吃？ひろめ市場10:00〜23:00、可以自己用稻草烤的土佐タタキ道場10:30〜15:00，加上仁淀藍秘境にこ淵。附交通與一日遊排法。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-07-21T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -83,7 +83,8 @@ const relatedLinks = [
 
 const faqs = [
   { q: "にこ淵怎麼去？", a: "位在仁淀川上游，大眾運輸不容易到達，多數人是租車或包車前往。水色會受天氣與時間影響，晴天正午前後最藍。" },
-  { q: "鰹魚タタキ可以自己烤嗎？", a: "可以，有提供稻草現燒的體驗，烤好馬上吃最香。想輕鬆一點就直接去ひろめ市場，一攤一攤吃過去。" },
+  { q: "高知名物是什麼？在哪裡吃？", a: "最有名的是鰹魚半敲燒（鰹のタタキ），用稻草大火把表面烤香。最方便的是高知市中心的ひろめ市場，10:00〜23:00（週日9:00開始），約60間店可以一攤一攤吃，還有名物餃子和高知的日本酒。2027年1月1日全館休息。" },
+  { q: "鰹魚タタキ可以自己烤嗎？", a: "可以，桂濱附近的土佐タタキ道場是10:30〜15:00，不用預約，到店自己用稻草烤，烤好馬上吃最香。鰹魚賣完就結束，建議早一點去。想輕鬆一點就直接去ひろめ市場，一攤一攤吃過去。" },
 ];
 
 export default function KochiPage() {
@@ -112,9 +113,41 @@ export default function KochiPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          高知觀光推薦3選｜四國必去仁淀藍<br />秘境・鰹魚タタキ・ひろめ市場🌊
+          高知美食・景點3選｜<br />鰹魚半敲燒・市場・仁淀藍🐟
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-07-21</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>高知的名物是鰹魚半敲燒（鰹のタタキ）</strong>：用稻草大火把表面烤香的鰹魚。想直接吃去市場，想自己烤去道場👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🏮 ひろめ市場</span>
+              <span className="text-right">10:00〜23:00（週日9:00〜）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　公休</span>
+              <span className="text-right">2027年1/1全館休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🔥 タタキ道場</span>
+              <span className="text-right">10:30〜15:00・自己烤</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　注意</span>
+              <span className="text-right">不能預約・鰹魚賣完就結束</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🌊 にこ淵</span>
+              <span className="text-right">高知市區開車約60分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💴 市場預算</span>
+              <span className="text-right">約¥2,000〜¥3,000</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月官網資訊。市場裡有幾間店在12/31和1/2・1/3也休息。連假時にこ淵的山路常常大塞車。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -195,23 +228,23 @@ export default function KochiPage() {
               <div><h3 className="text-base font-black text-stone-800">タタキ道場</h3><span className="text-xs text-stone-400">Tataki Dojo / Bonito Searing Experience</span></div>
             </div>
             <p className="text-sm text-stone-600 leading-relaxed mb-3">
-              在高知<strong>親手體驗鰹魚タタキ炙烤</strong>的人氣設施🔥 由黑潮工房經營，提供「<strong>稻草大火炙烤鰹魚</strong>」的體驗。使用傳統的稻草作為燃料，瞬間升起的大火將鰹魚表面炙烤出香氣四溢的焦香層，這就是正宗的<strong>「藁焼きタタキ」</strong>。
+              在高知<strong>親手體驗鰹魚タタキ炙烤</strong>的人氣設施🔥 在桂濱附近的「かつお船」裡面，提供「<strong>稻草大火炙烤鰹魚</strong>」的體驗。使用傳統的稻草作為燃料，瞬間升起的大火將鰹魚表面炙烤出香氣四溢的焦香層，這就是正宗的<strong>「藁焼きタタキ」</strong>。
             </p>
             <div className="bg-red-50 border border-red-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-red-500 mb-1">✨ 推薦給旅客的理由</p>
               <p className="text-sm text-stone-600 leading-relaxed">
-                稻草燒起來的<strong>大火超震撼</strong>，是只有高知才能體驗的特殊料理文化🔥 自己親手炙烤的鰹魚，外香內生鮮甜，搭配當地的<strong>柚子鹽</strong>更是絕配。體驗約30分鐘、約<strong>¥2,500</strong>，包含一份炙烤鰹魚タタキ＆白飯。適合<strong>親子・情侶・朋友</strong>，是難忘的高知回憶✨
+                稻草燒起來的<strong>大火超震撼</strong>，是只有高知才能體驗的特殊料理文化🔥 自己親手炙烤的鰹魚，外香內生鮮甜，搭配當地的<strong>柚子鹽</strong>更是絕配。有單點和附白飯的定食，自己烤好就可以馬上吃。適合<strong>親子・情侶・朋友</strong>，是難忘的高知回憶✨
               </p>
             </div>
             <div className="flex flex-wrap gap-2 mb-4">{["🔥 稻草大火炙烤", "🐟 鰹魚タタキ體驗", "👨‍🍳 親手料理", "📸 震撼畫面"].map((t) => (<span key={t} className="text-xs bg-red-50 text-red-700 border border-red-200 px-3 py-1 rounded-full">{t}</span>))}</div>
             <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
-              <p className="text-xs text-stone-600 ib ib-pin">高知縣高知市中心（多店舗）／中土佐町黑潮工房（本店）</p>
-              <MapButton q="明神丸 ひろめ市場店" />
-              <p className="text-xs text-stone-600 ib ib-train">各店不同（市中心店徒歩可達）</p>
-              <p className="text-xs text-stone-600 ib ib-clock">11:00〜21:00（依店舖）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">體驗 ¥2,500〜（含一份鰹魚タタキ＆白飯）</p>
-              <p className="text-xs text-stone-600">📞 建議事先預約</p>
+              <p className="text-xs text-stone-600 ib ib-pin">高知縣高知市仁井田201-2（かつお船・桂濱附近）</p>
+              <MapButton name="土佐タタキ道場" address="高知縣高知市仁井田201-2" />
+              <p className="text-xs text-stone-600 ib ib-train">桂濱附近，開車最方便</p>
+              <p className="text-xs text-stone-600 ib ib-clock">10:30〜15:00（鰹魚賣完就結束）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">單點・定食都有（價格請看店裡的菜單）</p>
+              <p className="text-xs text-stone-600">🎫 不接受預約，依到店順序／天候不好時可能是冷凍鰹魚</p>
             </div>
             <a href="https://www.tataki.co.jp/tenpo.htm" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2">🔗 官方店舗資訊</a>
           </div>
@@ -246,7 +279,7 @@ export default function KochiPage() {
               <p className="text-xs text-stone-600 ib ib-pin">高知縣高知市帶屋町2-3-1</p>
               <MapButton name="ひろめ市場" address="高知縣高知市帶屋町2-3-1" />
               <p className="text-xs text-stone-600 ib ib-train">土佐電鐵「大橋通」駅 徒歩約2分／JR「高知」駅 徒歩約20分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">10:00〜23:00（週日 9:00〜・依店舖變動）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">10:00〜23:00（週日 9:00〜・依店舖變動）／2027年1月1日全館休</p>
               <p className="text-xs text-stone-600 ib ib-yen">預算 ¥2,000〜¥3,000</p>
             </div>
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">

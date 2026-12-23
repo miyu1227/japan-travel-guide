@@ -12,9 +12,9 @@ const PAGE_URL = "https://www.japantrippicks.com/nishinomiya-gardens";
 const OG_IMAGE = "/nishinomiya-gardens/tooth-1.jpg";
 
 export const metadata: Metadata = {
-  title: "阪急西宮花園美食｜TOOTH TOOTH 蕎麥薄餅與甜點咖啡",
+  title: "阪急西宮花園怎麼去？美食TOOTH TOOTH菜單價格✅實訪",
   description:
-    "從梅田搭阪急約15分、西宮北口站徒步3分。2樓「TOOTH TOOTH PATISSERIE＆CAFE」可以吃到現煎法式蕎麥薄餅、季節水果可麗餅與紅茶。附營業時間與價格帶。",
+    "阪急西宮花園（西宮ガーデンズ）從大阪梅田搭阪急約15分、西宮北口站徒步3分。2樓TOOTH TOOTH的法式蕎麥薄餅¥1,485起、附飲料套餐¥1,848起，附營業時間與菜單。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "阪急西宮花園美食｜TOOTH TOOTH 蕎麥薄餅與甜點咖啡",
-    description: "西宮北口站徒步3分。神戶甜點品牌TOOTH TOOTH的法式蕎麥薄餅與季節可麗餅，附交通・時段・價格帶。",
+    title: "阪急西宮花園怎麼去？美食TOOTH TOOTH菜單價格✅實訪",
+    description: "阪急西宮花園從梅田約15分🍽️ TOOTH TOOTH蕎麥薄餅¥1,485起",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "阪急西宮花園美食｜TOOTH TOOTH 蕎麥薄餅與甜點咖啡",
-    description: "西宮北口徒步3分！神戶甜點品牌的法式蕎麥薄餅與季節可麗餅🍽️",
+    title: "阪急西宮花園怎麼去？美食TOOTH TOOTH菜單價格✅實訪",
+    description: "阪急西宮花園從梅田約15分🍽️ TOOTH TOOTH蕎麥薄餅¥1,485起",
     images: [OG_IMAGE],
   },
 };
@@ -47,14 +47,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "阪急西宮花園美食｜TOOTH TOOTH 蕎麥薄餅與甜點咖啡【實際造訪】",
-  description: "阪急西宮花園2樓「TOOTH TOOTH PATISSERIE＆CAFE」的實際造訪心得。蕎麥薄餅、季節可麗餅、空間與交通整理。",
+  headline: "阪急西宮花園怎麼去？美食TOOTH TOOTH菜單價格✅實訪",
+  description: "阪急西宮花園（西宮ガーデンズ）從大阪梅田搭阪急約15分、西宮北口站徒步3分。2樓TOOTH TOOTH的法式蕎麥薄餅¥1,485起、附飲料套餐¥1,848起，附營業時間與菜單。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-08-12T00:00:00+09:00",
-  dateModified: "2026-08-12T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -108,9 +108,41 @@ export default function NishinomiyaGardensPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          阪急西宮花園美食｜TOOTH TOOTH<br />蕎麥薄餅與甜點咖啡🍽️
+          阪急西宮花園｜交通・美食<br />TOOTH TOOTH菜單價格🍽️
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-08-12</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>阪急西宮花園</strong>在<strong>大阪梅田和神戶三宮的中間</strong>，兩邊搭阪急都是約15分鐘👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 交通</span>
+              <span className="text-right">西宮北口站東改札 約3分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥞 蕎麥薄餅</span>
+              <span className="text-right">¥1,485〜¥1,870</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">☕ 主餐＋飲料</span>
+              <span className="text-right">¥1,848〜</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍰 主餐＋甜點＋飲料</span>
+              <span className="text-right">¥2,585〜</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍓 可麗餅</span>
+              <span className="text-right">¥1,078〜¥1,870</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕙 TOOTH TOOTH</span>
+              <span className="text-right">餐點到19:00・20:00打烊</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ TOOTH TOOTH西宮花園店官網的2026年冬季菜單，含稅價。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -186,7 +218,7 @@ export default function NishinomiyaGardensPage() {
               <MapButton name="TOOTH TOOTH PATISSERIE＆CAFE" address="兵庫縣西宮市高松町14-2 阪急西宮ガーデンズ 2F" />
               <p className="text-xs text-stone-600 ib ib-train">阪急神戶線・今津線「西宮北口」駅 東改札 徒歩約3分</p>
               <p className="text-xs text-stone-600 ib ib-clock">10:00〜20:00（餐點L.O. 19:00／咖啡L.O. 19:30）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">鹹食約¥950〜¥1,900／甜點約¥800〜¥1,700（2025年3月公布的菜單價格，實際以店頭為準）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">蕎麥薄餅¥1,485〜¥1,870・義大利麵¥1,485〜¥1,870／蛋糕¥946〜¥1,001・可麗餅¥1,078〜¥1,870（2026年冬季菜單・含稅）</p>
               <p className="text-xs text-stone-600">🪑 約74席</p>
             </div>
 

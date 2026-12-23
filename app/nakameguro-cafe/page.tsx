@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/nakameguro-cafe";
 const OG_IMAGE = "/nakameguro-cafe/starbucks-1.jpg";
 
 export const metadata: Metadata = {
-  title: "中目黑星巴克臻選・STREAMER・GOOD SOUND｜咖啡廳4選✅實訪",
+  title: "中目黑咖啡廳4選｜星巴克臻選營業時間・要預約嗎✅實訪",
   description:
-    "隈研吾設計的星巴克臻選、拉花世界冠軍的STREAMER、站3分・30個以上喇叭的GOOD SOUND COFFEE（8〜23點），和有插座的OPEN。附交通・營業時間・價位。",
+    "中目黑咖啡廳4間：星巴克臻選東京烘焙工坊（平常不用預約）、拉花冠軍STREAMER、開到23點的GOOD SOUND COFFEE、有插座的OPEN。附營業時間、年末年始與價位。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "中目黑星巴克臻選・STREAMER・GOOD SOUND・OPEN｜中目黑咖啡廳推薦4選",
-    description: "隈研吾建築的星巴克臻選、拉花世界冠軍的STREAMER、被音樂包圍的GOOD SOUND COFFEE，和像藝廊一樣的OPEN NAKAMEGURO。",
+    title: "中目黑咖啡廳4選｜星巴克臻選營業時間・要預約嗎✅實訪",
+    description: "中目黑星巴克臻選要預約嗎？☕ 4間咖啡廳的營業時間與價位",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "中目黑星巴克臻選・STREAMER・GOOD SOUND・OPEN｜中目黑咖啡廳推薦4選",
-    description: "隈研吾建築的星巴克臻選＋拉花世界冠軍的STREAMER＋音樂咖啡廳GOOD SOUND＋藝廊般的OPEN☕",
+    title: "中目黑咖啡廳4選｜星巴克臻選營業時間・要預約嗎✅實訪",
+    description: "中目黑星巴克臻選要預約嗎？☕ 4間咖啡廳的營業時間與價位",
     images: [OG_IMAGE],
   },
 };
@@ -49,14 +49,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "中目黑星巴克臻選烘焙工坊＆STREAMER COFFEE＆GOOD SOUND COFFEE＆OPEN NAKAMEGURO｜中目黑咖啡廳推薦4選【實際造訪】",
-  description: "中目黑咖啡廳4間完整介紹。隈研吾設計的星巴克臻選烘焙工坊、拉花世界冠軍澤田洋史的STREAMER COFFEE COMPANY、店內有30個以上喇叭的GOOD SOUND COFFEE，以及兼作展演空間的OPEN NAKAMEGURO。",
+  headline: "中目黑咖啡廳4選｜星巴克臻選營業時間・要預約嗎✅實訪",
+  description: "中目黑咖啡廳4間：星巴克臻選東京烘焙工坊（平常不用預約）、拉花冠軍STREAMER、開到23點的GOOD SOUND COFFEE、有插座的OPEN。附營業時間、年末年始與價位。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-11-10T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -113,8 +113,8 @@ const faqItems = [
   { q: "GOOD SOUND COFFEE 是什麼樣的店？", a: "中目黑站徒步約3分、過了目黑川的音樂咖啡廳。店內裝了30個以上的喇叭（天花板吊著訂製的方塊喇叭，連吧台桌面都是喇叭），播放專門製作的音樂，坐在不同位子聽到的聲音不一樣。有彩色甜甜圈、瑪德蓮、馬芬和沙拉。" },
   { q: "GOOD SOUND COFFEE 幾點開？價錢多少？", a: "官方IG寫8:00〜23:00，不定休。店內菜單板上茶飲S ¥480〜L ¥780（國產抹茶無糖拿鐵 M ¥680），沙拉全部¥1,000。" },
   { q: "星巴克臻選需要預約嗎？", a: "平常可以直接進去，但3月下旬〜4月上旬的櫻花季會採預約制入場，那段期間出發前一定要先查官網。" },
-  { q: "從中目黑站要走多久？", a: "都是從東急東橫線・東京メトロ日比谷線「中目黑」駅沿著目黑川走：STREAMER約7分、星巴克臻選約13分。沿路都是特色小店，走起來不會無聊。" },
-  { q: "幾點去比較不擠？", a: "星巴克臻選是7:00〜22:00（櫻花季8:00〜21:30）；STREAMER約8:00〜19:00，但官網不公告固定時間，建議看店家IG。兩間都是平日早上或傍晚最鬆，週末的午餐時段人最多。" },
+  { q: "從中目黑站要走多久？", a: "都是從東急東橫線・東京メトロ日比谷線「中目黑」駅沿著目黑川走：STREAMER約7分、星巴克臻選約14分。沿路都是特色小店，走起來不會無聊。" },
+  { q: "幾點去比較不擠？", a: "星巴克臻選這個冬天是8:00〜22:00（2026年12月31日〜2027年1月3日到20:00），其他季節會變動；STREAMER約8:00〜19:00，但官網不公告固定時間，建議看店家IG。兩間都是平日早上或傍晚最鬆，週末的午餐時段人最多。" },
   { q: "一個人大概要花多少？", a: "星巴克臻選飲品¥600〜¥1,500、調酒¥1,200〜；STREAMER飲品約¥600〜¥900、甜點¥400〜¥600。限定周邊商品也很適合當伴手禮。" },
   { q: "星巴克臻選除了咖啡還有什麼可以吃？", a: "1樓的Princi烘焙坊是現場烤的義式麵包與甜點。實訪時點到夾滿卡士達（吉士）醬的可頌，還有生火腿＋莫札瑞拉起司的布里歐麵包，鹹的甜的都有。飲品除了臻選咖啡，也有表面烤成焦糖脆殼的季節限定款，另外還能一次點幾種豆子喝比較。菜單會隨季節更換，以現場為準。" },
   { q: "兩間可以同一天一起去嗎？", a: "可以。兩間都在目黑區青葉台、走路約6分鐘就到，很適合排成一條目黑川散步路線。星巴克臻選慢慢逛要1〜2小時，STREAMER則是坐下來喝一杯的節奏。" },
@@ -133,7 +133,7 @@ export default function NakameguroCafePage() {
         <div className="max-w-2xl xl:max-w-[920px] mx-auto px-4 h-14 flex items-center gap-3">
           <Link href="/" className="text-stone-500 hover:text-stone-800 text-sm">← 返回</Link>
           <span className="text-stone-300">|</span>
-          <span className="text-sm font-semibold text-stone-700 truncate">中目黑咖啡廳推薦2選</span>
+          <span className="text-sm font-semibold text-stone-700 truncate">中目黑咖啡廳推薦4選</span>
         </div>
       </header>
 
@@ -148,9 +148,41 @@ export default function NakameguroCafePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          中目黑星巴克臻選烘焙工坊＆STREAMER＆<br />GOOD SOUND＆OPEN｜中目黑咖啡廳推薦4選☕
+          中目黑咖啡廳推薦4選｜<br />星巴克臻選・STREAMER☕
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-11-10</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>中目黑的星巴克臻選</strong>平常<strong>不用預約</strong>，只有櫻花季可能要。從中目黑站沿著目黑川走約14分鐘👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">⭐ 星巴克臻選</span>
+              <span className="text-right">8:00〜22:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　12/31〜1/3</span>
+              <span className="text-right">8:00〜20:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎵 GOOD SOUND</span>
+              <span className="text-right">8:00〜23:00・站3分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🔌 OPEN</span>
+              <span className="text-right">11:00〜18:00・站5分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🏆 STREAMER</span>
+              <span className="text-right">約8:00〜19:00・站7分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💴 飲料</span>
+              <span className="text-right">約¥480〜¥1,500</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 星巴克為官網公告的這個冬天的時間，其他季節可能更早開、更晚關，出發前請看官網。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -291,8 +323,8 @@ export default function NakameguroCafePage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都目黑區青葉台2-19-23</p>
               <MapButton name="STARBUCKS RESERVE® ROASTERY TOKYO" address="東京都目黑區青葉台2-19-23" />
-              <p className="text-xs text-stone-600 ib ib-train">東急東橫線・東京メトロ日比谷線「中目黑」駅 徒歩約13分（沿目黑川）</p>
-              <p className="text-xs text-stone-600 ib ib-clock">7:00〜22:00（櫻花季 8:00〜21:30・不定休）</p>
+              <p className="text-xs text-stone-600 ib ib-train">東急東橫線・東京メトロ日比谷線「中目黑」駅 徒歩約14分（沿目黑川）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">8:00〜22:00（2026年冬季）／12/31〜1/3 8:00〜20:00（依季節變動，出發前看官網）</p>
               <p className="text-xs text-stone-600 ib ib-yen">飲品 ¥600〜¥1,500／調酒 ¥1,200〜</p>
               <p className="text-xs text-stone-600">📞 03-6417-0202</p>
             </div>
@@ -600,7 +632,7 @@ export default function NakameguroCafePage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">中目黑咖啡散步小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 從中目黑站沿著<strong>目黑川</strong>散步，先到STREAMER（約7分）再往星巴克臻選（約13分），路線最順</li>
+            <li>✅ 從中目黑站沿著<strong>目黑川</strong>散步，先到STREAMER（約7分）再往星巴克臻選（約14分），路線最順</li>
             <li>✅ 平日早上或傍晚比較不擠，週末午餐時段人最多</li>
             <li>✅ 星巴克臻選<strong>3月下旬〜4月上旬櫻花季</strong>會採預約制，強烈建議提前預約</li>
             <li>✅ 限定周邊商品適合當伴手禮，送給星巴克迷的朋友很適合🎁</li>

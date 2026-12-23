@@ -12,9 +12,9 @@ const PAGE_URL = "https://www.japantrippicks.com/ramen";
 const OG_IMAGE = "/ramen/washo-1.jpg";
 
 export const metadata: Metadata = {
-  title: "東京必吃拉麵推薦7選｜排隊名店・柚子鹽・家系【實際吃過】",
+  title: "東京必吃拉麵推薦7選｜柚子鹽・沾麵・家系價格✅實際吃過",
   description:
-    "實際吃過的7間東京拉麵：三軒茶屋めん和正、六本木AFURI柚子鹽、新宿油拌麵日本油黨¥800起、目黑和利道、中目黑俺流鹽味、台場神仙、家系町田商店。附地址・價格・點餐方法。",
+    "東京必吃拉麵7間：六本木AFURI柚子鹽、池尻大橋和利道沾麵、三軒茶屋めん和正、新宿油拌麵¥800起、台場神仙、中目黑俺流鹽味、家系町田商店。附價格、地址與公休日。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "東京必吃拉麵推薦7選｜排隊名店・柚子鹽・家系",
-    description: "三軒茶屋無招牌名店・目黑排隊店・中目黑鹽味・台場豚骨・六本木柚子鹽・家系拉麵。實際吃過的東京拉麵7選！",
+    title: "東京必吃拉麵推薦7選｜柚子鹽・沾麵・家系價格✅實際吃過",
+    description: "實際吃過的東京拉麵7選🍜 柚子鹽・沾麵・家系・油拌麵，附價格與地址",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "東京必吃拉麵推薦7選｜排隊名店・柚子鹽・家系",
-    description: "三軒茶屋無招牌名店・目黑排隊店・台場豚骨・六本木柚子鹽。實際吃過的東京拉麵7選🍜",
+    title: "東京必吃拉麵推薦7選｜柚子鹽・沾麵・家系價格✅實際吃過",
+    description: "實際吃過的東京拉麵7選🍜 柚子鹽・沾麵・家系・油拌麵，附價格與地址",
     images: [OG_IMAGE],
   },
 };
@@ -47,14 +47,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "東京必吃拉麵推薦7選｜排隊名店・柚子鹽・家系【實際吃過】",
-  description: "整理7間實際吃過的東京拉麵推薦，包含三軒茶屋めん和正、目黑和利道、中目黑俺流鹽味、台場神仙、六本木AFURI柚子鹽、家系町田商店、新宿油拌麵日本油黨。",
+  headline: "東京必吃拉麵推薦7選｜柚子鹽・沾麵・家系價格✅實際吃過",
+  description: "東京必吃拉麵7間：六本木AFURI柚子鹽、池尻大橋和利道沾麵、三軒茶屋めん和正、新宿油拌麵¥800起、台場神仙、中目黑俺流鹽味、家系町田商店。附價格、地址與公休日。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-12-22T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -122,16 +122,18 @@ const shops: Shop[] = [
     intro: "東京人氣極高的排隊拉麵店，以濃厚魚介系湯頭聞名。味道偏重但非常香濃，令人印象深刻。",
     reason: "很多人專程來吃，常常需要排隊，但真的很值得🔥 如果你來東京旅遊想吃拉麵，這間是非常推薦的選擇之一。建議平日早點去避開人潮。",
     basicInfo: {
-      address: "東京都目黑區目黑周邊",
-      access: "JR・東急「目黑」駅 徒歩約10分",
+      address: "東京都目黑區青葉台3-7-10",
+      access: "東急田園都市線「池尻大橋」駅 徒歩約7分",
       price: "¥1,100〜¥1,600",
+      hours: "11:00〜14:30（週二・週三公休，出發前請再確認）",
     },
     tags: ["🔥 排隊名店", "🐟 濃厚魚介", "⭐ 東京必吃"],
   },
   {
     id: "oreryuu",
     number: 3,
-    name: "俺流鹽味拉麵 中目黑店",
+    name: "俺流鹽味拉麵 中目黑",
+    mapQuery: "俺流塩らーめん 中目黒駅前店",
     highlight: "配料自由搭配・清爽鹽味",
     url: "https://oreryushio.co.jp/?page_id=129",
     tag: "東京",
@@ -140,11 +142,12 @@ const shops: Shop[] = [
     intro: "位於中目黑的人氣鹽味拉麵店，湯頭清爽卻帶有深度，是不分客層都喜愛的一碗。氛圍輕鬆，一個人也很容易進去用餐。",
     reason: "最大魅力是配料自由度超高！種類豐富，可以依自己喜好客製化，這次點的一碗加了滿滿的叉燒和半熟蛋，分量十足✨ 不會太油膩，無論午餐或晚餐都剛剛好。",
     basicInfo: {
-      address: "東京都目黑區上目黑3-1-4",
-      access: "東急東橫線・東京地下鐵日比谷線「中目黑」駅 徒歩約2分",
+      address: "中目黑站前店：目黑區上目黑3-3-2／中目黑店：目黑區青葉台1-28-11",
+      access: "東急東橫線・東京地下鐵日比谷線「中目黑」駅（站前店離車站最近）",
       price: "¥800〜¥1,200",
+      hours: "站前店 10:00〜翌6:00（週日〜23:00）／中目黑店 11:00〜翌4:00（週二〜23:00）",
     },
-    tags: ["🧂 清爽鹽味", "🥚 配料自由", "🚶 中目黑徒步2分"],
+    tags: ["🧂 清爽鹽味", "🥚 配料自由", "🌙 開到深夜"],
   },
   {
     id: "shinsen",
@@ -167,6 +170,7 @@ const shops: Shop[] = [
       address: "東京都港區台場1-7-1 AQUA CiTY ODAIBA 5F 東京拉麵國技館 舞",
       access: "百合海鷗線「台場」駅 徒歩約1分／臨海線「東京Teleport」駅 徒歩約6分",
       price: "¥1,200〜¥1,800",
+      hours: "11:00〜23:00（L.O. 22:00）",
     },
     tags: ["🐷 濃厚豚骨醬油", "🏬 台場AQUA CiTY內", "🍥 金澤發祥"],
   },
@@ -175,16 +179,18 @@ const shops: Shop[] = [
     number: 5,
     name: "AFURI 六本木",
     highlight: "柚子鹽拉麵・東京話題名店",
-    url: "https://www.hotpepper.jp/strJ001118169/",
+    url: "https://afuri.com/findus/",
     tag: "東京",
     recommend: "柚子鹽拉麵",
     images: ["/ramen/afuri-1.jpg"],
     intro: "東京最具話題的柚子鹽拉麵名店「AFURI」的六本木店。位於六本木Hills內，是觀光客也方便造訪的人氣店。湯頭以雞骨、煮干、柚子調製，清澈卻香氣豐富。",
     reason: "招牌的「柚子鹽拉麵」是日本拉麵的革命性存在！柚子的清香完美襯托雞骨高湯的鮮甜🍋 麵條細而Q彈，搭配低溫慢煮的雞肉叉燒，每一口都很驚艷。海外旅客也容易接受的口味，是東京拉麵入門的首選。",
     basicInfo: {
-      address: "東京都港區六本木6-10-1 六本木Hills METRO HAT B2F",
+      address: "東京都港區六本木6-4-1 六本木Hills METRO HAT／Hollywood Plaza B2F",
       access: "東京地下鐵日比谷線「六本木」駅 徒歩約3分",
       price: "¥1,200〜¥1,600",
+      hours: "11:00〜23:00（L.O. 22:30・湯頭賣完為止・無公休）",
+      payment: "不收現金（完全無現金店舖）",
     },
     tags: ["🍋 柚子鹽", "🐔 雞骨清湯", "🏬 六本木Hills內"],
   },
@@ -279,7 +285,7 @@ const faqJsonLd = {
     "name": "東京必吃拉麵有哪些？第一次來要選哪一間？",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "這篇7間都是實際吃過的店：三軒茶屋的無招牌名店めん和正、目黑的和利道、中目黑的俺流鹽味拉麵、台場的金澤濃厚豚骨神仙、六本木的AFURI柚子鹽、到處都有的家系町田商店，以及新宿的油拌麵日本油黨。第一次來東京、不吃太重口味的人先選AFURI柚子鹽；想體驗日本人排隊的那種店就去めん和正。"
+      "text": "這篇7間都是實際吃過的店：三軒茶屋的無招牌名店めん和正、池尻大橋的和利道、中目黑的俺流鹽味拉麵、台場的金澤濃厚豚骨神仙、六本木的AFURI柚子鹽、到處都有的家系町田商店，以及新宿的油拌麵日本油黨。第一次來東京、不吃太重口味的人先選AFURI柚子鹽；想體驗日本人排隊的那種店就去めん和正。"
     }
   },
   {
@@ -362,9 +368,45 @@ export default function RamenArticle() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          東京必吃拉麵推薦7選｜<br />排隊名店・柚子鹽・家系拉麵🍜
+          東京必吃拉麵推薦7選｜<br />柚子鹽・沾麵・家系🍜
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-22</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>第一次來東京</strong>選<strong>AFURI的柚子鹽</strong>，<strong>想吃濃的</strong>選和利道的沾麵，<strong>想省錢</strong>選新宿的油拌麵👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍋 六本木 AFURI</span>
+              <span className="text-right">柚子鹽・11:00〜23:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🐟 池尻大橋 和利道</span>
+              <span className="text-right">濃厚沾麵・中午營業</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍜 新宿 日本油黨</span>
+              <span className="text-right">油拌麵¥800〜・大碗免費</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🧂 中目黑 俺流鹽味</span>
+              <span className="text-right">中目黑有2間・開到深夜</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🌊 台場 神仙</span>
+              <span className="text-right">濃厚豚骨・11:00〜23:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🏮 三軒茶屋 めん和正</span>
+              <span className="text-right">週一休・只收現金</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍚 町田商店（家系）</span>
+              <span className="text-right">¥880〜・分店很多</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月確認。一碗大約¥800〜¥1,800。AFURI六本木Hills店不收現金，要準備信用卡或交通IC卡。</p>
+        </section>
 
         {/* Why ramen */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -373,7 +415,7 @@ export default function RamenArticle() {
             <strong>東京</strong>是全世界拉麵店密度最高的城市，光是市區就有<strong>數千間</strong>拉麵店，而且流派非常多元——醬油、鹽味、豚骨、煮干、沾麵⋯⋯每一間都有自己的個性🍜
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            這篇整理了<strong>7間我實際吃過的東京拉麵</strong>：三軒茶屋幾乎沒有招牌的煮干名店「めん和正」、目黑的排隊名店和利道、中目黑可以自由加配料的鹽味拉麵、台場「神仙」的金澤濃厚豚骨醬油、六本木AFURI的柚子鹽清湯、全國到處都有的家系連鎖町田商店，以及新宿沒有湯的油拌麵「日本油黨」。從硬派老饕店到觀光客友善店都有，請依行程選擇！
+            這篇整理了<strong>7間我實際吃過的東京拉麵</strong>：三軒茶屋幾乎沒有招牌的煮干名店「めん和正」、池尻大橋的排隊名店和利道、中目黑可以自由加配料的鹽味拉麵、台場「神仙」的金澤濃厚豚骨醬油、六本木AFURI的柚子鹽清湯、全國到處都有的家系連鎖町田商店，以及新宿沒有湯的油拌麵「日本油黨」。從硬派老饕店到觀光客友善店都有，請依行程選擇！
           </p>
           <p className="text-sm text-stone-600 leading-relaxed mt-2">
             這篇寫給<strong>不知道該挑哪一碗、又怕踩雷</strong>的台灣・香港旅人。<strong>你會知道</strong>：東京拉麵有哪些流派、7間店各自的位置與價格帶、食券機怎麼買、排隊時間怎麼抓，以及一個人去會不會尷尬。

@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/meiji-jingu";
 const OG_IMAGE = "/meiji-jingu/meiji-1.jpg";
 
 export const metadata: Metadata = {
-  title: "明治神宮・桜神宮・乃木神社等｜東京神社7選 御朱印✅實訪",
+  title: "明治神宮御朱印・開門時間｜東京神社推薦7選✅實訪",
   description:
-    "原宿的明治神宮（台灣檜木大鳥居）、桜神宮的月替御朱印、乃木神社、松陰神社，加上澀谷的金王八幡宮、澀谷氷川神社與源賴朝繫馬的駒繋神社，都免費參拜。",
+    "明治神宮免費參拜，12月6:40〜16:00、1月6:40〜16:20，御朱印在長殿9:00起受理。加上乃木神社、松陰神社、澀谷氷川神社等，東京7間神社的御朱印與交通一次整理。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "明治神宮・桜神宮・乃木神社・松陰神社・金王八幡宮・澀谷氷川神社・駒繋神社｜東京神社7選 御朱印",
-    description: "原宿的森林神社明治神宮、世田谷桜新町的桜神宮、赤坂的乃木神社、供奉吉田松陰的松陰神社，加上「澀谷」地名由來的金王八幡宮與澀谷最古的結緣神社澀谷氷川神社，以及源賴朝在松樹下繫馬祈願的駒繋神社。免費參拜，御朱印與交通一次整理。",
+    title: "明治神宮御朱印・開門時間｜東京神社推薦7選✅實訪",
+    description: "明治神宮的御朱印在哪拿、幾點開門⛩️ 加上東京7間神社的交通整理",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "明治神宮・桜神宮・乃木神社等｜東京神社7選",
-    description: "原宿的森林神社＋桜新町的月替御朱印＋乃木坂的紅鳥居＋松陰神社＋澀谷的金王八幡宮・澀谷氷川神社＋世田谷下馬的駒繋神社⛩️",
+    title: "明治神宮御朱印・開門時間｜東京神社推薦7選✅實訪",
+    description: "明治神宮的御朱印在哪拿、幾點開門⛩️ 加上東京7間神社的交通整理",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "明治神宮・桜神宮・乃木神社・松陰神社・金王八幡宮・澀谷氷川神社・駒繋神社｜東京神社7選 御朱印・台灣檜木大鳥居【實際造訪】",
-  description: "關東神社特集。明治神宮（免費參拜、每月開閉門時間、御朱印、酒樽牆、台灣檜木大鳥居）、世田谷桜新町的桜神宮（月替御朱印、櫻花形おみくじ結び所、火渡り神事）、赤坂的乃木神社（乃木坂站旁、赤坂王子稲荷的紅鳥居、馬的御朱印、旧乃木邸）、世田谷若林的松陰神社（吉田松陰的墓所、松下村塾模築、合格祈願御守），以及澀谷的金王八幡宮（「澀谷」地名由來、春日局奉納的社殿、金王桜）與澀谷氷川神社（澀谷最古、結緣、愛心繪馬、金王相撲的相撲場跡），再加上世田谷下馬的駒繋神社（源義家・源賴朝的戰勝祈願傳說、紅色神橋、午年的馬御守）。",
+  headline: "明治神宮御朱印・開門時間｜東京神社推薦7選✅實訪",
+  description: "明治神宮免費參拜，12月6:40〜16:00、1月6:40〜16:20，御朱印在長殿9:00起受理。加上乃木神社、松陰神社、澀谷氷川神社等，東京7間神社的御朱印與交通一次整理。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-10-16T00:00:00+09:00",
-  dateModified: "2026-12-02T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -64,7 +64,7 @@ const breadcrumbJsonLd = {
   "@type": "BreadcrumbList",
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "首頁", item: "https://www.japantrippicks.com" },
-    { "@type": "ListItem", position: 2, name: "東京神社7選｜明治神宮・桜神宮・乃木神社・松陰神社・金王八幡宮・澀谷氷川神社・駒繋神社", item: PAGE_URL },
+    { "@type": "ListItem", position: 2, name: "明治神宮・東京神社7選", item: PAGE_URL },
   ],
 };
 
@@ -239,7 +239,7 @@ export default function MeijiJinguPage() {
         <div className="max-w-2xl xl:max-w-[920px] mx-auto px-4 h-14 flex items-center gap-3">
           <Link href="/" className="text-stone-500 hover:text-stone-800 text-sm">← 返回</Link>
           <span className="text-stone-300">|</span>
-          <span className="text-sm font-semibold text-stone-700 truncate">東京神社7選｜明治神宮・桜神宮・乃木神社・松陰神社・金王八幡宮・澀谷氷川神社・駒繋神社</span>
+          <span className="text-sm font-semibold text-stone-700 truncate">明治神宮・東京神社7選</span>
         </div>
       </header>
 
@@ -254,9 +254,41 @@ export default function MeijiJinguPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          東京神社7選｜明治神宮・桜神宮・乃木神社・松陰神社・金王八幡宮・澀谷氷川神社・駒繋神社<br />台灣檜木大鳥居・月替御朱印・紅鳥居・吉田松陰・結緣・源賴朝繫馬⛩️
+          明治神宮御朱印・開門時間｜<br />東京神社推薦7選⛩️
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-02</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>明治神宮免費參拜</strong>，<strong>御朱印在神樂殿前的「長殿」</strong>，9:00開始受理。傍晚就關門，要早點去👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🆓 門票</span>
+              <span className="text-right">免費</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕖 12月</span>
+              <span className="text-right">6:40〜16:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕖 1月</span>
+              <span className="text-right">6:40〜16:20</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📿 御朱印</span>
+              <span className="text-right">9:00〜關門</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 交通</span>
+              <span className="text-right">JR原宿站旁・入口到本殿約10分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">⏱️ 參觀時間</span>
+              <span className="text-right">約1小時</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月官網資訊，開門時間每個月不同（下面有整年的表）。跨年和新年的時間不一樣，出發前請看官網。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -665,7 +697,7 @@ export default function MeijiJinguPage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都世田谷區若林4-35-1</p>
               <p className="text-xs text-stone-600 ib ib-train">東急世田谷線「松陰神社前」站 沿松陰神社通商店街往北 徒步約3分（澀谷搭田園都市線到三軒茶屋，轉世田谷線3站）</p>
-              <p className="text-xs text-stone-600 ib ib-clock">開門 7:00〜17:00／御守授與所 9:00〜17:00（社務所休息日除外）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">開門 7:00〜17:00／御守授與所 9:00〜17:00（社務所休息日除外）／12月31日整夜開放、1月1日到18:00</p>
               <p className="text-xs text-stone-600 ib ib-yen">參拜免費（合格祈願御守・勉學祈願御守1,000日圓，松陰神社御守500日圓起）</p>
               <p className="text-xs text-stone-600">🏠 松下村塾（模築）：只有週六日・國定假日9:00〜16:00打開雨戶，可以看到裡面（風雨時不開）</p>
               <p className="text-xs text-stone-600">⏱️ 建議預留約30〜40分（參拜＋墓所＋松下村塾＋御朱印）</p>

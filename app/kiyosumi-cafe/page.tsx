@@ -12,9 +12,9 @@ const PAGE_URL = "https://www.japantrippicks.com/kiyosumi-cafe";
 const OG_IMAGE = "/kiyosumi-cafe/iki-1.jpg";
 
 export const metadata: Metadata = {
-  title: "清澄白河咖啡廳2選｜B²・iki Roastery✅實訪",
+  title: "清澄白河咖啡廳2選｜iki Roastery早餐・B²麵包店✅實訪",
   description:
-    "日本首間「麵包工廠＋咖啡烘焙廠」一體的 B²，以及隅田川旁倉庫改建的紐西蘭風咖啡廳 iki Roastery & Eatery。附交通、營業時間、必吃麵包與價格。",
+    "清澄白河早餐・早午餐推薦：iki Roastery & Eatery平日8:00開門、全席可帶寵物；B²是麵包工廠＋咖啡烘焙廠，9:00開門、麵包¥300起。附交通、公休日與預算。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "清澄白河咖啡廳推薦2選｜B² ＆ iki Roastery・東京咖啡聖地",
-    description: "麵包工廠×咖啡烘焙廠的 B²，隅田川旁倉庫改建的 iki Roastery，清澄白河必去2間。",
+    title: "清澄白河咖啡廳2選｜iki Roastery早餐・B²麵包店✅實訪",
+    description: "清澄白河早餐☕ 早上8點開的iki Roastery和麵包¥300起的B²",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "清澄白河咖啡廳推薦2選｜B² ＆ iki Roastery",
-    description: "東京咖啡聖地清澄白河，麵包×自家烘焙咖啡的2間必去名店☕",
+    title: "清澄白河咖啡廳2選｜iki Roastery早餐・B²麵包店✅實訪",
+    description: "清澄白河早餐☕ 早上8點開的iki Roastery和麵包¥300起的B²",
     images: [OG_IMAGE],
   },
 };
@@ -47,15 +47,15 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "清澄白河咖啡廳推薦2選｜B² ＆ iki Roastery・東京咖啡聖地【實際造訪】",
+  headline: "清澄白河咖啡廳2選｜iki Roastery早餐・B²麵包店✅實訪",
   description:
-    "清澄白河必去咖啡廳「B²（B Squared）」與「iki Roastery & Eatery」完整介紹，附交通、營業時間與必點推薦。",
+    "清澄白河早餐・早午餐推薦：iki Roastery & Eatery平日8:00開門、全席可帶寵物；B²是麵包工廠＋咖啡烘焙廠，9:00開門、麵包¥300起。附交通、公休日與預算。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-31T00:00:00+09:00",
-  dateModified: "2026-07-31T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -206,9 +206,41 @@ export default function KiyosumiCafePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          清澄白河咖啡廳推薦2選｜B² ＆<br />iki Roastery・東京咖啡聖地☕
+          清澄白河咖啡廳2選｜<br />iki Roastery早餐・B²☕
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-07-31</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">在<strong>清澄白河想吃早餐或早午餐</strong>，這2間<strong>早上就開門</strong>👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">☕ iki Roastery</span>
+              <span className="text-right">8:00〜17:00（週末〜18:00）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　公休</span>
+              <span className="text-right">週三</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥐 B²</span>
+              <span className="text-right">9:00〜18:00（最後點餐17:30）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　麵包</span>
+              <span className="text-right">¥300〜¥500</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚇 交通</span>
+              <span className="text-right">清澄白河站 約5分／約10分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💴 預算</span>
+              <span className="text-right">一人約¥1,000〜¥2,000</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ iki的公休日各網站寫法不同，週三要去的話先看官方IG。週末中午常常要排隊，建議早一點去。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">

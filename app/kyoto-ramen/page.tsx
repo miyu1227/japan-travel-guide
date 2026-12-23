@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/kyoto-ramen";
 const OG_IMAGE = "/kyoto-ramen/mita-1.jpg";
 
 export const metadata: Metadata = {
-  title: "三田製麵所 京都四條烏丸｜小盛到大盛同價沾麵✅實吃",
+  title: "京都沾麵・拉麵推薦｜四條站1分三田製麵所 菜單價格✅實吃",
   description:
-    "京都拉麵・沾麵：四條站4號出口1分的三田製麵所，沾麵¥960起、200g到500g同價，早上9點開到22:30。附菜單價格、麵量、刷卡與點餐方式。",
+    "京都市區的沾麵推薦：三田製麵所 京都四條烏丸店，沾麵¥960起、200g到500g同價。四條站4號出口1分，9:00〜22:30，附菜單價格、麵量、點餐方式與年末年始時間。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "三田製麵所 京都四條烏丸｜小盛到大盛同價沾麵",
-    description: "四條站1分的沾麵專門店，沾麵¥960起、200g〜500g同價。附菜單價格、營業時間與點餐方式。",
+    title: "京都沾麵・拉麵推薦｜四條站1分三田製麵所 菜單價格✅實吃",
+    description: "京都四條站1分的沾麵🍜 ¥960起、麵量200g〜500g同價",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "三田製麵所 京都四條烏丸｜小盛到大盛同價沾麵",
-    description: "京都四條站1分的沾麵專門店，沾麵¥960起、麵量200g〜500g同價🍜",
+    title: "京都沾麵・拉麵推薦｜四條站1分三田製麵所 菜單價格✅實吃",
+    description: "京都四條站1分的沾麵🍜 ¥960起、麵量200g〜500g同價",
     images: [OG_IMAGE],
   },
 };
@@ -48,15 +48,15 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "三田製麵所 京都四條烏丸｜小盛到大盛同價沾麵✅實吃",
+  headline: "京都沾麵・拉麵推薦｜四條站1分三田製麵所 菜單價格✅實吃",
   description:
-    "京都拉麵・沾麵推薦。四條烏丸的沾麵專門店「三田製麵所 京都四條烏丸店」：菜單價格、麵量200g〜500g同價、營業時間、交通、付款與點餐方式。",
+    "京都市區的沾麵推薦：三田製麵所 京都四條烏丸店，沾麵¥960起、200g到500g同價。四條站4號出口1分，9:00〜22:30，附菜單價格、麵量、點餐方式與年末年始時間。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-12-10T00:00:00+09:00",
-  dateModified: "2026-12-10T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -139,7 +139,7 @@ const faqs = [
   },
   {
     q: "營業時間和交通？",
-    a: "官網寫每天09:00〜22:30（L.O. 22:00），年底年初時間會調整。地下鐵烏丸線「四條」站4號出口走1分鐘，阪急京都線「烏丸」站走約3分鐘。",
+    a: "官網寫每天09:00〜22:30（L.O. 22:00）。2026-27年末年始是12月31日9:00〜15:30、1月1日12:00〜21:00，1月2日起照常。地下鐵烏丸線「四條」站4號出口走1分鐘，阪急京都線「烏丸」站走約3分鐘。",
   },
   {
     q: "京都拉麵是什麼口味？",
@@ -189,9 +189,41 @@ export default function KyotoRamenArticle() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          三田製麵所 京都四條烏丸店｜<br />小盛到大盛同價的京都沾麵🍜
+          京都沾麵・拉麵推薦｜<br />三田製麵所 四條烏丸店🍜
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-10（價格為2026年12月店門口菜單）</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23（價格為2026年12月店門口菜單）</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">在京都市區想吃<strong>濃厚的沾麵（つけ麺）</strong>，<strong>四條站走1分鐘的三田製麵所</strong>很方便，早上9點就開👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍜 沾麵</span>
+              <span className="text-right">¥960（200g〜500g同價）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🔥 特濃沾麵</span>
+              <span className="text-right">¥1,110</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥩 全部加料</span>
+              <span className="text-right">¥1,370</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕘 營業</span>
+              <span className="text-right">9:00〜22:30（最後點餐22:00）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚇 交通</span>
+              <span className="text-right">地下鐵四條站4號出口 1分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎍 年末年始</span>
+              <span className="text-right">12/31〜15:30・1/1 12:00〜21:00</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 價格是2026年12月店門口的菜單，年末年始時間來自官網。1/2起照常營業。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">

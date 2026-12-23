@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/kobe-cafe";
 const OG_IMAGE = "/kobe-cafe/caffarel-3.jpg";
 
 export const metadata: Metadata = {
-  title: "神戶咖啡廳5選｜教堂咖啡・巧克力老店・百年水果店✅實訪",
+  title: "神戶咖啡廳推薦5選｜教堂咖啡・北野異人館・水果聖代✅實訪",
   description:
-    "三宮・元町走路可到的5間：教堂改建的フロインドリーブ、北野異人館咖啡、熊熊麵包吃到飽、Caffarel巧克力、1912年創業水果店紅萬的水果三明治與聖代。附交通與公休日。",
+    "神戶咖啡廳推薦5間：教堂改建的フロインドリーブ、早上8點開的北野異人館咖啡、麵包吃到飽、Caffarel巧克力、百年水果店紅萬。附公休日、預算與三宮・元町的走法。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "神戶咖啡廳5選｜教堂咖啡・巧克力老店・百年水果店",
-    description: "教堂咖啡廳・北野異人館咖啡・熊熊麵包吃到飽・義大利巧克力老店・百年水果店紅萬的水果聖代。神戶5間人氣咖啡廳。",
+    title: "神戶咖啡廳推薦5選｜教堂咖啡・北野異人館・水果聖代✅實訪",
+    description: "神戶教堂咖啡廳、北野異人館、麵包吃到飽、百年水果店☕ 附公休日",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "神戶咖啡廳5選｜教堂咖啡・巧克力老店・百年水果店",
-    description: "教堂咖啡廳・異人館咖啡・熊熊麵包吃到飽・義大利巧克力老店・百年水果店紅萬🍓",
+    title: "神戶咖啡廳推薦5選｜教堂咖啡・北野異人館・水果聖代✅實訪",
+    description: "神戶教堂咖啡廳、北野異人館、麵包吃到飽、百年水果店☕ 附公休日",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "神戶咖啡廳5選｜教堂咖啡・巧克力老店・百年水果店✅實訪",
-  description: "神戶必去咖啡廳：教堂改建的フロインドリーブ生田店、北野異人館的パンとエスプレッソと異人館、熊熊主題麵包吃到飽的ケーニヒスクローネ くまポチ邸、義大利巧克力老店Caffarel 神戶北野本店，以及1912年創業的水果店紅萬（Beniman）神戶元町店。",
+  headline: "神戶咖啡廳推薦5選｜教堂咖啡・北野異人館・水果聖代✅實訪",
+  description: "神戶咖啡廳推薦5間：教堂改建的フロインドリーブ、早上8點開的北野異人館咖啡、麵包吃到飽、Caffarel巧克力、百年水果店紅萬。附公休日、預算與三宮・元町的走法。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-12-10T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -83,8 +83,8 @@ const relatedLinks = [
 const faqItems = [
   { q: "神戶咖啡廳推薦哪幾間？", a: "實際走訪推薦5間：生田神社旁教堂改建的德式麵包老店フロインドリーブ、北野異人館的パンとエスプレッソと異人館、麵包吃到飽的くまポチ邸、巧克力老店Caffarel神戶北野本店，以及元町的百年水果店紅萬（Beniman）。前4間在三宮・北野一帶，紅萬在元町站南邊，可以串成一天。" },
   { q: "紅萬（Beniman／ベニマン）是什麼店？", a: "1912年（大正元年）創業的送禮用高級水果專賣店，1983年在神戶開了第一間水果甜點店（Fruit Parlour）。店內可以吃到水果三明治、季節限定水果聖代、鬆餅，也能買水果與無添加的自家製果醬。" },
-  { q: "需要排隊嗎？", a: "フロインドリーブ的熱門時段常要排隊，くまポチ邸平日開店前就有人排。四間都建議平日上午造訪。" },
-  { q: "四間怎麼串成一天？", a: "三宮→生田神社→フロインドリーブ→托爾街的Caffarel→北野異人館街，這條路線走起來剛剛好。" },
+  { q: "需要排隊嗎？", a: "フロインドリーブ的熱門時段常要排隊，くまポチ邸平日開店前就有人排。5間都建議平日上午造訪。" },
+  { q: "這幾間怎麼串成一天？", a: "三宮→生田神社→フロインドリーブ→托爾街的Caffarel→北野異人館街，這條路線走起來剛剛好。紅萬在元町站南邊，可以排在最後。" },
   { q: "公休日是哪天？", a: "フロインドリーブ生田店週三休、Caffarel 神戶北野本店週二休（L.O. 17:00）、紅萬 神戶元町店週一・週四休（遇國定假日照常營業）。出發前以官網為準。" },
   { q: "預算大概多少？", a: "每人約¥1,200〜¥2,500。くまポチ邸的主餐約¥2,310起，含麵包吃到飽與迷你甜點。" },
   { q: "可以順便買什麼伴手禮（手信）？", a: "フロインドリーブ生田店的樓下就是烘焙坊，可以買到德式餅乾（曲奇）當伴手禮。Caffarel 神戶北野本店的貓咪造型巧克力做得很可愛，送人幾乎不會失手；杜林名產「Bicerin」則是巧克力、濃縮咖啡與牛奶分三層的熱飲，適合在店裡喝。" },
@@ -126,9 +126,41 @@ export default function KobeCafePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          神戶咖啡廳5選｜三宮・北野・元町的<br />教堂咖啡、巧克力老店＆百年水果店☕
+          神戶咖啡廳推薦5選｜<br />教堂咖啡・異人館・聖代☕
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-10</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">神戶最有名的<strong>教堂咖啡廳是フロインドリーブ生田店</strong>。5間都在<strong>三宮・北野・元町</strong>，先看公休日再排👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">⛪ フロインドリーブ</span>
+              <span className="text-right">教堂改建・週三休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🏠 北野異人館咖啡</span>
+              <span className="text-right">8:00〜18:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🐻 くまポチ邸</span>
+              <span className="text-right">麵包吃到飽・約¥2,310〜</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍫 Caffarel</span>
+              <span className="text-right">11:00〜18:00・週二休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍓 紅萬</span>
+              <span className="text-right">11:00〜18:00・週一、四休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💴 預算</span>
+              <span className="text-right">一人約¥1,200〜¥2,500</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月確認。Caffarel在12/29〜1/3休息。其他店的年末年始時間，出發前請看各店公告。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -304,7 +336,7 @@ export default function KobeCafePage() {
               <p className="text-xs text-stone-600 ib ib-pin">兵庫縣神戶市中央區北野町2-15-12</p>
               <MapButton name="パンとエスプレッソと異人館" address="兵庫縣神戶市中央區北野町2-15-12" />
               <p className="text-xs text-stone-600 ib ib-train">各線「三宮」駅 徒歩約15分／新神戶駅 徒歩約10分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">10:00〜18:00（依官網為準）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">週一〜四 8:00〜18:00／週五〜日・假日 8:00〜21:00（晚餐只接受預約，沒預約18:00打烊）</p>
               <p className="text-xs text-stone-600 ib ib-yen">¥1,200〜¥2,000 / 人</p>
             </div>
 
@@ -438,7 +470,7 @@ export default function KobeCafePage() {
               <p className="text-xs text-stone-600 ib ib-pin">兵庫縣神戶市中央區山本通3-7-29 神戸トアロードビル1F</p>
               <MapButton name="Caffarel 神戶北野本店" address="兵庫縣神戶市中央區山本通3-7-29 神戸トアロードビル1F" />
               <p className="text-xs text-stone-600 ib ib-train">地下鐵西神・山手線「三宮」駅 徒歩約8分／JR・阪神「元町」駅 徒歩約12分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">11:00〜18:00（L.O. 17:00）／週二公休</p>
+              <p className="text-xs text-stone-600 ib ib-clock">11:00〜18:00（L.O. 17:00）／週二公休／2026-27年末年始：12/29〜1/3休</p>
               <p className="text-xs text-stone-600 ib ib-yen">甜點盤約¥1,700〜、飲品約¥900〜（價格以店頭菜單為準）</p>
             </div>
 
@@ -540,7 +572,7 @@ export default function KobeCafePage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">神戶咖啡散步小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 前四間都是人氣店，建議<strong>平日上午</strong>造訪比較不用排隊</li>
+            <li>✅ 每一間都是人氣店，建議<strong>平日上午</strong>造訪比較不用排隊</li>
             <li>✅ 紅萬在元町站南邊，逛完元町商店街・南京町（中華街）走過去剛好，適合當下午茶🍓</li>
             <li>✅ 三宮→生田神社→フロインドリーブ→托爾街的Caffarel→北野異人館街，路線剛剛好可以串成散步行程</li>
             <li>✅ くまポチ邸的麵包吃到飽建議空腹前往，開店前就會排隊要有心理準備🥐</li>

@@ -12,9 +12,9 @@ const PAGE_URL = "https://www.japantrippicks.com/shibuya-cafe";
 const OG_IMAGE = "/shibuya-cafe/recoco-1.jpg";
 
 export const metadata: Metadata = {
-  title: "RECOCO黑膠咖啡＆歐舒丹咖啡廳｜澀谷咖啡廳2選✅實訪",
+  title: "澀谷咖啡廳2選｜RECOCO黑膠咖啡價格・歐舒丹咖啡廳✅實訪",
   description:
-    "澀谷駅走3分的歐舒丹咖啡廳（L'OCCITANE CAFÉ），輕食¥1,880、甜點盤¥1,780；加上約300張唱片聽到飽的黑膠咖啡RECOCO。附交通・營業時間・付款方式。",
+    "澀谷RECOCO黑膠咖啡：入場費一般平日¥1,320、假日¥1,650（LINE會員便宜¥220），另點1杯飲料，11:00〜21:00。加上站前開到23點的歐舒丹咖啡廳，附菜單價格與交通。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "RECOCO黑膠咖啡＆歐舒丹咖啡廳｜澀谷咖啡廳推薦2選",
-    description: "澀谷站前3分的歐舒丹咖啡廳，加上可親手試聽黑膠唱片的RECOCO。附交通・菜單・營業時間。",
+    title: "澀谷咖啡廳2選｜RECOCO黑膠咖啡價格・歐舒丹咖啡廳✅實訪",
+    description: "澀谷RECOCO黑膠咖啡🎵 入場費平日¥1,320＋1杯飲料，加上歐舒丹咖啡廳",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "RECOCO黑膠咖啡＆歐舒丹咖啡廳｜澀谷咖啡廳推薦2選",
-    description: "澀谷站前3分的歐舒丹咖啡廳 L'OCCITANE CAFÉ，加上約300張唱片聽到飽的黑膠咖啡RECOCO☕",
+    title: "澀谷咖啡廳2選｜RECOCO黑膠咖啡價格・歐舒丹咖啡廳✅實訪",
+    description: "澀谷RECOCO黑膠咖啡🎵 入場費平日¥1,320＋1杯飲料，加上歐舒丹咖啡廳",
     images: [OG_IMAGE],
   },
 };
@@ -47,14 +47,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "澀谷咖啡廳推薦2選｜RECOCO 黑膠唱片咖啡＆歐舒丹咖啡廳 L'OCCITANE CAFÉ【實際造訪】",
-  description: "澀谷必去特色咖啡廳2間：可親手試聽黑膠唱片的「RECOCO（レココ）渋谷」，與澀谷站前的歐舒丹咖啡廳「ロクシタンカフェ SHIBUYA TOKYO」。",
+  headline: "澀谷咖啡廳2選｜RECOCO黑膠咖啡價格・歐舒丹咖啡廳✅實訪",
+  description: "澀谷RECOCO黑膠咖啡：入場費一般平日¥1,320、假日¥1,650（LINE會員便宜¥220），另點1杯飲料，11:00〜21:00。加上站前開到23點的歐舒丹咖啡廳，附菜單價格與交通。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-17T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -114,9 +114,41 @@ export default function ShibuyaCafePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          澀谷咖啡廳推薦2選｜RECOCO 黑膠唱片咖啡<br />＆歐舒丹咖啡廳 L&apos;OCCITANE CAFÉ☕
+          澀谷咖啡廳推薦2選｜<br />RECOCO黑膠咖啡・歐舒丹🎵
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-17</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>RECOCO（レココ）</strong>是可以自己放<strong>黑膠唱片</strong>來聽的咖啡廳。要付<strong>入場費，再點1杯飲料</strong>👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎵 RECOCO 平日</span>
+              <span className="text-right">¥1,320／LINE會員¥1,100</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　週末・假日</span>
+              <span className="text-right">¥1,650／LINE會員¥1,430</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥤 飲料</span>
+              <span className="text-right">拿鐵¥790・哈密瓜冰淇淋汽水¥950</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕚 營業</span>
+              <span className="text-right">11:00〜21:00（最後點餐20:30）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎍 年末年始</span>
+              <span className="text-right">12/29〜1/3休・1/4起照常</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🌿 歐舒丹咖啡廳</span>
+              <span className="text-right">10:00〜23:00・輕食¥1,880</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ RECOCO為2026年12月官網資訊，不能訂位、不收現金。歐舒丹的價格以店頭為準。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -207,8 +239,8 @@ export default function ShibuyaCafePage() {
               <p className="text-xs text-stone-600 ib ib-pin">東京都渋谷區渋谷3-1-10 IRIE FIRST PLAZA 1F</p>
               <MapButton name="RECOCO（レココ）渋谷" address="東京都渋谷區渋谷3-1-10 IRIE FIRST PLAZA 1F" />
               <p className="text-xs text-stone-600 ib ib-train">澀谷駅 徒歩約6分（C1出口徒歩約4分）／表參道駅 徒歩約11分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">11:00〜21:00（L.O. 20:30・無定休，年末年始休）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">入場費＋1飲料制（唱片聽到飽方案 平日約¥1,320／假日約¥1,650）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">11:00〜21:00（L.O. 20:30・無定休）／2026-27年末年始：12/29〜1/3休</p>
+              <p className="text-xs text-stone-600 ib ib-yen">入場費＋1飲料制：平日 一般¥1,320・LINE會員¥1,100／週末假日 一般¥1,650・LINE會員¥1,430</p>
             </div>
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
