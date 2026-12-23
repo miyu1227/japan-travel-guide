@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/roppongi-cafe";
 const OG_IMAGE = "/roppongi-cafe/verve-1.jpg";
 
 export const metadata: Metadata = {
-  title: "VERVE COFFEE 六本木｜7點開門的玻璃屋咖啡廳✅實訪",
+  title: "六本木咖啡廳推薦｜VERVE COFFEE 7點開門的玻璃屋✅實訪",
   description:
-    "六本木站3號出口徒步約6分的VERVE COFFEE ROASTERS。加州聖塔克魯茲的精品咖啡，兩層樓玻璃屋＋露台座，7:00〜21:00、可刷卡。附手沖豆單與交通。",
+    "六本木咖啡推薦：加州精品咖啡VERVE COFFEE ROASTERS，每天7:00〜21:00、一人約¥1,000〜2,000。六本木站3號出口約6分，兩層樓玻璃屋＋露台座，有Wi-Fi與插座、可刷卡。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "VERVE COFFEE ROASTERS 六本木｜兩層樓玻璃屋的加州精品咖啡",
-    description: "六本木站徒步約6分。整棟落地玻璃、露台座、現點現沖的手沖咖啡，早上7點就開門。",
+    title: "六本木咖啡廳推薦｜VERVE COFFEE 7點開門的玻璃屋✅實訪",
+    description: "六本木早上7點就開門的VERVE COFFEE☕ 兩層樓玻璃屋＋露台座",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "VERVE COFFEE 六本木｜7點開門的玻璃屋咖啡廳",
-    description: "加州聖塔克魯茲的精品咖啡・兩層樓玻璃屋＋露台座☕",
+    title: "六本木咖啡廳推薦｜VERVE COFFEE 7點開門的玻璃屋✅實訪",
+    description: "六本木早上7點就開門的VERVE COFFEE☕ 兩層樓玻璃屋＋露台座",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "VERVE COFFEE ROASTERS 六本木｜兩層樓玻璃屋・手沖咖啡與磅蛋糕【實際造訪】",
-  description: "VERVE COFFEE ROASTERS 六本木店完整介紹。兩層樓的玻璃屋、露台座、手沖豆單、營業時間、付款方式與交通。",
+  headline: "六本木咖啡廳推薦｜VERVE COFFEE 7點開門的玻璃屋✅實訪",
+  description: "六本木咖啡推薦：加州精品咖啡VERVE COFFEE ROASTERS，每天7:00〜21:00、一人約¥1,000〜2,000。六本木站3號出口約6分，兩層樓玻璃屋＋露台座，有Wi-Fi與插座、可刷卡。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-10-02T00:00:00+09:00",
-  dateModified: "2026-10-02T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -141,9 +141,41 @@ export default function RoppongiCafePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          VERVE COFFEE ROASTERS 六本木<br />兩層樓玻璃屋・早上7點開門的加州咖啡☕
+          六本木咖啡廳推薦｜<br />VERVE COFFEE 7點開門☕
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-10-02</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">六本木想找<strong>早上就開、可以坐下來的咖啡廳</strong>，推薦<strong>VERVE COFFEE ROASTERS 六本木</strong>👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕖 營業</span>
+              <span className="text-right">每天 7:00〜21:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💴 預算</span>
+              <span className="text-right">一人約¥1,000〜¥2,000</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚇 交通</span>
+              <span className="text-right">六本木站3號出口 約6分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🪑 座位</span>
+              <span className="text-right">1樓・2樓＋露台座</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📶 設備</span>
+              <span className="text-right">Wi-Fi・插座・可刷卡</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📅 訂位</span>
+              <span className="text-right">不接受・先點餐再入座</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 營業時間為2026年12月官網資訊。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">

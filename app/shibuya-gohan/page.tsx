@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/shibuya-gohan";
 const OG_IMAGE = "/shibuya-gohan/soupstock-1.jpg";
 
 export const metadata: Metadata = {
-  title: "Soup Stock Tokyo是什麼？澀谷站直結湯專賣店✅實吃",
+  title: "Soup Stock Tokyo菜單價格｜澀谷站直結・點餐方法✅實吃",
   description:
-    "澀谷Mark City 4樓、京王井之頭線直結的Soup Stock Tokyo。早上8點開到晚上10點，一個人也能好好吃一餐。附交通・營業時間・當週湯單與素食標示。",
+    "Soup Stock Tokyo是日本的湯專賣店：兩種湯的套餐¥1,330起、咖哩＋湯¥1,470起、單點湯¥650起。澀谷Mark City店8:00〜22:00，附菜單、點餐方法與素食標示。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Soup Stock Tokyo是什麼？澀谷站直結的湯專賣店",
-    description: "澀谷Mark City 4樓、京王井之頭線直結。早8點〜晚10點，一個人也能好好吃一餐的日本湯專賣店🍲",
+    title: "Soup Stock Tokyo菜單價格｜澀谷站直結・點餐方法✅實吃",
+    description: "日本湯專賣店Soup Stock Tokyo🍲 套餐¥1,330起，澀谷站直結、早上8點開門",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Soup Stock Tokyo是什麼？澀谷站直結的湯專賣店",
-    description: "澀谷Mark City 4樓・京王井之頭線直結。早8點開門，一個人也自在的一餐🍲",
+    title: "Soup Stock Tokyo菜單價格｜澀谷站直結・點餐方法✅實吃",
+    description: "日本湯專賣店Soup Stock Tokyo🍲 套餐¥1,330起，澀谷站直結、早上8點開門",
     images: [OG_IMAGE],
   },
 };
@@ -49,15 +49,15 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "Soup Stock Tokyo 澀谷Mark City店｜澀谷站直結的湯專賣店【實際造訪】",
+  headline: "Soup Stock Tokyo菜單價格｜澀谷站直結・點餐方法✅實吃",
   description:
-    "澀谷美食：京王井之頭線「澀谷」駅直結、Mark City East 4樓的Soup Stock Tokyo（スープストックトーキョー）。營業到晚上10點，一個人也能好好吃一餐。",
+    "Soup Stock Tokyo是日本的湯專賣店：兩種湯的套餐¥1,330起、咖哩＋湯¥1,470起、單點湯¥650起。澀谷Mark City店8:00〜22:00，附菜單、點餐方法與素食標示。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-09-17T00:00:00+09:00",
-  dateModified: "2026-09-17T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -77,16 +77,15 @@ const soupstockPhotos = [
 // この店舗で出している（＝公式サイトが店舗ページに出している）スープ。毎週入れ替わる。
 const soupMenu = [
   { jp: "オマール海老のビスク", zh: "龍蝦濃湯", note: "招牌" },
-  { jp: "東京ボルシチ", zh: "東京羅宋湯", note: "招牌" },
-  { jp: "冷たいごま豆乳坦々スープ", zh: "冷芝麻豆乳擔擔湯", note: "限量" },
-  { jp: "イタリア産粗ごしトマトの冷たいクリームポタージュ", zh: "義大利番茄冷濃湯", note: "" },
-  { jp: "地中海風帆立のブイヤベースカレー", zh: "地中海風干貝馬賽魚湯咖哩", note: "" },
-  { jp: "ミネストローネ", zh: "義式蔬菜湯", note: "素食・無麩質" },
-  { jp: "北海道産かぼちゃのスープ", zh: "北海道南瓜湯", note: "" },
-  { jp: "オニオンスープ", zh: "洋蔥湯", note: "" },
-  { jp: "焼き鯛出汁の和風スープ", zh: "烤鯛魚高湯和風湯", note: "" },
-  { jp: "7種の野菜の辛くないマイルドカレー", zh: "7種蔬菜的不辣咖哩", note: "不辣" },
-  { jp: "カシューナッツのホッダ", zh: "腰果椰奶咖哩（斯里蘭卡風）", note: "" },
+  { jp: "温野菜とチーズのブラウンシチュー", zh: "溫蔬菜起司燉菜", note: "" },
+  { jp: "ほうれん草とサルシッチャのポテトチャウダー", zh: "菠菜香腸馬鈴薯巧達湯", note: "" },
+  { jp: "緑の野菜のミネストローネ", zh: "綠色蔬菜義式湯", note: "" },
+  { jp: "とうもろこしとさつま芋のスープ", zh: "玉米地瓜湯", note: "" },
+  { jp: "イタリア産完熟トマトのクリームポタージュ", zh: "義大利番茄奶油濃湯", note: "" },
+  { jp: "台湾風 豚肉と白菜のスープ", zh: "台灣風豬肉白菜湯", note: "" },
+  { jp: "北インド風バターチキンカレー", zh: "北印度風奶油雞咖哩", note: "11點起" },
+  { jp: "サンバール（南インド風野菜のカレー）", zh: "南印度風蔬菜咖哩", note: "" },
+  { jp: "無花果チャツネのキーマカレー", zh: "無花果絞肉咖哩", note: "" },
 ];
 
 const relatedLinks = [
@@ -103,11 +102,11 @@ const faqItems = [
   },
   {
     q: "澀谷店在哪裡？從車站要走多久？",
-    a: "在澀谷Mark City（渋谷マークシティ）East的4樓，地址是渋谷區道玄坂1-12-1。京王井之頭線「澀谷」駅直結，不用出到室外；從JR・東京Metro的澀谷駅走過去也很近，下雨天特別好用。",
+    a: "在澀谷Mark City（渋谷マークシティ）East的4樓，地址是渋谷區道玄坂1-12-5。京王井之頭線「澀谷」駅直結，不用出到室外；從JR・東京Metro的澀谷駅走過去也很近，下雨天特別好用。",
   },
   {
-    q: "幾點開？一個人可以吃嗎？",
-    a: "早上8:00開到22:00（最後點餐21:30），公休日跟著澀谷Mark City的休館日。店內以吧台與小桌為主，很多日本人是一個人來吃，單獨進去完全不會尷尬。想避開人潮就避開12〜13點的午餐尖峰。",
+    q: "Soup Stock Tokyo 價格多少？怎麼點？",
+    a: "兩種湯的套餐¥1,330起、咖哩＋湯的套餐¥1,470起，單點湯是S¥650、R¥850、L¥1,050。先選套餐或單點，再選湯，最後選飯或麵包，飲料加¥260起。澀谷店早上8:00開到22:00（最後點餐21:30），公休日跟著澀谷Mark City的休館日。店內以吧台與小桌為主，很多日本人是一個人來吃，單獨進去完全不會尷尬。想避開人潮就避開12〜13點的午餐尖峰。",
   },
   {
     q: "有素食（vegetarian）或無麩質的湯嗎？",
@@ -149,9 +148,41 @@ export default function ShibuyaGohanPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          Soup Stock Tokyo 澀谷Mark City店<br />澀谷站直結・一個人也自在的湯專賣店🍲
+          Soup Stock Tokyo 菜單價格<br />澀谷站直結的日本湯專賣店🍲
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-17</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>Soup Stock Tokyo</strong>是日本的<strong>湯專賣店</strong>，選好湯、再配飯或麵包就是一餐👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍲 兩種湯的套餐</span>
+              <span className="text-right">¥1,330〜</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍛 咖哩＋湯的套餐</span>
+              <span className="text-right">¥1,470〜</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥣 單點湯</span>
+              <span className="text-right">S¥650／R¥850／L¥1,050</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍚 單點飯・麵包</span>
+              <span className="text-right">¥320〜¥370</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥤 套餐加飲料</span>
+              <span className="text-right">＋¥260〜</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕗 澀谷店</span>
+              <span className="text-right">8:00〜22:00（最後點餐21:30）</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月官網的價格，部分分店不同。湯每週換，澀谷店這週有哪些湯在下面。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -238,7 +269,7 @@ export default function ShibuyaGohanPage() {
 
             {/* 当店のスープ */}
             <div className="bg-amber-50 border border-amber-100 rounded-xl px-4 py-3 mb-3">
-              <p className="text-xs font-bold text-amber-700 mb-2">🍲 這間店會出現的湯（官網公布・每週更換）</p>
+              <p className="text-xs font-bold text-amber-700 mb-2">🍲 這間店的湯（官網2026年12月23日公布・每週更換）</p>
               <ul className="text-xs text-stone-600 space-y-1.5">
                 {soupMenu.map((s) => (
                   <li key={s.jp}>
@@ -255,11 +286,11 @@ export default function ShibuyaGohanPage() {
 
             <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
-              <p className="text-xs text-stone-600 ib ib-pin">東京都渋谷區道玄坂1-12-1 澀谷Mark City East 4F</p>
-              <MapButton name="Soup Stock Tokyo 澀谷Mark City店" address="東京都渋谷區道玄坂1-12-1 澀谷Mark City East 4F" />
+              <p className="text-xs text-stone-600 ib ib-pin">東京都渋谷區道玄坂1-12-5 澀谷Mark City East 4F</p>
+              <MapButton name="Soup Stock Tokyo 澀谷Mark City店" address="東京都渋谷區道玄坂1-12-5 澀谷Mark City East 4F" />
               <p className="text-xs text-stone-600 ib ib-train">京王井之頭線「澀谷」駅直結／JR・東京Metro「澀谷」駅</p>
               <p className="text-xs text-stone-600 ib ib-clock">08:00〜22:00（最後點餐 21:30）／公休：澀谷Mark City休館日</p>
-              <p className="text-xs text-stone-600 ib ib-yen">湯＋飯（或麵包）＋飲料的套餐制，價格依湯的種類而不同（以店頭與手機點餐畫面為準）</p>
+              <p className="text-xs text-stone-600 ib ib-yen">兩種湯的套餐¥1,330〜／咖哩＋湯¥1,470〜／單點湯¥650〜¥1,050／兒童餐¥750〜（部分分店不同，以店頭為準）</p>
               <p className="text-xs text-stone-600">📱 可手機點餐（內用・外帶）・有免費Wi-Fi・有兒童椅與兒童餐・免費提供嬰兒副食品</p>
               <p className="text-xs text-stone-600">📞 03-6455-1788</p>
             </div>

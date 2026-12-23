@@ -16,9 +16,9 @@ const PAGE_URL = "https://www.japantrippicks.com/rokko-arima";
 const OG_IMAGE = "/rokko-arima/rokko-1.jpg";
 
 export const metadata: Metadata = {
-  title: "六甲山健行推薦｜神戶登山＆有馬溫泉一日遊【實際造訪】",
+  title: "六甲山＆有馬溫泉一日遊｜登山路線、纜車票價✅實際走過",
   description:
-    "從御影出發登頂六甲山，下山搭纜車到有馬溫泉泡湯，最後品嚐「arima gelateria Stagione」義式冰淇淋。附登山路線・交通・推薦店家。",
+    "六甲山登山＋有馬溫泉一日遊：御影出發約3〜4小時登頂，搭六甲有馬纜車12分（單程¥1,400）到溫泉街。附纜車時間、金之湯¥650起，以及不登山的走法。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -31,8 +31,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "六甲山健行推薦｜神戶登山＆有馬溫泉一日遊",
-    description: "六甲山登山＋有馬溫泉＋人氣ジェラート！關西自然＆溫泉一日遊指南。",
+    title: "六甲山＆有馬溫泉一日遊｜登山路線、纜車票價✅實際走過",
+    description: "六甲山登山＋有馬溫泉一日遊♨️ 纜車單程¥1,400、金之湯平日¥650",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -42,8 +42,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "六甲山健行推薦｜神戶登山＆有馬溫泉一日遊",
-    description: "六甲山登山＋有馬溫泉＋人氣ジェラート🏔️♨️🍦",
+    title: "六甲山＆有馬溫泉一日遊｜登山路線、纜車票價✅實際走過",
+    description: "六甲山登山＋有馬溫泉一日遊♨️ 纜車單程¥1,400、金之湯平日¥650",
     images: [OG_IMAGE],
   },
 };
@@ -51,14 +51,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "六甲山健行推薦｜神戶登山＆有馬溫泉一日遊【實際造訪】",
-  description: "神戶六甲山健行完全指南。登山＋有馬溫泉＋人氣ジェラート。",
+  headline: "六甲山＆有馬溫泉一日遊｜登山路線、纜車票價✅實際走過",
+  description: "六甲山登山＋有馬溫泉一日遊：御影出發約3〜4小時登頂，搭六甲有馬纜車12分（單程¥1,400）到溫泉街。附纜車時間、金之湯¥650起，以及不登山的走法。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-07-21T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -82,7 +82,9 @@ const relatedLinks = [
 ];
 
 const faqs = [
-  { q: "一定要爬山嗎？", a: "不一定。文章走的是從御影登頂的路線，但也可以直接搭纜車上山，下山同樣能接到有馬溫泉。" },
+  { q: "不爬山的話怎麼去？", a: "從阪急「六甲」站搭神戶市巴士16號到六甲纜車（六甲ケーブル）下站，搭約10分上山，再換六甲山上巴士約13分，到六甲有馬纜車（ロープウェー）的山頂站，搭12分就到有馬溫泉。" },
+  { q: "六甲有馬纜車多少錢？幾點到幾點？", a: "大人單程¥1,400、來回¥2,520，兒童半價，可以刷卡。冬天是9:30〜17:10，春夏和紅葉季的部分日子會延長。每年有檢修停駛的日子，出發前請看官網的行事曆。" },
+  { q: "有馬溫泉當天來回泡湯多少錢？", a: "金之湯平日¥650、週末假日¥800（8:00〜22:00，第2・第4個週二和1/1休）。銀之湯平日¥550、週末假日¥700（9:00〜21:00，第1・第3個週二和1/1休）。兩館套票¥1,200。" },
   { q: "泡完溫泉還有什麼？", a: "有馬的溫泉街可以逛，還有義式冰淇淋（雪糕）店 arima gelateria Stagione，泡完湯來一支剛剛好。" },
 ];
 
@@ -112,9 +114,41 @@ export default function RokkoArimaPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          六甲山健行推薦｜神戶登山<br />＆有馬溫泉一日遊🏔️♨️
+          六甲山＆有馬溫泉一日遊｜<br />登山路線・纜車票價🏔️♨️
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-07-21</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>六甲山和有馬溫泉一天就能玩完</strong>。爬山3〜4小時，或直接搭纜車上山都可以👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥾 登山</span>
+              <span className="text-right">御影站出發 約3〜4小時</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚠 六甲有馬纜車</span>
+              <span className="text-right">單程¥1,400／來回¥2,520</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　時間</span>
+              <span className="text-right">9:30〜17:10・約12分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">♨️ 金之湯</span>
+              <span className="text-right">平日¥650／週末假日¥800</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">♨️ 銀之湯</span>
+              <span className="text-right">平日¥550／週末假日¥700</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍦 冰淇淋</span>
+              <span className="text-right">單球¥400／雙球¥500</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 纜車與溫泉為2026年12月官網的大人價格。纜車的打烊時間依季節不同，年末年始的溫泉算週末價。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -208,7 +242,7 @@ export default function RokkoArimaPage() {
               <p className="text-xs text-stone-600 ib ib-pin">六甲山頂駅 ⇄ 有馬溫泉駅</p>
               <MapButton q="六甲有馬ロープウェー 六甲山頂駅" />
               <p className="text-xs text-stone-600 ib ib-clock">9:30〜17:10（每20分一班・季節變動）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">單程 大人 ¥1,030／往返 ¥1,820</p>
+              <p className="text-xs text-stone-600 ib ib-yen">單程 大人 ¥1,400・兒童 ¥700／往返 大人 ¥2,520・兒童 ¥1,260</p>
               <p className="text-xs text-stone-600">🕒 所要時間：約12分</p>
             </div>
           </div>
@@ -241,7 +275,7 @@ export default function RokkoArimaPage() {
               <p className="text-xs text-stone-600 ib ib-pin">兵庫縣神戶市北區有馬町1163</p>
               <MapButton name="arima gelateria Stagione" address="兵庫縣神戶市北區有馬町1163" />
               <p className="text-xs text-stone-600 ib ib-train">神戶電鐵「有馬溫泉」駅 徒歩約7分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">10:00〜18:00（不定休）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">10:00〜17:00（公休日看官網）</p>
               <p className="text-xs text-stone-600 ib ib-yen">單球 ¥400／雙球 ¥500</p>
             </div>
             <a href="https://arima-stagione.jp/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-blue-600 underline underline-offset-2">🔗 官方網站</a>
@@ -255,7 +289,7 @@ export default function RokkoArimaPage() {
             <li>✅ 從<strong>神戶三宮</strong>到御影只要10分，登山口交通超便利🚃</li>
             <li>✅ <strong>春（3〜5月）</strong>新綠＆<strong>秋（10〜11月）</strong>紅葉是最佳季節</li>
             <li>✅ 健行裝備：<strong>運動鞋＋1L水＋便當＋防曬＋輕便外套</strong></li>
-            <li>✅ 有馬溫泉的<strong>外湯「金の湯」「銀の湯」</strong>當天泡湯只要¥650</li>
+            <li>✅ 有馬溫泉的<strong>外湯「金の湯」「銀の湯」</strong>當天來回也能泡，平日¥650／¥550、週末假日¥800／¥700</li>
             <li>✅ 也可以反向行程：先有馬溫泉泡湯→搭纜車到六甲→看夕陽下山</li>
             <li>✅ 想輕鬆遊覽，可以選擇不健行直接搭<strong>六甲ケーブル＋ロープウェイ</strong>路線</li>
           </ul>

@@ -12,9 +12,9 @@ const PAGE_URL = "https://www.japantrippicks.com/nogizaka-cafe";
 const OG_IMAGE = "/nogizaka-cafe/west-1.jpg";
 
 export const metadata: Metadata = {
-  title: "銀座WEST青山花園｜乃木坂站3分的厚鬆餅咖啡廳✅實吃",
+  title: "銀座WEST青山花園店｜厚鬆餅價格、排隊、乃木坂站3分✅實吃",
   description:
-    "乃木坂站5號出口步行3分，銀座WEST青山花園店。直徑18cm厚鬆餅附飲料¥2,310、咖啡紅茶可續杯，庭園綠意與露臺座位，不接受訂位。",
+    "銀座WEST（Ginza West）青山花園店：限定厚鬆餅附飲料¥2,310、咖啡紅茶可續杯，11:00〜19:00、不接受訂位。乃木坂站5號出口3分，附菜單價格、排隊時段與年末年始公休。",
   alternates: {
     canonical: PAGE_URL,
     languages: {
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "銀座WEST青山花園｜乃木坂站3分的厚鬆餅咖啡廳",
-    description: "1947年創業的銀座WEST，只有青山花園店吃得到的厚鬆餅🥞 庭園綠意、咖啡紅茶可續杯",
+    title: "銀座WEST青山花園店｜厚鬆餅價格、排隊、乃木坂站3分✅實吃",
+    description: "銀座WEST只有青山花園店和橫濱店吃得到的厚鬆餅🥞 附飲料¥2,310、可續杯",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -37,8 +37,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "銀座WEST青山花園｜乃木坂站3分的厚鬆餅咖啡廳",
-    description: "厚鬆餅附飲料¥2,310・咖啡紅茶可續杯・乃木坂站5號出口3分🥞",
+    title: "銀座WEST青山花園店｜厚鬆餅價格、排隊、乃木坂站3分✅實吃",
+    description: "銀座WEST只有青山花園店和橫濱店吃得到的厚鬆餅🥞 附飲料¥2,310、可續杯",
     images: [OG_IMAGE],
   },
 };
@@ -46,14 +46,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "銀座WEST青山花園店｜乃木坂站3分的厚鬆餅咖啡廳【實際造訪】",
-  description: "銀座WEST青山花園店的厚鬆餅、續杯規則、價格、營業時間與交通整理。",
+  headline: "銀座WEST青山花園店｜厚鬆餅價格、排隊、乃木坂站3分✅實吃",
+  description: "銀座WEST（Ginza West）青山花園店：限定厚鬆餅附飲料¥2,310、咖啡紅茶可續杯，11:00〜19:00、不接受訂位。乃木坂站5號出口3分，附菜單價格、排隊時段與年末年始公休。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-11-20T00:00:00+09:00",
-  dateModified: "2026-11-20T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -144,9 +144,41 @@ export default function NogizakaCafePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          銀座WEST青山花園店｜<br />乃木坂站3分，只有這裡吃得到的厚鬆餅🥞
+          銀座WEST 青山花園店｜<br />厚鬆餅價格・排隊・交通🥞
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-11-20</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3">想吃<strong>銀座WEST（Ginza West）的厚鬆餅</strong>，要去的不是銀座本店，而是<strong>青山花園店</strong>👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥞 厚鬆餅＋飲料</span>
+              <span className="text-right">¥2,310（咖啡紅茶可續杯）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍰 蛋糕套餐</span>
+              <span className="text-right">¥1,760</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕚 營業</span>
+              <span className="text-right">每天 11:00〜19:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">📅 訂位</span>
+              <span className="text-right">不接受・傍晚比較好進</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚇 交通</span>
+              <span className="text-right">乃木坂站5號出口 3分</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎍 年末年始</span>
+              <span className="text-right">喫茶12/31〜1/3休・1/4起照常</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 營業時間與年末年始為2026年12月官網資訊，價格是2026年9月取材時的資料，請以店內菜單為準。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -234,7 +266,7 @@ export default function NogizakaCafePage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都港區南青山1-22-10</p>
               <p className="text-xs text-stone-600 ib ib-train">東京Metro千代田線「乃木坂站」5號出口右轉，步行約3分鐘（外苑東通沿路）</p>
-              <p className="text-xs text-stone-600 ib ib-clock">11:00〜19:00（賣店・喫茶相同）／無休</p>
+              <p className="text-xs text-stone-600 ib ib-clock">11:00〜19:00（賣店・喫茶相同）／2026-27年末年始：喫茶12/31〜1/3休，賣店12/31只到18:00、1/1〜1/3休</p>
               <p className="text-xs text-stone-600 ib ib-yen">鬆餅附飲料¥2,310、蛋糕套餐¥1,760</p>
               <p className="text-xs text-stone-600">📅 訂位：不接受訂位（客滿時在店門口機器登記，簡訊通知）</p>
               <p className="text-xs text-stone-600">🪑 座位：室內50席・露臺16席，全面禁菸</p>

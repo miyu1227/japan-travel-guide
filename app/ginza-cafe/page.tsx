@@ -13,9 +13,9 @@ const PAGE_URL = "https://www.japantrippicks.com/ginza-cafe";
 const OG_IMAGE = "/ginza-cafe/bacha-1.jpg";
 
 export const metadata: Metadata = {
-  title: "Bacha Coffee 銀座要排隊嗎＆喫茶室Renoir✅實訪",
+  title: "Bacha Coffee東京銀座｜價格、可頌菜單、要排隊嗎✅實訪",
   description:
-    "銀座站A1出口徒步約1分的Bacha Coffee（夿萐咖啡）日本首間旗艦店。可頌2個¥1,250、不接受訂位。排隊時的備案：8點開門、72席有Wi-Fi的喫茶室Renoir。",
+    "Bacha Coffee（夿萐咖啡）日本首間店在東京銀座：可頌2個¥1,250、整壺咖啡¥1,800起、外帶¥1,200起，內用加10%。銀座站A1出口1分、不能訂位，附排隊時的備案Renoir。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Bacha Coffee 銀座｜三層樓的摩洛哥咖啡宮殿・日本首間旗艦店",
-    description: "銀座站徒步約1分。金色咖啡壺、香緹鮮奶油、彩色可頌，1樓還有整面牆的咖啡罐可以買。",
+    title: "Bacha Coffee東京銀座｜價格、可頌菜單、要排隊嗎✅實訪",
+    description: "Bacha Coffee東京銀座店☕ 可頌2個¥1,250、整壺咖啡¥1,800，不能訂位",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bacha Coffee 銀座｜日本首間旗艦店",
-    description: "銀座站徒步約1分・三層樓的摩洛哥咖啡宮殿☕",
+    title: "Bacha Coffee東京銀座｜價格、可頌菜單、要排隊嗎✅實訪",
+    description: "Bacha Coffee東京銀座店☕ 可頌2個¥1,250、整壺咖啡¥1,800，不能訂位",
     images: [OG_IMAGE],
   },
 };
@@ -48,14 +48,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "Bacha Coffee 銀座｜日本首間旗艦店・可頌、提拉米蘇與整壺咖啡【實際造訪】",
-  description: "Bacha Coffee（夿萐咖啡）銀座旗艦店完整介紹。樓層配置、點了什麼、價錢、排隊與訂位規則、營業時間與交通。",
+  headline: "Bacha Coffee東京銀座｜價格、可頌菜單、要排隊嗎✅實訪",
+  description: "Bacha Coffee（夿萐咖啡）日本首間店在東京銀座：可頌2個¥1,250、整壺咖啡¥1,800起、外帶¥1,200起，內用加10%。銀座站A1出口1分、不能訂位，附排隊時的備案Renoir。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-10-02T00:00:00+09:00",
-  dateModified: "2026-10-16T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -163,9 +163,41 @@ export default function GinzaCafePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          Bacha Coffee 銀座｜日本首間旗艦店<br />彩色可頌・提拉米蘇與整壺咖啡☕
+          Bacha Coffee 東京銀座店｜<br />價格・可頌菜單・排隊☕
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-10-16</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>Bacha Coffee（夿萐咖啡）在日本的第一間店就在東京銀座</strong>。內用不能訂位，只買豆子或外帶就不用排內用的隊👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥐 可頌（內用）</span>
+              <span className="text-right">2個¥1,250</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">☕ 整壺咖啡（內用）</span>
+              <span className="text-right">Sidamo Mountain ¥1,800</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥤 外帶咖啡</span>
+              <span className="text-right">¥1,200〜</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">➕ 內用服務費</span>
+              <span className="text-right">10%・每人至少點一樣</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕙 營業</span>
+              <span className="text-right">10:00〜20:00</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚇 交通</span>
+              <span className="text-right">銀座站A1出口 約1分</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 價格是2025年12月開幕時公布的含稅價，營業時間是2026年12月餐廳資訊網站的資料，去之前請再確認。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -393,7 +425,7 @@ export default function GinzaCafePage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">東京都中央區銀座2-8-12 クローバー銀座ビル2F</p>
               <p className="text-xs text-stone-600 ib ib-train">「東銀座」駅A8出口 徒步1分／「銀座一丁目」駅9號出口 徒步2分／「銀座」駅A13出口 徒步3分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">每天 8:00〜22:00</p>
+              <p className="text-xs text-stone-600 ib ib-clock">每天 8:00〜22:00（2026-27年末年始：12/28〜12/30提早打烊、12/31只到18:00、1/1休、1/2〜1/5縮短）</p>
               <p className="text-xs text-stone-600 ib ib-yen">價格請看店內菜單</p>
               <p className="text-xs text-stone-600">💳 信用卡・電子錢包・QR碼支付</p>
               <p className="text-xs text-stone-600">📶 免費Wi-Fi（Renoir Miyama Wi-Fi 等）・有插座</p>

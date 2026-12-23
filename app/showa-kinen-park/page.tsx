@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/showa-kinen-park";
 const OG_IMAGE = "/showa-kinen-park/park-1.jpg";
 
 export const metadata: Metadata = {
-  title: "昭和紀念公園門票¥450｜立川景點・秋銀杏與四季花海✅實訪",
+  title: "昭和紀念公園門票¥450｜立川景點・交通・四季花期✅實訪",
   description:
-    "立川「國營昭和紀念公園」門票大人¥450、中學生以下免費，從新宿搭中央線約25分。廣達165公頃，春櫻、夏向日葵、秋銀杏紅葉、冬燈光秀。附交通方式・推薦路線，實際造訪整理。",
+    "立川景點「國營昭和紀念公園」：門票大人¥450、中學生以下免費，冬季9:30〜16:30。立川站走路約10分，租自行車3小時¥600。附四季花期、休園日與新宿出發交通。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "昭和紀念公園推薦｜東京立川散步必去・四季絕景",
-    description: "東京最大級的國營公園！春櫻・夏向日葵・秋紅葉・冬燈光秀。附門票・交通・推薦路線。",
+    title: "昭和紀念公園門票¥450｜立川景點・交通・四季花期✅實訪",
+    description: "昭和紀念公園門票¥450🌿 立川站走路約10分，附花期、休園日與交通",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "昭和紀念公園推薦｜東京立川散步必去・四季絕景",
-    description: "東京最大級的國營公園！四季都有不同絕景🌸",
+    title: "昭和紀念公園門票¥450｜立川景點・交通・四季花期✅實訪",
+    description: "昭和紀念公園門票¥450🌿 立川站走路約10分，附花期、休園日與交通",
     images: [OG_IMAGE],
   },
 };
@@ -49,14 +49,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "昭和紀念公園推薦｜東京立川散步必去・四季絕景【實際造訪】",
-  description: "東京立川「昭和紀念公園」完整指南。日本最大級的國營公園・四季絕景。",
+  headline: "昭和紀念公園門票¥450｜立川景點・交通・四季花期✅實訪",
+  description: "立川景點「國營昭和紀念公園」：門票大人¥450、中學生以下免費，冬季9:30〜16:30。立川站走路約10分，租自行車3小時¥600。附四季花期、休園日與新宿出發交通。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -87,9 +87,9 @@ const faqs = [
   { q: "昭和紀念公園門票多少錢？怎麼去？", a: "大人¥450、65歲以上¥210、中學生以下免費。JR中央線「立川」站走約10分到あけぼの口，或JR青梅線「西立川」站走約2分到西立川口。從新宿搭中央線特快約25分。" },
   { q: "立川景點推薦除了昭和紀念公園還有哪裡？", a: "站前的GREEN SPRINGS（含PLAY! MUSEUM）與立川IKEA、ららぽーと都在走路範圍，公園逛完可以接著逛街吃飯。" },
   { q: "一天逛得完嗎？", a: "園區廣達165公頃，走完全部很吃力。建議挑一個區域重點逛，或利用園內的租借自行車移動。" },
-  { q: "什麼季節去最好？", a: "春櫻、夏向日葵、秋紅葉、冬燈光秀，四季都有主題。想一次看到大片花海的話，春天與秋天最穩。" },
+  { q: "什麼季節去最好？", a: "想一次看到大片花海的話，春天（櫻花・鬱金香・油菜花）與秋天（波斯菊・銀杏・紅葉）最穩。夏天有向日葵，冬天花比較少，適合散步和騎自行車。" },
   { q: "適合帶小朋友一起去嗎？（親子）", a: "很適合。園內有兒童森林、大草坪「みんなの原っぱ」與自行車道，自帶野餐墊和便當在草坪上野餐是最舒服的玩法。面積165公頃（東京迪士尼樂園的3倍以上），走不動的話租自行車環園最省力。" },
-  { q: "冬天的燈光秀可以看夜景嗎？", a: "可以。冬季的「Winter Vista Illumination」期間會延長開園時間，是這座公園一年裡少數能待到天黑的時段。其他季節基本上是白天的公園，想賞夜景就鎖定這段期間。" },
+  { q: "昭和紀念公園冬天有燈光秀嗎？", a: "現在沒有。以前冬天的「Winter Vista Illumination」已經停辦，現在的夜間點燈是秋天的「秋の夜散歩」，2026年是10月29日〜11月29日。冬天只開到16:30，請白天來。" },
 ];
 
 
@@ -126,9 +126,41 @@ export default function ShowaKinenParkPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          昭和紀念公園推薦｜東京立川<br />散步必去・四季絕景🌿
+          昭和紀念公園門票・交通<br />立川景點推薦🌿
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>國營昭和紀念公園</strong>的<strong>門票是大人¥450、中學生以下免費</strong>。這裡是立川最有名的景點👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎫 門票</span>
+              <span className="text-right">大人¥450／65歲以上¥210</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕤 11月〜2月</span>
+              <span className="text-right">9:30〜16:30</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🕤 3月〜10月</span>
+              <span className="text-right">9:30〜17:00（4〜9月週末假日〜18:00）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚫 休園日</span>
+              <span className="text-right">12/31・1/1・1月第4個週一和隔天</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚲 租自行車</span>
+              <span className="text-right">大人3小時¥600／1天¥800</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 交通</span>
+              <span className="text-right">立川站 走路約10分／西立川站 約2分</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 2026年12月官網資訊。冬天是紅葉與花都比較少的季節，出發前可以先看官網的花況。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -137,7 +169,7 @@ export default function ShowaKinenParkPage() {
             <strong>昭和紀念公園</strong>（國營昭和紀念公園）位於東京都立川市，占地<strong>約165公頃</strong>，是<strong>日本最大級的國營公園</strong>之一🌳 為紀念昭和天皇即位50年而建，1983年開園。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
-            園內擁有大草坪、日本庭園、兒童森林、自行車道、湖泊與各種花田。<strong>春天的櫻花</strong>、<strong>夏天的向日葵</strong>、<strong>秋天的銀杏與紅葉</strong>、<strong>冬天的燈光秀</strong>——每個季節都有獨特的絕景，是東京近郊散步、野餐、親子旅遊的最佳選擇✨
+            園內擁有大草坪、日本庭園、兒童森林、自行車道、湖泊與各種花田。<strong>春天的櫻花</strong>、<strong>夏天的向日葵</strong>、<strong>秋天的銀杏與紅葉</strong>、<strong>冬天的蠟梅</strong>——每個季節都有獨特的絕景，是東京近郊散步、野餐、親子旅遊的最佳選擇✨
           </p>
         </section>
 
@@ -178,12 +210,12 @@ export default function ShowaKinenParkPage() {
             <div className="bg-green-50 border border-green-100 rounded-xl px-4 py-3 mb-3">
               <p className="text-xs font-bold text-green-700 mb-1">✨ 推薦給旅客的理由</p>
               <p className="text-sm text-stone-600 leading-relaxed">
-                門票只要<strong>¥450</strong>就能享受一整天的療癒散步🌿 適合所有族群——情侶約會、親子野餐、攝影愛好者、想避開東京喧囂的旅客都很適合。<strong>11月底〜12月的銀杏並木</strong>和<strong>冬季的「Winter Vista Illumination」</strong>燈光秀更是必看絕景✨
+                門票只要<strong>¥450</strong>就能享受一整天的療癒散步🌿 適合所有族群——情侶約會、親子野餐、攝影愛好者、想避開東京喧囂的旅客都很適合。<strong>11月的銀杏並木</strong>和<strong>秋天的夜間點燈「秋の夜散歩」</strong>更是必看絕景✨
               </p>
             </div>
 
             <div className="flex flex-wrap gap-2 mb-4">
-              {["🌳 165公頃", "🌸 春櫻名所", "🌻 夏向日葵", "🍁 秋紅葉", "✨ 冬燈光秀", "🚲 自行車租借"].map((t) => (
+              {["🌳 165公頃", "🌸 春櫻名所", "🌻 夏向日葵", "🍁 秋紅葉", "✨ 秋夜點燈", "🚲 自行車租借"].map((t) => (
                 <span key={t} className="text-xs bg-green-50 text-green-700 border border-green-200 px-3 py-1 rounded-full">{t}</span>
               ))}
             </div>
@@ -195,7 +227,7 @@ export default function ShowaKinenParkPage() {
                 <li>・<strong>春（3〜5月）</strong>：櫻花、油菜花、鬱金香的花海🌷</li>
                 <li>・<strong>夏（7〜8月）</strong>：向日葵田、藍天綠草的對比超美</li>
                 <li>・<strong>秋（10〜11月）</strong>：銀杏並木金黃絕景、紅葉🍁</li>
-                <li>・<strong>冬（12〜1月）</strong>：Winter Vista Illumination 燈光秀✨</li>
+                <li>・<strong>冬（12〜2月）</strong>：山茶花、蠟梅、雪滴花，人比較少</li>
               </ul>
             </div>
 
@@ -204,15 +236,15 @@ export default function ShowaKinenParkPage() {
               <p className="text-xs text-stone-600 ib ib-pin">東京都立川市綠町3173</p>
               <MapButton q="国営昭和記念公園" />
               <p className="text-xs text-stone-600 ib ib-train">JR中央線「立川」駅 徒歩約10分／JR青梅線「西立川」駅 徒歩約2分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">9:30〜17:00（季節變動・冬季〜16:30）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">3月〜10月 9:30〜17:00（4〜9月週末假日〜18:00）／11月〜2月 9:30〜16:30</p>
               <p className="text-xs text-stone-600 ib ib-yen">大人 ¥450／中學生以下 免費／65歲以上 ¥210</p>
-              <p className="text-xs text-stone-600">🚲 自行車租借 大人3小時 ¥600</p>
+              <p className="text-xs text-stone-600">🚲 自行車租借 大人3小時 ¥600・1天 ¥800</p>
               <p className="text-xs text-stone-600">🅿️ 停車場有（普通車 ¥900/日）</p>
             </div>
 
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
               <span className="text-sm shrink-0">💡</span>
-              <p className="text-xs text-stone-600">公園很大，建議租自行車環園更輕鬆！從新宿搭JR中央線到立川約40分，當天來回剛剛好</p>
+              <p className="text-xs text-stone-600">公園很大，建議租自行車環園更輕鬆！從新宿搭JR中央線特快到立川約25分，當天來回剛剛好</p>
             </div>
 
             <a
@@ -230,11 +262,11 @@ export default function ShowaKinenParkPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">昭和紀念公園散步小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 從新宿搭JR中央線「快速」到立川約<strong>40分</strong>，當天來回方便</li>
+            <li>✅ 從新宿搭JR中央線「特快」到立川約<strong>25分</strong>（快速約40分），當天來回方便</li>
             <li>✅ 入園口有多個，<strong>「あけぼの口」</strong>離立川站最近</li>
             <li>✅ 公園很大，強烈建議<strong>租自行車</strong>環園🚲</li>
             <li>✅ 自帶野餐墊和便當，在大草坪上野餐超舒服🍱</li>
-            <li>✅ 冬季「Winter Vista Illumination」期間延長開園，可賞夜景</li>
+            <li>✅ 想看夜間點燈就排<strong>秋天</strong>（2026年是10/29〜11/29），冬天只開到<strong>16:30</strong></li>
             <li>✅ 出發前查官網確認當季的花況與活動</li>
           </ul>
         </section>
@@ -242,7 +274,7 @@ export default function ShowaKinenParkPage() {
         {/* ぽやぴよ */}
         <div className="bg-white rounded-3xl border border-yellow-200 shadow-sm p-6 mb-10">
           <p className="text-sm text-stone-600 leading-relaxed mb-4">
-            從新宿搭40分就能到這麼大的綠地公園，是東京人最愛的療癒場所✨<br />
+            從新宿搭25〜40分就能到這麼大的綠地公園，是東京人最愛的療癒場所✨<br />
             想遠離城市喧囂、悠閒散步一整天，昭和紀念公園絕對是首選！
           </p>
           <div className="flex items-start gap-3 bg-yellow-50 border border-yellow-200 rounded-2xl p-4">

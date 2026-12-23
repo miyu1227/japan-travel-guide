@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/futakotamagawa";
 const OG_IMAGE = "/futakotamagawa/sesame-1.jpg";
 
 export const metadata: Metadata = {
-  title: "二子玉川美食5選｜芝麻街・中華・蘋果派・咖啡✅實訪",
+  title: "二子玉川美食・景點半日遊｜芝麻街咖啡廳等5間✅實訪",
   description:
-    "二子玉川美食5選：芝麻街主題咖啡廳、蒸籠中華「STEAMAN」、蘋果派「GRANNY SMITH」、韓式屋台、精品咖啡「WOODBERRY」。附交通・菜單・價格。",
+    "二子玉川怎麼玩：芝麻街主題咖啡廳、蒸籠中華、蘋果派、韓式屋台、精品咖啡5間美食，加上多摩川河岸散步。澀谷搭車約12分，附價格、營業時間與年末年始公休。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "二子玉川美食推薦5選｜芝麻街主題咖啡廳・中華・甜點・精品咖啡",
-    description: "二子玉川必吃美食5選！芝麻街官方店・蒸籠中華・蘋果派・韓式屋台・世田谷精品咖啡。",
+    title: "二子玉川美食・景點半日遊｜芝麻街咖啡廳等5間✅實訪",
+    description: "二子玉川5間美食＋河岸散步，從澀谷約12分🍩",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "二子玉川美食推薦5選｜芝麻街・中華・甜點・精品咖啡",
-    description: "二子玉川必吃5間人氣美食！芝麻街官方店・蒸籠中華・蘋果派・韓式屋台・精品咖啡。",
+    title: "二子玉川美食・景點半日遊｜芝麻街咖啡廳等5間✅實訪",
+    description: "二子玉川5間美食＋河岸散步，從澀谷約12分🍩",
     images: [OG_IMAGE],
   },
 };
@@ -49,14 +49,14 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "二子玉川美食推薦5選｜芝麻街主題咖啡廳・中華・甜點・精品咖啡【實際造訪】",
-  description: "二子玉川美食推薦5選：芝麻街官方店SESAME STREET MARKET、蒸籠中華STEAMAN、蘋果派GRANNY SMITH、韓式屋台ぶたこたまがわ、精品咖啡WOODBERRY COFFEE。",
+  headline: "二子玉川美食・景點半日遊｜芝麻街咖啡廳等5間✅實訪",
+  description: "二子玉川怎麼玩：芝麻街主題咖啡廳、蒸籠中華、蘋果派、韓式屋台、精品咖啡5間美食，加上多摩川河岸散步。澀谷搭車約12分，附價格、營業時間與年末年始公休。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-07-01T00:00:00+09:00",
-  dateModified: "2026-09-07T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -92,7 +92,7 @@ const relatedLinks = [
 const faqs = [
   { q: "二子玉川怎麼去？從澀谷多久？", a: "東急田園都市線從澀谷約12分直達「二子玉川」站，也可以從大井町線過來。出站就是二子玉川rise購物中心，這篇的5間店都在站周邊走路10分內。" },
   { q: "二子玉川有什麼好玩？", a: "多摩川河岸散步、二子玉川rise與蔦屋家電、芝麻街官方主題店，加上這篇的中華・甜點・韓國料理・精品咖啡，半天到一天剛好。" },
-  { q: "二子玉川離澀谷多遠？", a: "東急田園都市線從澀谷過來十幾分鐘就到，是很好插進東京行程的近郊街區。五間店都在車站周邊。" },
+  { q: "過年期間有開嗎？", a: "玉川高島屋S.C.在2026年12月31日只開到18:00，2027年1月1日和2日全館休息，1月3日起照常營業。芝麻街主題店、GRANNY SMITH和WOODBERRY COFFEE都在裡面。STEAMAN和ぶたこたまがわ在別的大樓，請看各店的公告。" },
   { q: "五間店該怎麼排？", a: "中午先吃蒸籠中華或韓式屋台，下午去芝麻街主題咖啡廳吃角色甜甜圈，再用蘋果派或精品咖啡收尾最順。" },
   { q: "帶小孩的話推薦哪一間？", a: "芝麻街主題咖啡廳（SESAME STREET MARKET）。店裡有芝麻街的路牌、播放動畫的螢幕，甜點也都做成角色造型，是五間裡最適合親子的一間。" },
   { q: "芝麻街主題店需要預約嗎？", a: "採現場排隊，沒有預約制。假日與長假人潮較多，想避開的話建議平日或一開店的10點前後前往。" },
@@ -132,15 +132,47 @@ export default function FutakotamagawaPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          二子玉川美食推薦5選｜芝麻街主題店<br />中華・甜點・韓國料理・精品咖啡🍽️
+          二子玉川美食・景點｜<br />芝麻街咖啡廳等5間半日遊🍽️
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-07</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>二子玉川</strong>從<strong>澀谷搭東急田園都市線約12分</strong>。5間店都在車站走路範圍，半天就能逛完👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍩 芝麻街咖啡廳</span>
+              <span className="text-right">10:00〜20:00・¥490起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🥟 STEAMAN 中華</span>
+              <span className="text-right">午¥1,500起／晚¥5,000起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍎 GRANNY SMITH</span>
+              <span className="text-right">10:00〜20:00・¥500起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🇰🇷 ぶたこたまがわ</span>
+              <span className="text-right">午¥1,000起／晚¥3,000起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">☕ WOODBERRY</span>
+              <span className="text-right">9:00〜20:00・¥500起</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🌿 景點</span>
+              <span className="text-right">多摩川河岸・二子玉川公園</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 營業時間為2026年12月確認。玉川高島屋S.C.12/31只到18:00、1/1和1/2全館休息，1/3起照常。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
-          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">二子玉川——東京近郊的悠閒美食散步區</h2>
+          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">二子玉川有什麼好玩？東京近郊的美食・河岸散步區</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
-            <strong>二子玉川</strong>位於東京世田谷區，是日本人心中的高級住宅區，擁有河岸公園、購物中心與許多特色餐廳🌿 從澀谷搭電車只要10分鐘，非常適合安排一個半天的散步美食行程。
+            <strong>二子玉川</strong>位於東京世田谷區，是日本人心中的高級住宅區，擁有河岸公園、購物中心與許多特色餐廳🌿 從澀谷搭電車約12分鐘，非常適合安排一個半天的散步美食行程。
           </p>
           <p className="text-sm text-stone-600 leading-relaxed">
             這次推薦（推介）5間實際造訪過的人氣店：2026年3月新開幕的芝麻街官方主題店<strong>「SESAME STREET MARKET」</strong>、時尚蒸籠中華<strong>「STEAMAN」</strong>、蘋果派專門店<strong>「GRANNY SMITH」</strong>、韓國屋台風<strong>「ぶたこたまがわ」</strong>，以及世田谷精品咖啡<strong>「WOODBERRY COFFEE 玉川高島屋S.C.店」</strong>✨
@@ -311,7 +343,7 @@ export default function FutakotamagawaPage() {
               <p className="text-xs text-stone-600 ib ib-pin">東京都世田谷區玉川3-14-8 A*G二子玉川 2F</p>
               <MapButton name="中華ビストロ STEAMAN" address="東京都世田谷區玉川3-14-8 A*G二子玉川 2F" />
               <p className="text-xs text-stone-600 ib ib-train">東急田園都市線・大井町線「二子玉川」駅 徒歩約5分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">11:30〜15:00 / 17:30〜22:00（週二公休）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">11:30〜15:00 / 17:30〜22:00（週五・六晚餐〜23:00）</p>
               <p className="text-xs text-stone-600 ib ib-yen">午餐 ¥1,500〜 / 晚餐 ¥5,000〜</p>
             </div>
 
@@ -409,7 +441,7 @@ export default function FutakotamagawaPage() {
               <p className="text-xs text-stone-600 ib ib-pin">東京都世田谷區玉川3-14-8 A*G二子玉川 2F</p>
               <MapButton name="コリアンキッチン ぶたこたまがわ" address="東京都世田谷區玉川3-14-8 A*G二子玉川 2F" />
               <p className="text-xs text-stone-600 ib ib-train">東急「二子玉川」駅 徒歩約3分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">11:30〜翌3:00（週日・祝日〜23:00）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">週一 11:30〜15:00・17:00〜0:00／週二〜五 11:30〜15:00・17:00〜翌3:00／週六 11:30〜翌3:00／週日・假日 11:30〜23:00</p>
               <p className="text-xs text-stone-600 ib ib-yen">午餐 ¥1,000〜 / 晚餐 ¥3,000〜</p>
             </div>
 
@@ -486,7 +518,7 @@ export default function FutakotamagawaPage() {
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-stand">二子玉川美食散步小建議</h2>
           <ul className="space-y-2 text-sm text-stone-600">
-            <li>✅ 從澀谷搭東急田園都市線只要10分鐘，交通方便</li>
+            <li>✅ 從澀谷搭東急田園都市線約12分鐘，交通方便</li>
             <li>✅ 芝麻街主題店在<strong>別館「マロニエコート」</strong>，和本館・南館不同棟，別走錯🧸</li>
             <li>✅ STEAMAN和ぶたこたまがわ在同一棟大樓，可以排同一天</li>
             <li>✅ GRANNY SMITH在高島屋地下，逛百貨順便吃蘋果派</li>

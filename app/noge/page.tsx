@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/noge";
 const OG_IMAGE = "/noge/cover.jpg";
 
 export const metadata: Metadata = {
-  title: "橫濱野毛續攤2選｜壽司¥99起・平價居酒屋✅實訪",
+  title: "橫濱野毛居酒屋街｜壽司¥99起、續攤2選、交通✅實訪",
   description:
-    "橫濱最大居酒屋街「野毛」的續攤2選：霓虹中華酒場「AM:PM」與壽司一貫¥99起的「スシマヅメ 野毛本店」。櫻木町站徒步3分，一人¥2,000〜3,000。附續攤路線。",
+    "橫濱居酒屋一條街「野毛」：櫻木町站走路3分，約600間店。實際續攤2間：壽司一貫¥99起的スシマヅメ、口水雞¥890的中華酒場AM:PM，一人¥2,000〜3,000，附營業時間。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "橫濱野毛續攤推薦2選｜平價居酒屋・神級壽司¥99起",
-    description: "櫻木町站徒步3分！霓虹中華酒場AM:PM＋壽司¥99起的スシマヅメ，一人¥2,000〜3,000的橫濱夜晚🍶",
+    title: "橫濱野毛居酒屋街｜壽司¥99起、續攤2選、交通✅實訪",
+    description: "橫濱最大的居酒屋街「野毛」🍶 壽司一貫¥99起，一人¥2,000〜3,000",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "橫濱野毛續攤推薦2選｜平價居酒屋・神級壽司¥99起",
-    description: "櫻木町站徒步3分！霓虹中華酒場＋壽司¥99起的大眾壽司酒場🍶",
+    title: "橫濱野毛居酒屋街｜壽司¥99起、續攤2選、交通✅實訪",
+    description: "橫濱最大的居酒屋街「野毛」🍶 壽司一貫¥99起，一人¥2,000〜3,000",
     images: [OG_IMAGE],
   },
 };
@@ -49,15 +49,15 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "橫濱野毛續攤推薦2選｜平價居酒屋・神級壽司¥99起【實際造訪】",
+  headline: "橫濱野毛居酒屋街｜壽司¥99起、續攤2選、交通✅實訪",
   description:
-    "橫濱野毛的續攤推薦：ネオ町中華AM:PM與大眾壽司酒場スシマヅメ野毛本店。交通、價格、營業時間與續攤路線完整整理。",
+    "橫濱居酒屋一條街「野毛」：櫻木町站走路3分，約600間店。實際續攤2間：壽司一貫¥99起的スシマヅメ、口水雞¥890的中華酒場AM:PM，一人¥2,000〜3,000，附營業時間。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-08-18T00:00:00+09:00",
-  dateModified: "2026-08-18T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -87,7 +87,7 @@ const relatedLinks = [
 ];
 
 const faqItems = [
-  { q: "幾點開始續攤最好？", a: "AM:PM 週六從14:00、週日假日14:00〜22:00就有開，平日則是17:00以後。スシマヅメ週六日假日12:00就開門。白天的野毛很安靜，18:00之後整條街才會亮起來。" },
+  { q: "幾點開始續攤最好？", a: "AM:PM 週六和週日從14:00、國定假日從15:00、週五從16:00開始，週一到週四是17:00以後。スシマヅメ週六日假日12:00就開門。白天的野毛很安靜，18:00之後整條街才會亮起來。" },
   { q: "有公休日嗎？", a: "スシマヅメ野毛本店週一公休（遇假日順延至週二），AM:PM無公休。" },
   { q: "一個人大概多少錢？", a: "兩間都是一人約¥2,000〜¥3,000。壽司一貫¥99起、生魚片¥429起、口水雞¥890。另外有些店會收お通し（開胃小菜費，約¥300〜500）。" },
   { q: "需要訂位嗎？", a: "野毛的店多半很小，人數越少越好進。4人以上建議先訂位。" },
@@ -122,13 +122,45 @@ export default function NogePage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          橫濱野毛續攤推薦2選｜平價<br />居酒屋・壽司一貫¥99起🍶
+          橫濱野毛居酒屋街｜<br />壽司一貫¥99起・續攤2選🍶
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-08-18</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>野毛（Noge）是橫濱最大的居酒屋街</strong>，就在<strong>櫻木町站走路3分鐘</strong>的地方👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍣 スシマヅメ</span>
+              <span className="text-right">壽司¥99〜・生魚片¥429〜</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　營業</span>
+              <span className="text-right">平日17:00〜・週末12:00〜（週一休）</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🏮 AM:PM</span>
+              <span className="text-right">口水雞¥890・煎餃¥580</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">　營業</span>
+              <span className="text-right">平日17:00〜・週五16:00〜・週六日14:00〜</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">💴 預算</span>
+              <span className="text-right">一間約¥2,000〜¥3,000</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚃 交通</span>
+              <span className="text-right">橫濱站→櫻木町站 約3分</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 營業時間為2026年12月確認。年末年始請看各店公告。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
-          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">野毛——橫濱最大的居酒屋街，也是「續攤」的聖地</h2>
+          <h2 className="text-base font-black text-stone-800 mb-3 piyo-h piyo-wave">野毛——橫濱最大的居酒屋一條街，也是「續攤」的聖地</h2>
           <p className="text-sm text-stone-600 leading-relaxed mb-2">
             說到橫濱，大家想到的都是紅磚倉庫、摩天輪、港未來的夜景🎡 但只要從<strong>櫻木町站</strong>往反方向走3分鐘，就會進入完全不同的世界——<strong>野毛（Noge）</strong>。
           </p>
@@ -214,7 +246,7 @@ export default function NogePage() {
             </div>
 
             <div className="flex flex-wrap gap-2 mb-4">
-              {["🏮 霓虹燈中華酒場", "🌶️ 招牌口水雞", "🥟 脆邊手工煎餃", "🍺 啤酒・高球都便宜", "💰 一人¥2,000〜", "🚭 平日17點開店"].map((t) => (
+              {["🏮 霓虹燈中華酒場", "🌶️ 招牌口水雞", "🥟 脆邊手工煎餃", "🍺 啤酒・高球都便宜", "💰 一人¥2,000〜", "🕔 平日17點開店"].map((t) => (
                 <span key={t} className="text-xs bg-red-50 text-red-700 border border-red-200 px-3 py-1 rounded-full">{t}</span>
               ))}
             </div>
@@ -224,7 +256,7 @@ export default function NogePage() {
               <p className="text-xs text-stone-600 ib ib-pin">神奈川縣橫濱市中區花咲町1-40 叶家大樓1F</p>
               <MapButton name="AM:PM（エーエムピーエム）" address="神奈川縣橫濱市中區花咲町1-40 叶家大樓1F" />
               <p className="text-xs text-stone-600 ib ib-train">JR・市營地下鐵「櫻木町」駅 徒歩約3分</p>
-              <p className="text-xs text-stone-600 ib ib-clock">週一〜四 17:00〜23:00／週五 16:00〜／週六 14:00〜／週日・假日 14:00〜22:00（無公休）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">週一〜四 17:00〜23:00／週五 16:00〜23:00／週六 14:00〜23:00／週日 14:00〜22:00／國定假日 15:00〜22:00（無公休）</p>
               <p className="text-xs text-stone-600 ib ib-yen">一人約¥2,000〜¥3,000／口水雞¥890・手工羊肉煎餃¥580（價格以店頭菜單為準）</p>
               <p className="text-xs text-stone-600">🪑 56席（吧台20席・桌位26席）</p>
             </div>
@@ -232,7 +264,7 @@ export default function NogePage() {
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl px-4 py-2 mb-3 flex items-start gap-2">
               <span className="text-sm shrink-0">💡</span>
               <p className="text-xs text-stone-600">
-                <strong>週末從下午2點就開門</strong>，想早點開始續攤的話週六日最方便；平日則是17點以後才營業
+                <strong>週末從下午2點就開門</strong>，想早點開始續攤的話週六日最方便；週一到週四是17點、週五是16點以後才營業
               </p>
             </div>
 

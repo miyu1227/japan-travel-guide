@@ -14,9 +14,9 @@ const PAGE_URL = "https://www.japantrippicks.com/shodoshima";
 const OG_IMAGE = "/shodoshima/olive-1.jpg";
 
 export const metadata: Metadata = {
-  title: "小豆島景點推薦6選｜橄欖公園・魔女宅急便・醬油✅實訪",
+  title: "小豆島景點推薦6選｜橄欖公園、船費、一日遊排法✅實訪",
   description:
-    "從神戶搭渡輪3.5小時直達小豆島。橄欖公園免費借魔法掃帚、二十四之瞳電影村懷舊營養午餐、手打烏龍麵、醬油霜淇淋。附船班・門票・營業時間。",
+    "小豆島景點6選：橄欖公園免費借魔法掃帚、二十四之瞳電影村、醬油紀念館、手打烏龍麵。神戶搭渡輪約3小時20分、高松約1小時，附船費、門票、營業時間與行程排法。",
   alternates: {
     canonical: PAGE_URL,
     // 台湾・香港の両方を対象にする（同一URLで両地域を明示）
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "小豆島景點推薦6選｜橄欖公園・魔女宅急便・醬油村・手打烏龍麵",
-    description: "從神戶搭渡輪就能到的瀨戶內海小島。橄欖公園免費借魔法掃帚、懷舊營養午餐、醬油霜淇淋。",
+    title: "小豆島景點推薦6選｜橄欖公園、船費、一日遊排法✅實訪",
+    description: "小豆島橄欖公園免費借魔法掃帚🫒 附神戶出發的船費、門票與排法",
     url: PAGE_URL,
     type: "article",
     locale: "zh_TW",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "小豆島景點推薦6選｜橄欖公園・魔女宅急便・醬油村",
-    description: "從神戶搭渡輪3.5小時。橄欖公園免費借魔法掃帚、懷舊營養午餐、醬油霜淇淋🫒",
+    title: "小豆島景點推薦6選｜橄欖公園、船費、一日遊排法✅實訪",
+    description: "小豆島橄欖公園免費借魔法掃帚🫒 附神戶出發的船費、門票與排法",
     images: [OG_IMAGE],
   },
 };
@@ -49,15 +49,15 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "小豆島景點推薦6選｜橄欖公園・魔女宅急便・醬油村・手打烏龍麵【實際造訪】",
+  headline: "小豆島景點推薦6選｜橄欖公園、船費、一日遊排法✅實訪",
   description:
-    "小豆島完整攻略：神戶出發的小豆島渡輪、二十四之瞳電影村、手打烏龍麵三太郎、MINORI GELATO、道之驛小豆島橄欖公園、丸金醬油紀念館。",
+    "小豆島景點6選：橄欖公園免費借魔法掃帚、二十四之瞳電影村、醬油紀念館、手打烏龍麵。神戶搭渡輪約3小時20分、高松約1小時，附船費、門票、營業時間與行程排法。",
   url: PAGE_URL,
   inLanguage: ["zh-TW", "zh-HK"],
   author: { "@type": "Person", name: "ぽやぴよ", url: "https://www.japantrippicks.com/about" },
   publisher: { "@type": "Organization", name: "Japan Trip Picks", url: "https://www.japantrippicks.com" },
   datePublished: "2026-09-04T00:00:00+09:00",
-  dateModified: "2026-09-04T00:00:00+09:00",
+  dateModified: "2026-12-23T00:00:00+09:00",
   image: `https://www.japantrippicks.com${OG_IMAGE}`,
 };
 
@@ -92,7 +92,7 @@ const relatedLinks = [
 const faqItems = [
   {
     q: "從台灣・香港怎麼去小豆島最順？",
-    a: "小豆島沒有機場，一定要搭船。最好懂的兩種：①飛關西機場→神戶，搭小豆島渡輪約3小時25分〜4小時直達坂手港；②飛高松（或搭新幹線到岡山轉高松），從高松港搭船約1小時。想順便玩神戶・大阪就走神戶線，想只玩四國就走高松線。",
+    a: "小豆島沒有機場，一定要搭船。最好懂的兩種：①飛關西機場→神戶，搭小豆島渡輪直達坂手港，白天的班次約3小時20分；②飛高松（或搭新幹線到岡山轉高松），從高松港搭船約1小時。想順便玩神戶・大阪就走神戶線，想只玩四國就走高松線。",
   },
   {
     q: "小豆島需要租車嗎？",
@@ -142,9 +142,41 @@ export default function ShodoshimaPage() {
 
         {/* H1 */}
         <h1 className="text-2xl font-black text-stone-800 leading-tight mb-2">
-          小豆島景點推薦6選｜橄欖公園<br />魔女宅急便・醬油村・手打烏龍麵🫒
+          小豆島景點推薦6選｜<br />橄欖公園・美食・船費🫒
         </h1>
-        <p className="text-xs text-stone-400 mb-6">最後更新：2026-09-04</p>
+        <p className="text-xs text-stone-400 mb-6">最後更新：2026-12-23</p>
+
+        {/* 先に答え（2026-12-23 公式で確認） */}
+        <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+          <p className="text-sm text-stone-700 leading-relaxed mb-3"><strong>小豆島沒有機場，一定要搭船</strong>。最有名的<strong>橄欖公園免費入園、魔法掃帚也免費借</strong>👇</p>
+          <ul className="space-y-1.5 text-sm text-stone-700">
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚢 神戶→小豆島</span>
+              <span className="text-right">白天約3小時20分・¥1,990＋燃油費</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🚢 高松→小豆島</span>
+              <span className="text-right">約1小時</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🫒 橄欖公園</span>
+              <span className="text-right">免費・8:30〜17:00・全年無休</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🎬 電影村</span>
+              <span className="text-right">9:00〜17:00・大人¥850〜¥1,000</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍦 醬油紀念館</span>
+              <span className="text-right">9:00〜16:00・大人¥500</span>
+            </li>
+            <li className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+              <span className="font-semibold shrink-0">🍜 三太郎（烏龍麵）</span>
+              <span className="text-right">10:30〜14:00・週二等公休</span>
+            </li>
+          </ul>
+          <p className="text-xs text-stone-500 leading-relaxed mt-3">※ 船費為2026年12月官網的大人單程價。燃油費12月底前¥700、2027年1〜3月¥600，週末假日再加¥340。電影村的票價依季節不同，出發前請再確認。</p>
+        </section>
 
         {/* Intro */}
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
@@ -167,7 +199,7 @@ export default function ShodoshimaPage() {
               <span className="text-green-500 font-black text-sm shrink-0">▸</span>
               <div>
                 <p className="text-sm font-bold text-stone-700">小豆島渡輪（神戶↔坂手港）→ 登島的交通本身就是行程</p>
-                <p className="text-xs text-stone-500 leading-relaxed">單程約3小時25分〜4小時、大人¥1,990起，船上有烏龍麵店</p>
+                <p className="text-xs text-stone-500 leading-relaxed">白天約3小時20分、大人¥1,990＋燃油費，船上有烏龍麵店</p>
               </div>
             </div>
             <div className="flex gap-3">
@@ -241,7 +273,7 @@ export default function ShodoshimaPage() {
             </div>
 
             <p className="text-sm text-stone-600 leading-relaxed mb-3">
-              小豆島沒有機場，<strong>一定要搭船</strong>。這次選的是從<strong>神戶</strong>直達的渡輪，單程約<strong>3小時25分〜4小時</strong>🚢 我們搭的是深夜出發的班次，在漆黑的神戶港邊看著吊臂與貨櫃燈光上船，那個「要出海了」的感覺，本身就已經是旅程的一部分了。
+              小豆島沒有機場，<strong>一定要搭船</strong>。這次選的是從<strong>神戶</strong>直達的渡輪，白天的班次單程約<strong>3小時20分</strong>🚢 我們搭的是深夜出發的班次，在漆黑的神戶港邊看著吊臂與貨櫃燈光上船，那個「要出海了」的感覺，本身就已經是旅程的一部分了。
             </p>
 
             <div className="bg-green-50 border border-green-100 rounded-xl px-4 py-3 mb-3">
@@ -252,7 +284,7 @@ export default function ShodoshimaPage() {
             </div>
 
             <div className="flex flex-wrap gap-2 mb-4">
-              {["🚢 神戶直達", "🍜 船上有烏龍麵", "🍋 讚岐檸檬烏龍麵", "🛏️ 可躺平的座位", "💰 單程¥1,990起"].map((t) => (
+              {["🚢 神戶直達", "🍜 船上有烏龍麵", "🍋 讚岐檸檬烏龍麵", "🛏️ 可躺平的座位", "💰 單程¥1,990＋燃油費"].map((t) => (
                 <span key={t} className="text-xs bg-green-50 text-green-700 border border-green-200 px-3 py-1 rounded-full">{t}</span>
               ))}
             </div>
@@ -272,8 +304,8 @@ export default function ShodoshimaPage() {
             <div className="bg-stone-50 border border-stone-100 rounded-xl px-4 py-3 mb-3 space-y-1">
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600">🚢 神戶乘船處 ↔ 小豆島・坂手港</p>
-              <p className="text-xs text-stone-600 ib ib-clock">單程約 3小時25分〜4小時（依班次不同）</p>
-              <p className="text-xs text-stone-600 ib ib-yen">大人單程 ¥1,990（網路購票 ¥1,890・另加燃油附加費）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">白天的班次約3小時20分／凌晨1:00出發的夜行便經高松，早上7:15到</p>
+              <p className="text-xs text-stone-600 ib ib-yen">大人單程 ¥1,990（網路購票 ¥1,890）＋燃油費 ¥700（2027年1〜3月 ¥600）／週末・假日再加¥340</p>
               <p className="text-xs text-stone-600">📅 平日 3班／週末假日 4班</p>
               <p className="text-xs text-stone-600">🪑 有「のびのび席」「單人包廂」「舒適斜躺席」等付費座位</p>
             </div>
@@ -596,9 +628,9 @@ export default function ShodoshimaPage() {
               <p className="text-xs font-bold text-stone-500 mb-1">📋 基本資訊</p>
               <p className="text-xs text-stone-600 ib ib-pin">香川縣小豆郡小豆島町苗羽甲1850</p>
               <MapButton q="マルキン醤油記念館" />
-              <p className="text-xs text-stone-600 ib ib-clock">9:00〜16:00（夏季・秋季部分期間延長至16:30）</p>
+              <p className="text-xs text-stone-600 ib ib-clock">9:00〜16:00（秋季部分期間延長至16:30）</p>
               <p className="text-xs text-stone-600 ib ib-yen">大人（國中以上）¥500／小學生 ¥250／幼兒免費</p>
-              <p className="text-xs text-stone-600">🚫 不定休（出發前請先查官網的休館日）</p>
+              <p className="text-xs text-stone-600">🚫 12/29〜1/1、2027年1/12・2/16・6/15休館（另有不定休，出發前請查官網）</p>
               <p className="text-xs text-stone-600">📞 0879-82-0047（9:00〜17:00）</p>
             </div>
 

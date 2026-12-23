@@ -85,7 +85,7 @@ const spots = [
 ];
 
 const relatedLinks = [
-  { href: "/showa-kinen-park", label: "🌿 昭和紀念公園門票¥450｜立川景點・四季花海", desc: "春櫻、夏向日葵、冬燈光秀，四季的玩法都在這篇" },
+  { href: "/showa-kinen-park", label: "🌿 昭和紀念公園門票¥450｜立川景點・四季花海", desc: "門票、休園日、租自行車與四季花期都在這篇" },
   { href: "/koyo", label: "🍁 東京紅葉2026｜神宮外苑銀杏並木", desc: "都心的銀杏大道，跟昭和紀念公園比一比" },
   { href: "/kyu-furukawa-garden", label: "🌹 舊古河庭園｜洋館與玫瑰・入園¥150", desc: "康德設計的洋館、玫瑰園與日本庭園，也是東京秋天散步的好去處" },
 ];
