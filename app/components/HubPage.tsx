@@ -114,6 +114,24 @@ export default function HubPage({ slug }: { slug: string }) {
           {hub.emoji} {hub.h1}
         </h1>
 
+        {hub.quick && (
+          <section className="bg-amber-50 rounded-2xl border border-amber-200 shadow-sm p-5 mb-5">
+            <p
+              className="text-sm text-stone-700 leading-relaxed mb-3"
+              dangerouslySetInnerHTML={{ __html: hub.quick.head }}
+            />
+            <ul className="space-y-1.5 text-sm text-stone-700">
+              {hub.quick.rows.map(([label, value]) => (
+                <li key={label} className="flex items-baseline justify-between gap-3 border-b border-amber-200 pb-1.5">
+                  <span className="font-semibold shrink-0">{label}</span>
+                  <span className="text-right" dangerouslySetInnerHTML={{ __html: value }} />
+                </li>
+              ))}
+            </ul>
+            <p className="text-xs text-stone-500 leading-relaxed mt-3">{hub.quick.note}</p>
+          </section>
+        )}
+
         <section className="bg-white rounded-2xl border border-yellow-100 shadow-sm p-5 mb-8">
           {hub.intro.map((p, i) => (
             <p

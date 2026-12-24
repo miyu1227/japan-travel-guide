@@ -79,7 +79,7 @@ const photos = [
 const relatedLinks = [
   { href: "/koyo", label: "🍁 東京紅葉・銀杏｜神宮外苑銀杏並木時期與交通", desc: "金黃銀杏大道・東京秋天必去景點" },
   { href: "/showa-kinen-park", label: "🌳 昭和紀念公園｜東京近郊的超大公園", desc: "腹地大到可以走一整天" },
-  { href: "/tokyo-spot", label: "🗼 東京景點推薦10選｜地標・公園・美術館", desc: "實際走過的東京景點依類型整理" },
+  { href: "/tokyo-spot", label: "🗼 東京景點推介・推薦15篇｜門票・免費景點", desc: "實際走過的東京景點依類型整理" },
 ];
 
 const faqItems = [
